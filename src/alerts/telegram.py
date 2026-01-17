@@ -14,9 +14,14 @@ from datetime import datetime
 from typing import Optional, List
 import logging
 
-# Note: telegram library would be imported in real usage
-# from telegram import Bot, Update
-# from telegram.ext import Application, CommandHandler, ContextTypes
+try:
+    from telegram import Bot
+    from telegram.constants import ParseMode
+    TELEGRAM_AVAILABLE = True
+except ImportError:
+    TELEGRAM_AVAILABLE = False
+    Bot = None
+    ParseMode = None
 
 from src.core.models import Signal, Direction
 from src.risk.manager import RiskManager
@@ -41,12 +46,22 @@ class TelegramAlerts:
     async def initialize(self) -> bool:
         """Initialize Telegram bot."""
         if not self.config.enabled:
+            self.logger.info("Telegram disabled in config")
+            return False
+
+        if not TELEGRAM_AVAILABLE:
+            self.logger.warning("python-telegram-bot not installed. Run: pip install python-telegram-bot")
+            return False
+
+        if not self.config.bot_token:
+            self.logger.error("TELEGRAM_BOT_TOKEN not configured")
             return False
 
         try:
-            # In real usage:
-            # self._bot = Bot(token=self.config.bot_token)
-            self.logger.info("Telegram bot initialized")
+            self._bot = Bot(token=self.config.bot_token)
+            # Test connection
+            bot_info = await self._bot.get_me()
+            self.logger.info(f"Telegram bot initialized: @{bot_info.username}")
             return True
         except Exception as e:
             self.logger.error(f"Failed to initialize Telegram: {e}")
@@ -54,20 +69,22 @@ class TelegramAlerts:
 
     async def send_message(self, text: str, parse_mode: str = "HTML") -> bool:
         """Send a message to the configured chat."""
-        if not self.config.enabled:
+        if not self.config.enabled or not self._bot:
+            self.logger.debug(f"[Console] {text[:100]}...")
             return False
 
         try:
-            # In real usage:
-            # await self._bot.send_message(
-            #     chat_id=self.config.chat_id,
-            #     text=text,
-            #     parse_mode=parse_mode
-            # )
-            self.logger.info(f"Would send: {text[:100]}...")
+            await self._bot.send_message(
+                chat_id=self.config.chat_id,
+                text=text,
+                parse_mode=ParseMode.HTML if parse_mode == "HTML" else None
+            )
+            self.logger.info(f"Telegram message sent")
             return True
         except Exception as e:
             self.logger.error(f"Failed to send message: {e}")
+            # Still log to console as fallback
+            self.logger.info(f"[Fallback] {text[:200]}...")
             return False
 
     async def send_signal_alert(self, signal: Signal) -> bool:

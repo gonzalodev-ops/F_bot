@@ -17,15 +17,31 @@ if exist "venv\Scripts\activate.bat" (
     exit /b 1
 )
 
+REM Verificar si existe .env
+if not exist ".env" (
+    echo [AVISO] No se encontro archivo .env
+    echo Para usar Telegram, copia .env.example a .env y configura tus datos.
+    echo.
+)
+
 echo Selecciona una opcion:
 echo.
-echo [1] Escanear BTCUSDT (1h) - Modo rapido
-echo [2] Escanear BTCUSDT (4h)
-echo [3] Escanear ETHUSDT (1h)
-echo [4] Escanear SOLUSDT (1h)
-echo [5] Ejecutar backtest BTCUSDT
-echo [6] Ejecutar todos los tests
-echo [7] Modo personalizado
+echo === MODO LIVE (con Telegram) ===
+echo [1] LIVE - BTCUSDT (4h, 1h) - Alertas Telegram
+echo [2] LIVE - Multi-moneda (BTC, ETH, SOL)
+echo.
+echo === ESCANEO (sin Telegram) ===
+echo [3] Escanear BTCUSDT (1h)
+echo [4] Escanear BTCUSDT (4h)
+echo [5] Escanear todas las monedas
+echo.
+echo === BACKTEST ===
+echo [6] Backtest BTCUSDT (1 año)
+echo [7] Backtest ETHUSDT (1 año)
+echo.
+echo === OTROS ===
+echo [8] Ejecutar tests
+echo [9] Configurar Telegram
 echo [0] Salir
 echo.
 
@@ -33,54 +49,84 @@ set /p opcion="Tu opcion: "
 
 if "%opcion%"=="1" (
     echo.
+    echo Iniciando modo LIVE con alertas Telegram...
+    echo Presiona Ctrl+C para detener
+    echo.
+    python main.py --mode live --symbol BTCUSDT --timeframes 4h,1h
+    goto end
+)
+
+if "%opcion%"=="2" (
+    echo.
+    echo Iniciando modo LIVE multi-moneda...
+    echo Presiona Ctrl+C para detener
+    echo.
+    python main.py --mode live --symbols BTCUSDT,ETHUSDT,SOLUSDT --timeframes 4h,1h
+    goto end
+)
+
+if "%opcion%"=="3" (
+    echo.
     echo Escaneando BTCUSDT en 1h...
     python main.py --mode scan --symbol BTCUSDT --timeframe 1h
     goto end
 )
 
-if "%opcion%"=="2" (
+if "%opcion%"=="4" (
     echo.
     echo Escaneando BTCUSDT en 4h...
     python main.py --mode scan --symbol BTCUSDT --timeframe 4h
     goto end
 )
 
-if "%opcion%"=="3" (
-    echo.
-    echo Escaneando ETHUSDT en 1h...
-    python main.py --mode scan --symbol ETHUSDT --timeframe 1h
-    goto end
-)
-
-if "%opcion%"=="4" (
-    echo.
-    echo Escaneando SOLUSDT en 1h...
-    python main.py --mode scan --symbol SOLUSDT --timeframe 1h
-    goto end
-)
-
 if "%opcion%"=="5" (
     echo.
-    echo Ejecutando backtest de BTCUSDT...
-    python main.py --mode backtest --symbol BTCUSDT --timeframe 1h
+    echo Escaneando todas las monedas...
+    python main.py --mode scan --symbols BTCUSDT,ETHUSDT,SOLUSDT,SUIUSDT --timeframes 4h,1h
     goto end
 )
 
 if "%opcion%"=="6" (
+    echo.
+    echo Ejecutando backtest BTCUSDT...
+    python main.py --mode backtest --symbol BTCUSDT --timeframe 4h --days 365
+    goto end
+)
+
+if "%opcion%"=="7" (
+    echo.
+    echo Ejecutando backtest ETHUSDT...
+    python main.py --mode backtest --symbol ETHUSDT --timeframe 4h --days 365
+    goto end
+)
+
+if "%opcion%"=="8" (
     echo.
     echo Ejecutando tests...
     python -m pytest tests/ -v
     goto end
 )
 
-if "%opcion%"=="7" (
+if "%opcion%"=="9" (
     echo.
-    set /p symbol="Simbolo (ej: BTCUSDT): "
-    set /p tf="Timeframe (1h, 4h, 1d): "
-    set /p mode="Modo (scan, backtest, live): "
+    echo ============================================
+    echo    CONFIGURAR TELEGRAM
+    echo ============================================
     echo.
-    echo Ejecutando: python main.py --mode %mode% --symbol %symbol% --timeframe %tf%
-    python main.py --mode %mode% --symbol %symbol% --timeframe %tf%
+    if not exist ".env" (
+        copy .env.example .env
+        echo Archivo .env creado desde .env.example
+    )
+    echo.
+    echo Abre el archivo .env con un editor de texto y configura:
+    echo.
+    echo 1. TELEGRAM_BOT_TOKEN - Obtenlo de @BotFather en Telegram
+    echo 2. TELEGRAM_CHAT_ID   - Obtenlo de @userinfobot en Telegram
+    echo 3. TELEGRAM_ENABLED   - Cambia a "true"
+    echo.
+    echo Presiona cualquier tecla para abrir .env...
+    pause >nul
+    notepad .env
     goto end
 )
 
