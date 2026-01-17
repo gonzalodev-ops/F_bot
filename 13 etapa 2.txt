@@ -1,0 +1,594 @@
+Speaker 1 (00:00:00):
+Pues cense primero hasta ahorita hemos platicado sistemas de mapas que son en etapa uno. Les voy a decir esto es bien importante que la etapa uno, hablando de jerarquías, siempre se va a imponer, por lo que si tú tienes una línea de etapa uno y se cruza con una etapa dos que te lo vamos a platicar, tú tienes que darle, de hecho va a tener en automático más peso, la zona por algo que vamos a conocer como convergencia. Pero vamos ir platicando de eso de a poquito. Vale, entonces, primero que nada, sepan que [00:00:30] la etapa uno está formado estrictamente por los puntos pivote donde cambian las estructuras. Eso quiere decir que esto no es para interpretación, no, sino más bien donde tenemos una estructura válida que cambia. Y tenemos una estructura contraria que se valida en esa parte. Tenemos un pivote y justo en esos pivotes, sí o sí, tomas a tener las zonas de tappa uno. 
+
+Speaker 1 (00:00:54):
+Vale, mientras que las zonas de etapa dos las vamos a trabajar más [00:01:00] que nada con los movimientos e impulsos, pero sobre todo, los movimientos cha cha chan. Osea que aquí vamos a retomar lo que platicamos en las primeras sesiones que cuando tenemos una sucesión de rangos en la misma dirección, va a ser un movimiento, vale? Porque porque nosotros, lo que vamos a tomar es justamente los finales de estos movimientos para empezar a buscar justamente estos patrones chartistas de etapa dos, la etapa dos, tal cual son puros patrones [00:01:30] chartistas, que es un patrón charta. Vamos a empezar a diferenciar también esto porque son dos cosas distintas. Vamos a tener algo que se le conoce como patrones de velas. Y otra cosa muy diferente son estos patrones artistas. Los patrones de velas son algunos que vamos a ocupar como gatillo para que cuando el precio llega a una zona, tengamos el radio justamente es algunos en específico patrones de velas, son los que nos van a dar el gatillo de entrada. 
+
+Speaker 1 (00:01:56):
+Pero estos patrones de velas se forman desde una [00:02:00] hasta máximo. Tres velas. Qué es lo que vamos a trabajando de los patrones tradicionales? Mientras que un patrón artista más bien es una estructura de movimientos, por lo cual pueden haber involucrados desde poquitas velas hasta un montón, okey, entonces no, no se confundan, o sea el gatillos. Cuando digamos aquí, por ejemplo, un patrón chara, no lo hay, sino es un patrón de velas. Es algo pequeñito. Ya cuando tenemos estructuras más completas, son las que vamos a trabajar como patrón artista. Se le conoce como patrón porque [00:02:30] suelen tener un comportamiento estadístico que se puede medir. O sea, eh, miren para que vayamos entrar en materia, vamos a tener tres tipos de patrones charas los que se le conocen como patrones de reversión, patrones de continuación y patrones neutros. Ok, como dices su nombre en el primero, los patrones de reversión son aquellos que tú sabes que cuando se presentan en alguna parte del la estructura, te dan una alta probabilidad de un cambio de [00:03:00] dirección de la tendencia. 
+
+Speaker 1 (00:03:01):
+Vale, los patrones de continuación, como dice su nombre, es que después de esa estructura, por lo general va a venir una continuación en la tendencia y en los patrones neutros puede pasar lo que sea. Puede tanto continuar como revertir y van a ver que es muy fácil detectarlos para esto. Lo hemos englobado en tres bloques. Bueno, los hemos separado porque englobados no sería la palabra correcta. Ok, entonces vamos a empezar. Primero que nada con los patrones de reversión. Eso, yo creo que son los que la mayoría conocen. [00:03:30] Sin embargo, vamos a poner algunas cosas muy estrictas de como los vamos a operar nosotros. Vale, entonces empecemos. Primero que nada, vamos a comenzar con el más conocido de todos, creo yo, a ver quién me puede decir su nombre. 
+
+Speaker 1 (00:03:48):
+Este es aquí. Alguien le identifica un doble techo? Es un doble techo. Ahora, antes de empezar, debo decir que estos patrones vuelvo a repetir porque si importante, [00:04:00] los vamos a detectar con los movimientos, okey, para esto nos va a servir muchísimo el ejercicio de justamente trazar cómo van los movimientos. Acuerdan, o sea, justamente donde acaban y terminan las cajas, el que nosotros hagamos esto nos va a permitir trabajar con los patrones muchísimo mejor. Ok, aquí digamos que cuando estamos hablando de movimientos aquí, si va a ser distinto, vale? Porque ya ven que, por ejemplo, cuando nosotros trabajamos con lo de las cajas para etapa uno, realmente no nos importan. De repente [00:04:30] los movimientos internos se acuerdan no, sino por ejemplo, aquí frena mi caja y mientras no rompa, ahora sí que este es el mínimo por romper mínimo que lo rompe y el punto más alejado y todo lo demás no me importaba, vale, esto es en etapa uno en etapa dos. 
+
+Speaker 1 (00:04:44):
+Sí, le vamos a prestar mucha atención a los movimientos, aunque estén adentro de la caja, porque de hecho, justamente estos movimientos de adentro que nos van a darle etapa dos son los que nos van a dar la oportunidad de operar en lo que se confirma una estructura de tapa uno. [00:05:00] Vale, entonces, con cuál vamos a trabajar más con las dos solamente que, a diferencia de la etapa uno, la etapa dos tiene una característica. Primero que nada, eh? Quiero que recuerdan que para que nosotros eliminen, eliminemos una línea de tapa uno, tenemos la regla del uno, dos, cuatro, verdad? Si lo recuerdan, o sea, tiene que ver con un pivote o dos pivotes, ya sea que se crea o se confirma. Y ya sea si no está confirmada con tres strike, se elimina con cuatro, se elimina una confirmada. Vale, a diferencia de la etapa uno, la etapa dos es [00:05:30] netamente por contexto que hay, quiere decir esto que en cuanto veamos el patrón se desarrolle hacia su objetivo o se anule en ese memento. 
+
+Speaker 1 (00:05:40):
+Ya podemos eliminarlo e ignorarlo porque estos no tienen prevalencia histórica, sino solamente se operan mientras sean válidos. Y una vez que el contexto se complete, o sea que ya sea que se haya completado el objetivo o se haya anulado en ese memento, ya no nos sirve más el patrón de etapa dos. Ok, por [00:06:00] lo que estos solo los vamos a estar trabajando en la parte más reciente del mapa. Ok, hacia atrás, no nos sirven mucho a menos que estemos yendo en friends mayores, feliz, mayores y encerrando figuras en las cuales digamos que el contexto sigue trabajando, pero una vez que ya pasaron y ya se logra el objetivo o no, o sea que se haya anulado, ya no deben estar más en el mapa y los vamos a eliminar ahorita. Vamos a verlo en la práctica. Entonces, el primer patrón de reversión, como lo dijeron muy correctamente, aplauso por eso, porque se recuerda bien, se le conoce como [00:06:30] un doble techo, vale, el doble techo se le conoce. 
+
+Speaker 1 (00:06:32):
+Así pues, justamente porque tengo un intento de rompimiento por la parte superior, un segundo intento y no se logran. Y ahora donde vamos a empezar a platicar de lo que te dice la literatura contra lo que vamos a trabajar en el sistema fortis, vale, la literatura te dice tal cual que tú debes esperar a que el precio tenga un primer rechazo después un segundo rechazo en la misma zona. Y una vez que el precio llegue a esta zona de acá inferior a la que vamos a conocer como [00:07:00] cuello, entonces al rompimiento del mismo, tú tendrías que operar de la siguiente manera. Por ejemplo, esto si vengo de una tendencia al si esta, y también quiero que aprendan muy bien todos los nombres. Es un patrón de reversión de reversión. Osea, quiere decir que va a revertir la dirección de una tendencia actual ahorita les voy a explicar el por qué hago tanto incapié en esto de que de reversión y no de continuación o algo así. 
+
+Speaker 1 (00:07:25):
+Vale, entonces yo tengo un primer intento. Segundo intento en la literatura, nos marca que al rompimiento [00:07:30] del cuello yo tendría que proyectar de la parte superior del patrón al cuello. No lo marcqué la parte superior del patrón al cuello, esa distancia y proyectarla al rompimiento y tendría que esperar el objetivo al uno uno. O sea, yo tengo que medir lo que mida de la parte superior al cuello. Esto mismo lo traslado al punto de rompimiento del cuello y yo tendría que apuntar al uno. Vale? Por lo que de una manera tradicional, [00:08:00] la entrada se vería de esta manera. Creo que la puse muy pequeñita a ver corto. Tendría que estar, guau. No sé cómo me está poniendo la herramienta que me la está poniendo infinitamente pequeña. Qué pasa? No sale hasta abajo. 
+
+Speaker 2 (00:08:25):
+Me parece haber como unito allá sola. 
+
+Speaker 1 (00:08:30):
+[00:08:30] Está aquí, pero no sale. Vamos a ver si pudo haber pasado a lo mejor porque estaba antes del mapa. Perdón, perdón, sí, mira, oh, mira cómo vamos a descubrir algo. Si tú pones gráficos antes del inicio, desaparecen. Esto no lo sabía. Bueno, pues vámonos al final. Okey, te vámonos al final. Entonces, patrón, lo tenemos. Que pam pam, pam, pam y al rompimiento del cuello [00:09:00] perme perme. No, déjeme tras todo bien, me da toc, pam, pam, pam, pam al rompimiento del cuello. Tendríamos que tener una entrada en corto con top los por arriba de los máximos. Vale. Y el target, como dijimos, va a estar de la parte superior al cuello al uno uno, por lo que nosotros no vamos a operar así. Vamos a descubrir por qué, qué? Qué están notando de abrir un trade de esta manera? 
+
+Speaker 1 (00:09:30):
+[00:09:30] El ratio es negativo, vale, acabas poniendo en riesgo mucho más cantidad de la que podrías cobrar, pero eso es lo que te marca la literatura. Entonces, de una vez, chequen atención en esto porque vamos a operar nosotros estos patrones de rompimiento de una manera distinta para esto. Voy a explicarles un poquito distinto porque voy a cambiar. Bueno, voy a adelantarme una parte de lo que vamos a platicar de los gatillos y se los voy a platicar ahora. [00:10:00] Entonces, para los patrones chartistas, nosotros vamos a operar con un gatillo que le vamos a conocer de continuación. Cuál es el gatillo de continuación, John, el pullback. Eso vamos a estar trabajando con algo que se conoce como pullback para eso rápidamente permitan explicarles cómo vamos a trabajar un pullback. Nosotros quedamos que cuando tenemos una línea de tendencia, sea la que sea, llames esta línea, sólo podemos tener dos posibles reacciones, verdad? 
+
+Speaker 1 (00:10:28):
+O reacciona o la rompe [00:10:30] para esto cuando platiquemos de gatillos, vamos a ver cuáles gatillos en específicos son los que vamos a trabajar como un gatillo de reversión. Pero en esta ocasión, ahorita, lo que vamos a platicar son los patrones de continuación. El patrón de continuación por fuerza va a ser algo que se conoce como pullback. Vale, entonces vamos a profundizar un poquito más porque hay tres tipos de pullback, pero ahorita lo que quiero que sepan es de que básicamente es la acción de que rompa la línea, la zona, la zona aquí. Quiero que se tienda muy bien. No es la línea, es la zona, vale? [00:11:00] Te rompe la zona, retaste a la zona y después vuelve a superar la zona donde originalmente había roto. Eso es lo que vamos a considerar un pullback. Los pullbacks se trabajan al pasar la zona, no al cierre de vela, vale, por lo que nosotros debiésemos estar operado. 
+
+Speaker 1 (00:11:19):
+Bueno, de una manera tradicional, ya quedamos que sería a la ruptura del cuello. O sea, en cuanto el precio súper el cuello, tendríamos que estar abriendo la operación con el stop los por arriba del patrón. Sin [00:11:30] embargo, nosotros no vamos a operar así. No se preocupe que ahorita tampoco quiero que operan todavía, pero quiero que se fijen cómo lo vamos a hacer a partir de este memento cuando nosotros detectemos patrones así los vamos a operar justamente con pullbacks. Y esto como lo vamos a hacer a la zona del cuello, vamos a trabajar solamente. Si el precio rompe la zona, rea la zona y continua más allá de la zona. Y lo que vamos a hacer es trabajar, voy a repetir, vamos a platicar esto de los gatillos la cuando terminemos esto de los patrones artistas, [00:12:00] pero lo vamos a hacer la siguiente manera, en lugar de que nosotros entremos directamente al rompimiento, vamos a esperar siempre la ejecución del pullback y el objetivo en lugar de estar a los, pues, a los al uno uno, lo vamos a marcar a los tres cuartos. 
+
+Speaker 1 (00:12:17):
+Y aun así nuestro va a ser mejor. Ustedes creen esto posible? Pues si no, porque vamos a hacer la prueba de una manera tradicional. Si yo entre el rompimiento inmediatamente, o sea, yo tengo el doble techo y rompe luego luego el cuello, si yo entro en esta condición, pero con [00:12:30] el stop donde lo marca es ahora sí que ese método vean que por mucho que yo apunta al uno uno, voy a estar cobrando mucho menos de lo que pongo en riesgo. En cambio, oye, cómo es que yo puedo ganar más? Si yo me espero al pullo, si estoy entrando después que el vato que entra al rompimiento del cuello justamente por dónde vamos a colocar nuestros tolos en los pullbacks tú esperas a que el precio rompa la línea. Y dependiendo si es corto, perfecto o largo, vamos a colocar el top los, pero digamos [00:13:00] que el top los en pocas palabras, ahorita en lo que lo ve a profundidad, siempre va a estar colocado más allá del pullback. 
+
+Speaker 1 (00:13:06):
+Pero nada más más allá del pullback, no de todo el patrón que quiere decir eso que nosotros, en lugar de estar entrando inmediatamente acá, vamos a esperar que el precio rompa retest la zona y vamos a marcar esta zona de entrada. Esto lo voy a explicar. Vuelvo a repetir a más profundidad cuando platicamos de los patrón los gatillos, pero hech es que vamos a entrar al superar el pullback, por lo que nuestra entrada quedaría de esta manera. [00:13:30] Pero nuestro stop los en lugar de quedar hasta arriba, va a quedar simplemente por la parte superior del pullback, vale? Y nuestro target, en lugar de marcar al uno uno, lo vamos a proyectar a la zona de, déjame que se mueva esta a la zona de los tres cuartos. Pero miren qué pasa cuando operamos de esta manera, notan qué cambio hubo con relación al rat? 
+
+Speaker 2 (00:13:54):
+Sí, sí, aumentó 
+
+Speaker 1 (00:13:56):
+Del 0.4. Brinca a, pues, a una estructura [00:14:00] mucho más, más interesante. No vamos a juntar esto y nos vamos a cuatro veces más, lo que podríamos ganar porque porque aquí estamos implementando subestructuras que está haciendo el precio al rompimiento, por lo que nosotros, digamos que nuestro argumento de entrada es más claro porque estamos entrando por la ruptura del cuello del doble pecho, por lo que nuestro stop va más arriba del cuello, ya que si vuelve a regresar el precio por esta zona, se estaría invalidando nuestro argumento de entrada, verdad? Y ahora en la estadística, [00:14:30] hemos visto que la gran mayoría de las veces llega a los tres cuartos. Si suele llegar a veces al uno uno, pero casi siempre se queda corto justamente porque como la gran mayoría opera por ahí, ponen órdenes antes y luego le cuesta mucho trabajo llegar a su objetivo. A veces no solamente llega, sino que se pasa. Pero como nosotros vamos a trabajar con bases estadísticas nos es mucho más conveniente cobrarlo a los tres cuartos que sería como el 75%. Cómo preparo esta herramienta para poder tener una herramienta de proyección? Esta herramienta que estoy ocupando [00:15:00] dígame dme la proyección, la haces 
+
+Speaker 3 (00:15:03):
+Ahí sobre la línea o ahí, en ese caso, el pul la áreas más abajo? 
+
+Speaker 1 (00:15:08):
+No, no, no es ahí la figura es sobre la figura porque el pool es el gatillo, pero realmente la proyección me la está dando la línea. Digo, el patrón, vale, vale. Pues como vamos a preparar este herramienta de proyección es muy fácil aquí en el tercer icono a la izquierda, pa pan, ustedes le presionan y ya ven que tenemos los retrocesos chala lacha la la chala [00:15:30] ahorita lo que vamos ocupar nosotros es justamente la que se llama extensión de Fibonacci. Vas a intendencias vale, que yo la tengo aquí, guardar en favoritos. Entonces esa nos sirven para bastantes cosas, pero sobre todo, a mí me gusta mucho ocuparla para proyectar el objetivo de los patrones para esto lo repetir, ya que tienes esta herramienta que se llama extensión de Fibonacci, vas a tendencias, vamos a elegir el punto. O sea, vamos a medir nuestro patrón, el punto más alto hacia el cuello y lo proyectamos exactamente donde está el cuello, no [00:16:00] donde nosotros entramos, porque si lo hacemos así, nos va a dar otros valores, vale? 
+
+Speaker 1 (00:16:04):
+Si no es exactamente en la zona del cuello, en los patrones de doble techo, doble suelo que es exactamente el mismo patrón, pero está invertido, sea cuando es doble, suelo es cuando el precio está haciendo esto, vale? Cuando estás invertido, o sea, es lo mismo, pero siempre vamos a medir el cuello de manera horizontal. Okey? Entonces entramos en cuanto se complete el pool, el stop los por arriba del pullback. Y nuestro objetivo va a estar a los tres [00:16:30] cuartos del de del objetivo para esto le estaba diciendo como, vamos a configurar la herramienta. Entonces vamos a la extensión de Fibonacci trazan cualquiera y fíjense que vamos a darle doble click o la pueden seleccionar también. Y cuando aparece esta barra flotante, le dan en el engrane en el engrane. Vamos a preparar algunos objetivos. Por ejemplo, este es el cero cero, la línea de cero, que justamente es una referencia. 
+
+Speaker 1 (00:16:52):
+Vamos a preparar el uno, uno el el el y el. Como ven con estos [00:17:00] puntos, yo lo que estoy tomando es justamente de dónde voy a, miren, vamos a ver cuando yo proyecto papá punto más alto, punto más bajo, que es el cuello proyecto. Y el cero justamente es mi línea de referencia para saber que ahí empieza el movimiento. Vale? Y a partir de ahí, estos valores me van a decir 50 percent del patrón tres cuartos del patrón, que es el 75% 100% del patrón osea, el uno, uno, uno veces el patrón dos veces el patrón. Sí que sí. [00:17:30] Realmente nosotros, cuando hablemos de pates charas, casi siempre solo vamos a ocupar del cero a uno, pero lo de una vez lo preparo así porque cuando platiquemos de ondas de Elliot, nos van a ayudar los otros valores. Sí que sí. 
+
+Speaker 3 (00:17:44):
+Okey, 
+
+Speaker 1 (00:17:46):
+Bien, en este entonces, ya que tengo esto, pues yo nada más mi del punto más alto al cuello proyecto porque aunque lo rompa, aunque mi pul quede después ose que haya quedado mucho después la entrada, yo tengo que proyectar el [00:18:00] objetivo del patrón a la ruptura de su cuello. Vale, entonces el objetivo estadístico en todos los patrones va a ser para nosotros a los tres cuartos de la amplitud del patrón. Vale. Ahora algunas notas que les van a ayudar. Bueno, primero que nada, muchas veces el doble techo es perfecto, quede en la misma zona, pero muchas veces vamos a ver que uno de los dos picos está desfasado con respecto al otro. Sin embargo, por la estructura, lo seguimos considerando un doble [00:18:30] techo. Entonces, cómo vamos a medir el objetivo cuando los dos picos no sean exactamente iguales? Vamos a tomar el punto más bajo de los dos. 
+
+Speaker 1 (00:18:38):
+Y ahí es donde vamos a proyectar nuestro objetivo, vale? Para no pecar en quedarnos largos. Entonces, por ejemplo, aquí lo voy poner un poquito más claro, no, aquí está más claramente alto. El segundo pico que el primero. Entonces yo a la ruptura de este doble techo lo estaría proyectando, no de aquí al cuello, sino del punto más bajo al cuello. Esto es lo proyecto. Y si sería mi objetivo de los tres cuartos, vale, [00:19:00] si fuera al revés, o sea que este fuera más, eso no, sino que este fuera más alto que este, me tocaría esa exactamente lo mismo. O sea que en lugar de proyectar de este al más bajo, voy a proyectar del más bajo al cuello. Y esto al punto de ruptura. Sí que sí. 
+
+Speaker 2 (00:19:22):
+Hasta aquí. Claro, siempre, siempre el más bajo. Entonces, 
+
+Speaker 1 (00:19:25):
+Exactamente, osea el chiste, que no te quedes largo en tu objetivo y que te quedes con la operación volando sin [00:19:30] que se cobre. Vale, en el caso del doble techo es exactamente lo mismo. O sea donde sea el punto más cercano al cuello de ahí hacia el cuello es que vamos a medir y lo vamos a proyectar en el cuello. Vale, ahora hay una gran maravilla con los patrones charas y es que la misma fuerza u otros indicadores te ayudan muy fácilmente a detectar cuando esto se preparan desde antes, por lo que inclusive hay una metodología que podemos ocupar para adelantarnos a la [00:20:00] estructura del doble techo, que es un poquito más avanzada, pero se las voy a platicar para esto, vamos a ocupar en todos los que son etapa dos, como vieron en etapa uno, nos importa mal las estructuras. La etapa dos es, digamos que los movimientos y como es más, eh, digamos que a lo a lo último que está pasando lo más reciente aquí, si nos vamos, nos ayuda muchísimo que nos apoyemos de lo que son algunos indicadores para esto. 
+
+Speaker 1 (00:20:24):
+El indicador que vamos a ocupar, pues va a ser el de volumen. Fíjense, puede ser con volumen y rci, [00:20:30] pero ahorita no quiero platicarles del rci porque tenemos que platicar de divergencias. Vale? Pues vamos a agregar el tradicional de volumen, que es este ne total cual que que todo el mundo conoce a mí me gusta hacer algo con este indicador porque porque luego luego estoy trabajando. Y cuando uno se suma las velas, de repente hay velas con mucho volumen y ahorita no coincide. Pero hay partes aquí, por ejemplo, no de que de repente estás trabajando y se amontonan a mí no me gusta eso es. Ahora sí que a [00:21:00] deseo de cada uno. Pero fíjense que hay un tip que a mí me gusta que es justamente das click sin soltar sobre alguna de las barras del volumen y arrastras ligeramente hacia abajo. Ya vieron lo arrastré hacia como está esta barra de la de las fechas, vale? 
+
+Speaker 1 (00:21:16):
+O sea, click, arrastro y se me ponen un módulo aparte. Vale, por lo que pase lo que pase, están como en dos pantallas. De hecho, esto me permite después de hecho, ampliarla, o sea, ser la más grande, más pequeñita, la [00:21:30] apodo, distorsionar de tamaño, lo que yo quiera y sobre todo, me permite después cerrarlo colapsarlo. Okey, ay. Ya desapareció mí de este en vuel pa. Papá ya me cambiaron las las líneas. Ah, no, aquí están. Cuando pasas el es que te se quedaban ahí. Tú pasas el mau sobre esta y lo puedes a ampliar max. Bueno, aquí es maximizar 
+
+Speaker 4 (00:21:55):
+Click, click en la pantalla. Si le haces click en la pantalla, parece [00:22:00] y desaparece 
+
+Speaker 1 (00:22:01):
+También. Sí, pero cuando le haces este Dole, click se hace también este grandote grandote, grandote o chiquito y chiquito y chiquito, ya viste, claro, me quieres 
+
+Speaker 4 (00:22:11):
+Dole? Click le do. El precio 
+
+Speaker 1 (00:22:14):
+Sí, no Perot. Ah, no, pero yo me refiero sobre sobre la, si es que mira, si tú lo haces pequeñito acá, mira ahí, sal de contraer colapsar. De hecho es este mismo. Mira click pan chiquito. Si tú pagas el mouse y le das en este que está colapsado, lo vuelve a restaurar [00:22:30] como dices tú favor. Y si tú le Dole click sobre el precio, desaparece. Pero todo osea, si yo le doy doble click, no solo sobre el precio, sino cualquier ventana de indicador se va a maximizar y va a desaparecer lo demás. Mira si lo do doble c, click acá otra vez, aparece todo. Pero si lo doy doble click sobre el volumen. Oh, caray. Aparece solamente el volumen maximizado. Sí, sí, sí. Entonces, si tú más bien lo quieres colapsar, pero sin desaparecer, es este botón okey [00:23:00] o control, como dice acá y doble click yo más fácil la hago aquí y y no desaparece. 
+
+Speaker 1 (00:23:04):
+Si no sé que solo está colapsado, que obviamente para cosas prácticas, así como dijeron es más práctico, no porque doble click pa desaparece todo, doble click y voy a aparecer, pero también le puedo dar al volumen. Y me parece, eh, ahora sí que ampliado a mí, a mí, a mí me gusta más tenerlo en la parte superior, por lo que ven que aquí hay unas fls cuando está la parte de abajo o tienes más de uno, te van aparecer estas y te permite cambiar el orden de los [00:23:30] de de las ventanas. Y bien, yo puedo pasar acá arriba el del precio. Yo puedo pasar acá arriba el del volumen. A mí se me hace muy práctico tenerlo en la parte superior y no tan amplio. Vale. Ahora, antes de que lo hagan chiquillo aquí con ustedes, pasan el mouse sobre la parte izquierda. Vamos a notar que está el de ocultar chacha, el de configuración, el de quitar y algunas temas este ahora sí que opciones no, pero aquí lo que quiero que hagamos es que nos vayamos a la parte de configuración por si no la tienen. 
+
+Speaker 1 (00:23:58):
+Y solo vamos a cambiar [00:24:00] algo que dice estilo vale, y en estilo. Aquí hay algo que se llama volumen m. Ma, esto es una media, es una media que se aplica sobre el volumen más o menos para que veas cuál es el promedio de volumen. Y tú estudi de una manera muy rápida, gráfica viendo la línea, sepas si estás teniendo volúmenes por arriba de la media o por debajo, vale, a mi me gusta poner de un color que contraste, por lo que lo pongo blanco. Okey? Y ahora fíjense para qué es esto? No lo necesitamos tan [00:24:30] grande porque más que nada, yo no necesito ver las cantidades de comportamiento. Tampoco voy a puerta tan chiquito para que lo vean. Pero fíjense aquí en super tip que les voy a decir. Entonces, cuando nosotros tenemos un patrón charta, de hecho casi todos los patrones chartas el volumen nos va a confirmar la el posible desarrollo del mismo, por lo que fijense, qué es lo que estamos viendo con un doble techo que no lo logra nosotros vamos a fijarnos en el comportamiento del volumen a nivel del indicador y vamos a comparar. 
+
+Speaker 1 (00:25:00):
+[00:25:00] Entonces supone que para cuando este precio ahora sí que estaba haciendo su su desarrollo y todo el asunto acá viene, vamos a poner, este es el volumen, okey? Entonces yo esperaría, o sea, recuerden que esto es como que se rige por las leyes de la oferta y la demanda. Entonces, si yo tuve un primer intento de romper una zona, el precio no lo a romper por alguna razón, pero vamos, digamos que a a obtener más capital, se van a sumar más a la tendencia si el precio fuera romper según la estructura que hemos platicado, se acuerdan [00:25:30] para las estructuras que que hablamos de holding también pongan la atención acá porque esto mismo te puede dar una pauta para saber cuándo es buen memento para operar esto o no. Okey, si se acuerda esa estrategia, no la que platicamos al inicio. Sí, sí. De que tramos cada vez que rompa los máximo que romp exacto. 
+
+Speaker 1 (00:25:47):
+Entonces ahora fíjense que es esto que les voy a platicar, aplica para los dobles techos, pero también puede ser un filtro muy bueno para ese esa estrategia de holding. Ah, entonces cense se supone que si el precio aquí, yo tengo un primer récord de volumen y el precio reduce, [00:26:00] o sea, digamos que tiene algunas partes de cobranza, pero están testando la fortaleza para que esto continúe. Es como si fueran corredores aquí. Yo tenía 100 corredores, no? Entonces cuando el precio descansa, si el precio va a continuar, su tendencia es para que hubiera al menos un número similar de corredores o más para que sea sano, o sea como para que esta fue la estación donde más corredores se sumaron. Y a partir de aquí va con más fuerza la tendencia. Y si el volumen se mantiene igual o aumenta, yo podría esperar que el precio, [00:26:30] pues siga subiendo. 
+
+Speaker 1 (00:26:31):
+Sí que sí, okey, o sea, si yo veo que el volumen va por acá igual, yo digo, ah, pues voy bien, entonces el precio, digamos que ya no tengo esta caída va superando y digo que el volumen va va igual o similar, ose que vas, tiendo a lo mejor no idéntico, pero muy similar a la anterior, yo puedo decir, sabes que lo más probable es que esto siga desarrollando porque se están sumando los mismos corredores y muy probablemente más porque van a ver unco roto. Pero si al momento de que el precio [00:27:00] apenas va llegando esta zona, yo veo que claramente el volumen de corredores es mucho menor que la anterior. Esto me está indicando que lo más probable es que no contemos con los corredores suficientes para que se rompa ese máximo. A esto se le conoce como divergencia en el volumen. Vamos a platicar de divergencias en una sesión específicamente ahorita. 
+
+Speaker 1 (00:27:21):
+No se me espanten, pero miren en cuestión de patrones, esto es el que nos va a dar mucha pauta para saber si se puede concretar o más bien, vamos a tener una reversión, [00:27:30] por lo que si en el primer pico del doble techo, yo ve un volumen que claramente es mucho menor para el segundo pico, yo podría sospechar que el precio va a tener una reversión. De hecho, esto es como que tu confirmación, si tu ves un doble techo cuyo comportamiento de volumen está así, es muy confiable romper, perdón, operar a la ruptura del cuello, vale? O sea, digamos que un doble techo que se presenta así es mucho más fiable a uno que se presente de esta manera. Así es muy poco lo más problemas. [00:28:00] Bien, es que esto continúe al alza, okey, okey, okey, okey. 
+
+Speaker 2 (00:28:04):
+O sea, aunque el volumen esté en el segundo pico, 
+
+Speaker 1 (00:28:09):
+No? O sea, de hecho, tú te tienes que fijar mucho en el volumen entre los dos picos. O sea, tienes que hacer una comparativa. Si tú ves que el volumen es igual lo mayor para el segundo pico, tú más bien, tendrías que sospechar que el precio va a continuar, vale? O sea, si esto se ve igual o mayor, 
+
+Speaker 2 (00:28:23):
+Ajá. Me refiero que que, por ejemplo ahí, cuando ya está ya, digamos que ya llegó allá arriba y tenía el volumen, [00:28:30] eh, bajo no como lo había expuesto. Y de ahí se supone que ya estamos esperando la ruptura del cuello. Exacto a esa fecha, si el volumen habría que también vigilarlo, no si volvió a subir o si volvió a bajar, 
+
+Speaker 1 (00:28:45):
+Indicaría 
+
+Speaker 2 (00:28:46):
+Mucho que se van a 
+
+Speaker 1 (00:28:46):
+Dar aquí. Lo que sería, bueno, ya es más opcional, osea, porque no siempre se da, sería de que el precio justamente tenga mientras va cayendo el por qué no te pegs este mientras va cayendo el [00:29:00] precio que en esta zona tengas un aumento. Ahora sí, con respecto al pico anterior y sea igual o mayor, o sea, si ves que va aumentando ahora el volumen conforme va rompiendo, eso sería una confirmación incluso más ideal de que el precio va a romper. O sea, porque digamos que la intención de las ventas, o sea la intención de perdón, no de las ventas, sino del volumen, va fortaleciendo más el camino de las ventas, pero realmente, realmente es que ya es un poquito de más. Esto para mí es mucho más importante. O sea el comportamiento del volumen en las zonas, o sea de comportamiento, [00:29:30] vale, porque desde aquí te está diciendo que ya no están los suficientes compradoras, por lo cual incluso desde antes te podrías adelantar y aparta de que yo no abriría una nueva posición en largo. 
+
+Speaker 1 (00:29:39):
+Más bien estaría empezando a recorrer stops para agarrar las posiciones en corto. Vale, esto aplica tanto si es alcista como si es bajista como es esto osea que si el precio va porque recuerden que el volumen no tiene color, el volumen simplemente te está marcando el número de transacciones, por lo que si yo viese que cuando [00:30:00] el precio está cayendo aquí, tal cual el volumen para este punto es mayor, o sea, en este pico, y cuando vuelve a intentar bajar el volumen es menor, aunque sea bajista, es exactamente el mismo caso, vale? O sea, si yo creo que el volumen se está quedando muy corto para el segundo intento de la ruptura de los mínimos, es exactamente lo mismo, okey? Porque recuerdan estas barras solo tienen color para que tú las identifiques con respecto a esta. Pero esto representa compras y ventas es más para que se entienda. Tú no puedes [00:30:30] comprar algo si no lo estás vendiendo. O sea que en este punto hubo exactamente el mismo número de compras y de ventas igual acá hubo exactamente el mismo número de compras y de ventas. No puedes tener más ventas que compras porque quién te las vendió? Si me explicó? 
+
+Speaker 2 (00:30:44):
+Sí, sí, sí, 
+
+Speaker 1 (00:30:45):
+Son son transacciones cerradas, okey? O sea, a fines prácticos para que se entienda el volumen, realmente es gris, okey? O sea, no tiene realmente a indicadores que si te marcan la presión de compras y la presión de ventas, pero el volumen tradicional solo son transacciones [00:31:00] tan tan pá. De hecho, como ves aquí, te habla de millones, no hasta cuántos millones se han transado en esta durante estas barras. Okey? Entonces, si tú ves que en esta bajada se ha transado tanto volumen, y en el segundo intento es menor, o sea que no fue igual o mayor, entonces tú estás diciendo que tú ya puedes inferir. Pues que la presión o que el interés en la bajada ha caído mucho, por lo que lo más probable es que tú tengas un rechazo al cista y es el mismo principio, operaríamos a la ruptura con [00:31:30] pul del cuello y el objetivos a los tres cuartos del punto más cercano al cuello. Dudas hasta acá con confianza, een leche, leche, 
+
+Speaker 2 (00:31:43):
+No por culpa. Vamos. Bien, 
+
+Speaker 1 (00:31:46):
+Perfecto. Bien, esto es, ahora sí que el doble techo tradicional o el doble suelo es el mismo patrón. Solo cambia. Pero recuerdan esto es bien importante. En verdad crean esto es bien importante. Recuerdan categorizar [00:32:00] los bien? O sea, esto es un patrón de reversión porque miren, ahí va el ejemplo pa, que se por qué hago tanto lata con esto. Patrón de reversión, correcto. Vale. O sea, este de aquí, qué pasa si yo veo que el precio va bajando pa y de repente cuando sube, hace esto y que tú digas ah, pues esto es un patrón. Voy a operar aquí mi doble techo. Esto es un doble techo válido. 
+
+Speaker 2 (00:32:26):
+No porque no, no [00:32:30] una caída más. 
+
+Speaker 1 (00:32:31):
+Sí, exacto. Aquí la tendencia principal es bajista. Y al rebote de esto, esto estaría trabajando como un patrón de continuación, no? Y créanme por algo. No se llama patrón de continuación. Si no es un patrón de reversión, entonces se los digo porque he visto cada burrada loca que dicen algunos youtubers de que ponen tazas de, por ejemplo, ahí vamos a a otros más ahorita vamos privado. Hablar a las revers versiones yita les digo algunas casos de, de vamos a llamarle [00:33:00] horrores, horrores técnicos que marcan algunos rá, no? Okey, pero son de reversión. No son de continuación. Bien, el este puede mutar algo que se le conoce como triple techo, okey? O sea que el precio pa baja, no a romper baja y pa, okey, este triple techo se los voy a eliminar porque ya ven que han dicho hay un triple techo, hay un triple fondo. Algunos lo dicen, pero saben que en la práctica, estas cosas son canales, [00:33:30] okey? O sea que de una vez me adelanto esto, olvídense, o sea, es doble, techo, doble, doble, como se llama doble suelo. Ya cuando tienes un triple, es mucho más práctico verlo directamente como un canal hecho. 
+
+Speaker 1 (00:33:47):
+Va vale. Pues primero, doble techo. El segundo que vamos a ver es el muy, muy, muy conoci. Pam, pam, pam, pam, [00:34:00] quién conoce este? Tiene nombre de chap, hombre. Ese hombro exacto es hombro cabeza hombro que en inglés es g and shoulders. Okey, cuando vean esto ya o recuerdan el el champú y listo, no queda shoulders. Ok, se le conoce igual. O sea, esto es un patrón fallido de continuación y que creen, osea, este, pero bueno, primero que nada, como se trabaja de una manera tradicional, [00:34:30] tu tienes que justamente entre estos dos picos aquí, no forzosamente el cuello va a ser horizontal. O sea, a diferencia del doble techo, el cuello en el hombro que a hombro no necesariamente tiene que ser horizontal aquí tu tienes que unir los dos puntos de abajo. Y ese va a ser tu cuello, por lo que si este cuello, o sea, hubiera quedado por acá, hubiera sido válido que tú pusieras tu cuello ha sido inclinado hecho. 
+
+Speaker 1 (00:34:58):
+Okey, bien, [00:35:00] bien, ya que tenemos el cuello, al igual que la otra, se opera la ruptura solamente que de manera tradicional te marca la entrada a la ruptura de este cuello y el stop los se pone por arriba del hombro derecho y se va a proyectar el objetivo de la cabeza al cuello y en el punto de ruptura. Vale a que si rompe por acá exactamente, ahí estaría proyectando al uno uno hecho, ahí es donde quedaría. Okey, [00:35:30] esto al uno uno, como ven si lo operamos así, tenemos este mismo conflicto, okey? Los ratios suelen ser negativos. Por lo tanto, como creen que lo vamos a operar nosotros 
+
+Speaker 2 (00:35:46):
+Igual con un gatillo no pull back, 
+
+Speaker 1 (00:35:48):
+Efectivamente vamos a operarlo al pullback. Y al igual que en el anterior, vamos a esperar hasta que rompa este pullo hasta que lo complete. Y vamos a atrasar nuestro objetivo a los tres cuartos, por [00:36:00] lo que estaríamos trabajando, por ejemplo, más menos por ahí. El stop los va por arriba del patrón si está muy cerca de la línea por arriba de la línea, luego platicaremos de eso cuando hablemos de los patrones y el take profit. Pues lo proyectamos acá a los tres cuartos, por lo que fíjense curiosamente por cambiar este trabajo, este tipo de de comportamiento. Entramos después y salimos antes y con mejor rendimiento va que va, 
+
+Speaker 2 (00:36:26):
+Sí, va, 
+
+Speaker 1 (00:36:27):
+Está bien. El número que por les digo en el [00:36:30] trading en todo esto, no se preocupen tanto por el porcentaje preoc cense más por el radio porque ya cuando platicamos de la fórmula de gestión de riesgo, nos va importar dos pepinos, cuánto esto los tenga o cuánto porcentaje haya? Porque vamos a poder sacar tanto dinero en una operación que se mueva un punto 15%, como en una operación que se mueva el 150. Okey, gracias a qué vamos a saber cómo, cómo hacer los tamaños de la posición. De eso lo vamos a platicar luego pa, qué va? Entonces? Claro, es [00:37:00] el hombro que hombro hasta acá, o sea, nadamos el punto detrás del pullback. 
+
+Speaker 5 (00:37:07):
+Sí, sí. 
+
+Speaker 1 (00:37:08):
+Bien, algunas cosas a tomar en cuenta siempre desarrolla pullback. No siempre lo desarrolla, pero te lo voy a poner así de cuando se logra el objetivo siete de 10 veces va a ser un pullback, por lo que en las veces en las que no lo haga, yo lo prefiero dejar pasar porque es tan común que haga el pullback que muchas veces tú entras anticipadamente. Y como tú entras anticipado, no [00:37:30] puedes colocar tan cerca de la línea de tu stop los sino tendrías que colocar lo técnico que te, eh, digamos que afectando el rat, por lo que las veces en las que se llega ahí sin hacer el pullback, yo prefiero dejarla pasar. O sea, dijo que se vaya y estoy cazando otra figura chara, otro patrón para entrar con confianza porque mira la el chiste del trade no es que operes absolutamente todas las operaciones que veamos en el back testing sigue aclaro, pero para back testing, pero en la realidad tu no tienes que operar todas las operaciones, sino que tú vas a entrar en aquellos [00:38:00] que tengan la mejor calificación de operación justamente para que sea ahora sí que en lugar de trabajar en una que, oye, fíjate que esta me el 50 50, eh, no vamos a entrar en aquí que nos es en el 70 por ci, o sea de siete vez de 10 veces que tiramos la moneda siete se ganan, porque así es como podemos empezar a hacer gestiones de riesgo que nos permitan vivir de esto y cada vez empezar a sumarle más, más capital, más riesgo. 
+
+Speaker 1 (00:38:22):
+No, chica chi. Entonces no, no siempre hace pool, pero nosotros solamente vamos a operar. Si hay pull, si no hay pool, [00:38:30] la dejamos pasar hecho. 
+
+Speaker 1 (00:38:35):
+Si no, tal vez sí. Sí, no pool, no. Ba. Exacto. Exacto. Así no hay pool. No, no le entramos ahora algunas cosas a tomar en cuenta, como les dije, el cuello puede estar inclinado, pero fíjense lo que les voy a decir. El cuello siempre tiene que estar inclinado en contra del desarrollo posterior del patrón. Cómo va esto a ver para que entendamos [00:39:00] esto es un patrón de reversión. Vale? O sea, quiere decir que la tenes iba para arriba y después del desarrollo del Pat patrón esperaría que fuera la baja. Ok, entonces yo me voy a figura, yo me voy a fijar cuál sería el desarrollo posterior del patrón y el cuello tiene que ser horizontal o inclinado en contra de esta dirección. Si está inclinado a favor de esta dirección, no lo voy a operar. Ah, chis, cómo va esto? A ver, vamos a platicar otra vez. 
+
+Speaker 1 (00:39:27):
+Aquí está mi tendencia. O sea, vengo de una tendencia al chista. [00:39:30] Entonces el desarrollo va hacia abajo, no estación de poder estar, eh inclinado el cuello horizontal o hacia arriba, no? O sea, porque si el desarrollo del precio vas hacia abajo, la línea podría estar desarrollada, inclin hacia arriba y vamos bien. O sea, podría estar así. Y vamos bien. Podría incluso estar mucho más exagerado el cuello. O sea, podría estar así. Bueno, bien, parece hombro. Sería por acá y trazar el cuello aquí sería correcto. Vale, lo que ya no es correcto. Y debemos agarrando [00:40:00] las manitas y quedarnos quieto es cuando el desarrollo, si no es horizontal, eso lo digamos que lo máximo permitido que sea horizontal porque el desarrollo base abajo no, pero si el cuello estuviera apuntando hacia abajo, o sea en dirección del desarrollo potencial, entonces no lo vamos a operar. Va que va por qué? 
+
+Speaker 1 (00:40:22):
+Porque indirectamente, aunque todavía no sea muy obvio, sacaban desarrollando cuando tenemos inclinaciones de esta manera, patrones de continuación, [00:40:30] entonces puede que nuestros patrones no se logren, okey, miren rápidamente se los voy a decir, si yo quisiera este trade tal cual yo tendría que proyectar igual de la cabeza al hombro, igual cuello, perdón, lo proyectó al punto de ruptura y yo podría ir, esperar que llegue hasta acá el precio. Pero en la realidad es que esto no va a pasar porque porque esto a su vez podría estarme formando canales descendentes. Podría estarme formando cuñas. Podría estar ahorita que las veamos. Van a ver. Entonces va a ver mucha dificultad en que el [00:41:00] precio realmente desarrolle su camino libremente hacia abajo. Si se entiende esto. 
+
+Speaker 5 (00:41:06):
+Sí, 
+
+Speaker 1 (00:41:08):
+Sí. Si tienen cualquier duda, nos regresamos tanto como sea necesario. Pero sí, quiero que entiendan esto. O sea, entonces, si yo tengo un patrón de reversión en caso de del hombro, cabeza hombro puede estar u horizontal o en contra, o sea, si esto vas hacia abajo, entonces yo puedo operar siempre y cuando la inclinación del cuello vaya hacia arriba, si vas hacia abajo, ya no lo voy a dejar pasar o no lo puedo operar al menos como un [00:41:30] hombro cabeza, hombro hecho, esto es para evitarme, montón de falsas entradas va que va. Y entonces ahí tendríamos entrada más o menos por ahí. Ahí sería válido, okey, ahí incluso más aba, bajito, válido, perfecta. Y ahora chequee, aquí viene la magia de esto, el hombro que a hombro cuando es válido, te lo grita desde antes porque tiene un comportamiento muy similar en volumen al hombro, cabe al doble techo solo que es más evidente porque tienes una oportunidad incluso [00:42:00] más. 
+
+Speaker 1 (00:42:00):
+Entonces, para esto igual nos vamos a fijar en el volumen, por lo que en el primer pico, este va a ser nuestro volumen clave. Este le vamos a llamar el volumen de referencia, vale? O sea, el volumen de referencia va a ser el del hombro izquierdo a partir de ahí. Si yo veo que para la la cabeza, el volumen es igual o menor desde ahí, yo voy a sospechar que el precio no va a desarrollar el camino en la dirección de la que originalmente, o sea antes de que sucedan las cosas. Yo ya puedo sospechar que las cosas no van [00:42:30] bien. O sea, si yo creo que el volumen es ligeramente, o sea igual o menor desde ahí digo, mmm, esto no lo va a lograr, vale, o sea, no fue un doble techo porque no se quedó la misma altura. Si lo hubiera hecho directamente, diría esto va a ser un doble techo, pero no, digamos que sube, baja y sigue desarrollando la subida. 
+
+Speaker 1 (00:42:46):
+Y entonces en esta subida, claramente yo veo que el volumen se queda corto. Ya solo esperaría mi confirmación para el tercer. O sea, sobre todo si desde aquí no rompe. Si desde aquí rompe, incluso yo estaría buscando operaciones, no con canales ascendentes, luego se los explico. Pero, pero si el precio [00:43:00] ahora sí que rebota nuevamente al alsa no, no teníamos esta línea todavía, vale, o sea, rebota el alsa y ya para hoy, te lo voy a dejar ya para cuando el volumen en el tercero, o sea igual o menor, osea que claramente no se equiparó al del primer eh al del primer hombro, casi siempre lo hace menor, incluso desde aquí cantado que va a ser un hombre, un hombre cabeza a hombro que tiene alta probabilidad de desarrollar su objetivo hacia abajo. Si que sí, o sea, cuando vemos que el volumen va cayendo en cada uno de los nuevos [00:43:30] picos que desarrolla el hombro, que a hombro desde ahí es nuestra confirmación. 
+
+Speaker 1 (00:43:34):
+O sea nuestra validación, vamos a decirle con volumen de que las cosas no van bien y a la ruptura del cuello es una excelente entrada en corto de igual manera, ya saben, vamos a trabajar al pullback y vamos a proyectar ahí sí de la cabeza al hombro, o sea, pero lo vamos a proyectar hacia la derecha, vale, o sea, no hacia a la izquierda. O sea, no, no cometan el error de que es cabeza a la izquierda y ahí proyecto no, sino que tiene que ser a la derecha. Okey, [00:44:00] ven, quede un poquito más corto. O sea, en pocas palabras, aplicamos lo mismo, el camino más corto, osea, lo que te dé menos extensión entre la cabeza y el cuello. Esa es la que vamos a tomar como referencia para que justo en el punto de ruptura, no en el pullback, sino donde está la línea y tantito ahí donde le está rompiendo. Ahí lo ponemos exactamente en la línea. Ahí es donde vamos a proyectar el objetivo. Vale, ose, que sería del punto osea de la cabeza al cuello. El punto más corto es este no es este. O sea que es este. Y luego lo proyecto justo [00:44:30] al rompimiento osea donde lo haya roto. Ahí lo pongo. Y mi objetivo va a ser a los tres cuartos y entramos con pullback hecho, si no, tal vez más o menos 
+
+Speaker 1 (00:44:41):
+Fácil, 
+
+Speaker 2 (00:44:42):
+Se habría que retrazar esta línea que estás trazando no como para ver realmente donde sería el punto de ruptura. 
+
+Speaker 1 (00:44:48):
+Sí, es muy importante. De hecho, hay una herramienta en específico para eso. O sea, yo casi no lo ocupo directamente. Yo pongo una línea entre estos dos, pero si tú te vas aquí a la parte de es el cuarto, aquí [00:45:00] hay uno que se llama cabeza y hombros. Vale, fíjate que cuando tú la at trazas en automático te va a poner la línea, o sea hombro izquierdo, cabeza y mira, ves en cuanto tú bajas solito, solito, solito, ya para cuando va a ser el punto, ya te pones esta línea para que sepas dónde va a estar el cuello. 
+
+Speaker 2 (00:45:16):
+Ah, okey, okey, 
+
+Speaker 1 (00:45:18):
+Okey, cuello y listo. Ya vieron. Entonces, justamente para cuando vayas trazando ahí es el punto de ruptura. Va que va 
+
+Speaker 2 (00:45:27):
+Vava. 
+
+Speaker 1 (00:45:29):
+Digo, ahí lo puedes [00:45:30] tener. Se ve bonito. Yo la verdad, nada más tras una línea, no, pero ya es por práctica. Ustedes pueden tra hacerlo tanto como lo necesiten y les va a servir aquí. Lo importante es recordar que la línea, o sea, es hasta que rompe la línea con pullback, es que nosotros vamos a entrar y que la línea tiene que estar inclinada en contra del desarrollo, okey? Porque si está inclinada a favor del posible desarrollo del hombro, cabeza a hombro, no lo vamos a operar porque esto no no va a acabar logrando caer, sino van a ver que se va muy probablemente [00:46:00] a frenar antes de lograr el objetivo. Vale, esto no lo dice la literatura. Esto lo decimos nosotros por la estadística que tenemos y no de pocas operaciones. No les voy a exagerar. Hay miles de operaciones en ese ba va que va si michi se ríe porque dice me consta, me consta, ok, esto está fácil. 
+
+Speaker 1 (00:46:23):
+Y esto lo mismo aplica. Recurren que el volumen no tiene color, por lo que si yo este desarrollo, pero en sentido contrario, aplique [00:46:30] exactamente lo mismo. Sea que fuera la caída hombro, luego para el co, la cabeza más corto igual, miren aquí. Tendría que estar inclinado en contra de o sea, pam, pam, okey, o sea aquí, cuál es el desarrollo hacia arriba? Por lo que la línea está inclinada hacia abajo. Esto es un hombre que hombro válido. Sí, vale, si el hombro estuviera, o sea, yo tuviera que inclinar el cuello y va en dirección del desarrollo, entonces no lo voy a operar porque lo más [00:47:00] probable es que no se desarrolle el precio al objetivo que yo espere. Sí que sí. 
+
+Speaker 2 (00:47:05):
+Sí. 
+
+Speaker 1 (00:47:07):
+Vale, dudas. Hasta acá están fáciles, no? De todas maneras, me interesa que esta esta de hoy. Si la repitan hasta que, o sea, casi casi que estén durmiendo o que vayan con la novia o el esposo. Y qué estás diciendo tú que es el hombro cada vez a hombro? El volumen 
+
+Speaker 2 (00:47:21):
+Como loquito de centro. 
+
+Speaker 1 (00:47:23):
+Sí, caray es que van a ver, claro, es que mire la ventaja. Y la maravilla de la [00:47:30] etapa dos es que hay que hablar claros. La etapa uno es muy cuadrada. Por eso yo les digo que ante la duda, siempre apliquen a la etapa uno, porque si algo no, no tienes claro, tú te esperas a las reglas y las cumple o no tan tan la parte dos es más interpretativa, okey? O sea, vamos a a detectarla con las líneas osea con los movimientos, pero aquí es cantado y seguro que van a ver que entre ustedes, cuando comparan sus sus gráficos, no van a detectar los mismos patrones de la misma manera. Y eso está bien. O sea, no hay problema. Lo que [00:48:00] yo quiero que logremos es que justamente, oye, por ejemplo, sabes que eik es buenísimo, detectando más dobles, eh, techos, eh que nada. 
+
+Speaker 1 (00:48:07):
+Entonces, en lugar de que, por ejemplo, John el es buenísimo con las cuñas marle y es buenísima con con los triángulos simétricos, entonces, en lugar a que diga no todos tienen que detectar todas las figuras con la misma efectividad. No, no, no. Más. Bien, vamos a hacer que Siri, que es buenísimo con los dobles techos. Le saques tanto jugo a eso como puedas sillon es buenísimo con con las cuñas igual. O sea, si marle ni con [00:48:30] con los triángulos. Lo mismo. Osea. Entonces aquí lo que me interesa más bien es que la estadística te de números tan contundentes que tú puedas con toda la tranquilidad del mundo, ignorar cuando detectas un patrón que sabes que no te da la efectividad que tú necesitas. Vale, o sea, aquí lo que vamos a hacer es poner un filtro para operar solo lo que esté. Ahora sí que vamos a hacer los trade más ventajosos del mundo solamente si, si nos aporta tantas ventajas como a nosotros nos guste, lo vamos a tomar en cuenta, sino o sea, en verdad, cada vez que empezamos a hacer un trade, tenemos [00:49:00] que jugar como shark tank de que ver tú qué patrón me estás ofreciendo que cuáles son mis riesgos, cuáles son mis posibles ventajas? 
+
+Speaker 1 (00:49:07):
+Y si no me convence, sabes qué está padrísimo tu proyecto, pero yo paso, okey, baja. Entonces, y lo llam. Este país se hotel, te los debería verlo de vez en cuando. Está divertido. Bien, entonces el primero ya quedamos doble techo. El segundo hombro, cabeza hombro. El volumen es clave aquí. Recuerden, el volumen es el que te va a decir por qué. Porque si tú tienes un patrón en [00:49:30] el cual tú tienes volumen, vamos a ponerla aquí, pa, okey. Y tú tienes volumen alto. Acá vamos. Y tienes volumen más alto acá. Esta no me da la confirmación que yo necesito. Entonces para el tercero, podría ser que el precio baje tantito y vuelva a revertir, o sea, sobre todo si aquí yo tenía bastante volumen. O sea así también vuelvo a tener más volumen porque a veces pasa y tengo también tanto volumen en el hombro derecho. 
+
+Speaker 1 (00:49:54):
+Cuando yo veo esto, los dejo pasar porque a pesar de que luego si rompe y luego si cumple, muchas veces [00:50:00] se queda muy truco. Y entonces rompe tantito y acaba yéndose con bastante fuerza oose acaba yéndose después ya por el contexto, se ve como si hubiera sido nada más ruido. Vale, entonces yo sí opero nada más hombros, cabeza a hombros cuando tengo que el volumen va cayendo en cada uno de los picos. Y para esto, fíjense el chiste es de que aprendamos a trabajar en los movimientos. O sea, conforme se dan los movimientos, es que nosotros vamos a abrir el comportamiento más. Miren aquí rápidamente cheque, cheque, cheque. Voy a bajar tantito de para que noten [00:50:30] algo bien mágico que pasó acá a ver algunos de los patrones. Bueno, aquí en día, semanas detectan de los que hayamos visto 
+
+Speaker 2 (00:50:42):
+Doble techo, 
+
+Speaker 1 (00:50:44):
+Doble techo. Ahora fíjense los puntos clave. Vamos a ver chequee para esta altura. El volumen promedio estaba por aquí, okey, en esta zona ya vieron, no voy a poner por aquí. Vale, este era la altura del volumen para mi primer pico. [00:51:00] De hecho que yo tuve un volumen más alto, pero este ya está la parte baja. O sea que este ya no me interesa tanto, es este el vol? O sea, cuando ustedes aprenden a ver el volumen, tienen que verlo por zonas. O sea que esta es la zona. Y miren, esta es la zona del volumen. Estamos de acuerdo? Sí, 
+
+Speaker 2 (00:51:13):
+Sí, va 
+
+Speaker 1 (00:51:14):
+Por acá, vale? Incluso si lo poco más bajo va por acá. Pero ahora fíjense como se ve el volumen en un pico que curiosamente está más alto que el anterior. Entonces, qué te si esto fuera un movimiento sano? Qué tendría que haber visto yo en el volumen? Casi es que tengo un precio más alto, 
+
+Speaker 2 (00:51:30):
+[00:51:30] Igual o mayor el volume 
+
+Speaker 1 (00:51:33):
+Igual lo mayor porque hubo o al menos los mismos interesados o más. Pero aquí cuando yo pongo la línea de referencia, cómo se ve el volumen en esta zona? 
+
+Speaker 2 (00:51:40):
+Si no ya más desgastado. 
+
+Speaker 1 (00:51:43):
+Entonces, a partir de ahí era rompimiento. Vamos a ver cuál era mi cuello aquí. Vale, entonces proyectamos del punto más alto, no, verdad? Del punto más bajo. Pues del punto más bajo su proyecto al cuello y del [00:52:00] cuello para acá. Vale. Y ya sé que parece brujería, pero ya vieron que quiso justamente el precio acá. 
+
+Speaker 2 (00:52:07):
+Si, si, claro. 
+
+Speaker 1 (00:52:10):
+Ok, entonces por eso es que nosotros marcamos a esa estadística. Osea, perdona esa zona porque la estadística nos favorece. Entonces, en lugar de pintar el número, te hubiera dicho que era acá tolos por acá arriba. Y entonces este trade te hubiera quedado más o menos de que entro a la ruptura tolos hubiera quedado acá. Pam y take profit al uno uno [00:52:30] de memento ahí seguirías, no. O sea, no te hubieras sacado, pero tampoco hubieras ganado nada. En cambio aquí con pool. Pam, pam, pa entrada va después tolos. Habría que ver si es válido este pul nada más, pero tolos va por acá. Y el take profit a los tres cuartos, por lo que miren cuál es la esperanza matemática de cada uno en el primero tenemos una esperanza del punto 35 a uno osea por cada dólar que yo arriesgue podría ganar 35 centavos. Vale? Y no habría salido de la operación, sea, hubiese [00:53:00] estado en casi ganancia. Y ahora voy en casi mucha pérdida, no? En cambio, la segunda cobramos al que son, pues, cuatro veces lo que teníamos en riesgo de la otra no, o sea más bien el el beneficio hecho. Entonces, 
+
+Speaker 2 (00:53:16):
+Sí, oye, vi ahí. Me surge una, una duda justo ahorita como lo lo estás, como, digamos que se hubiera operado esto y que mencionaste lo lo del pool, esta misma proyecciones, eh? Para para ver un pool, obviamente [00:53:30] habría que bajar a días o a cuatro horas, pero esa misma serviría. 
+
+Speaker 1 (00:53:35):
+Tú tienes que de en el free mayor cheque. Se chequen esto. Que bueno que lo dijiste, eh, nosotros vamos a irnos para trabajar porque mira, nos estábamos adelantando tantito, pero que bueno que lo mencionaste. Por ejemplo, este frame, este patrón se detecta claramente en semanas, no? Entonces tú tienes irrte al frente donde mayor, o sea, el mayor friend, donde puedas ver claramente el patrón. Si ya te subes a uno donde ya se ve todo amontonado demás, o sea en el que ya esto, por ejemplo, ya no me [00:54:00] se me parece tanto, osea, todavía se ve como un doble techo. No, pero yo la verdad, lo veo más claro en semanas. De hecho, también lo podías trabajar aquí en días. Pero a ver, por ejemplo, si me subo, a qué te gusta ver un año aquí? Pues no hay doble techo alguno? No, aquí no hay nada de nada. Entonces, donde tú lo trabajas en el mayor donde GATS más en donde lo veas ahí proyecta y ya tú lo podrías. Trabajar en France menores va a depender de qué líneas tengas porque recuerda que esta línea la teníamos pero de semanas, pero trabajamos el mapa. Entonces es donde lo [00:54:30] podríamos trabajar en semanas y días. 
+
+Speaker 1 (00:54:34):
+Sí. Vale, entonces sería en esta, pero sí, la proyección sigue siendo la de la figura como tal como completo. Vale, de hecho, fíjense que la etapa dos vamos a trabajar con mucho, algo que se llama convergencia, pero eso se los voy a platicar después. La convergencia es uno de sus mejores amigos. Vale. Pues ahorita nada es para ver lo de los objetivos. La vieron? Hay caso práctico aquí hecho. 
+
+Speaker 4 (00:54:55):
+Sí. 
+
+Speaker 1 (00:54:57):
+Dígame 
+
+Speaker 4 (00:54:58):
+En el en el doble te hecho, [00:55:00] eh? Porque en el hombro cabeza, hombro, podemos, el cuello puede estar inclinado en el doble techo. Siempre es horizontal, 
+
+Speaker 1 (00:55:07):
+Horizontal. Siempre, siempre ese estilo no puede ser inclinado como cabeza. O sea, como, como se llaman, como doble techo, lo puedes operar como otra cosa. Pero cuando es otro patrón artista, claro, por qué? Ahorita, por ejemplo, este este, este es un doble techo tal cual no, no hay falla cuando va inclinado. Casi siempre va a ser o canales [00:55:30] o triángulos. Vale, pero el doble techo y el doble suelo a fuerza, a fuerza a fuerza. Es el el cuello horizontal en el hombro. Cabeza, hombro, no, pero sí, tiene que estar inclinado hacia arriba. No se vale que esté inclinado. Ahora sí que como les mencionaba, no. O sea, no, no puede ser inclinado a favor del desarrollo posterior. Vale, ahorita van a ver por qué ahorita que platicamos de los demás patrones. Okey, dudas en el hombro. Cabeza hombro. 
+
+Speaker 2 (00:56:00):
+[00:56:00] No, no, 
+
+Speaker 1 (00:56:00):
+No, no, no. Bien, vamos al siguiente. Este está facilito cuando el precio va subiendo y nos forma un canal ascendente. Okey, cuando yo tengo canales ascendentes, papá, aunque chuco me quedo este canal hoy te lo va a adaptar. Van a ver que la maravilla es más en alguna ocasión. Ya se los había mencionado. No sé si recuerdan que si a mí solo me dieran a trabajar un solo solo patrón de todos, cuál sería los canales? Porque el precio se mueve casi siempre en canales casi siempre. [00:56:30] Entonces, vamos a diferenciar porque van a notar que el canal es el, la única figura que está en los tres grupos está en los grupos de reversión de continuación y neutros, todo va a depender del contexto para esto de una vez, les voy a platicar cuáles son las tres formas en las que existe el canal, vale? De una manera tradicional, ya sea que tenga ahora sí que algo que se le conoce como hasta o no. 
+
+Speaker 1 (00:56:56):
+Si yo tengo un canal que es completamente horizontal, no importa [00:57:00] que venga de acá porque mira más fácil, neutro, ok, canales horizontales neutros, ok, no importa que vengan de una gran caída o de una gran subida. Si tú, en algún momento ves que hay un canal horizontal, tienes un fifty, o sea, puede romper para arriba, puede romper para abajo tan tan okey ahí si no hay de otra hecho. Entonces, para esto, vamos a tener los siguientes objetivos. Primero que nada, sepan que se puede opera de manera interna, [00:57:30] pero ahorita vamos a platicar más de las extensiones. O sea, cuando se rompe, entonces de manera tradicional, tú debes entrar, no importa por donde rompa al rompimiento con el stop los por debajo y proyecta la amplitud del canal hacia la ruptura. Okey? Pues es la manera tradicional, se las comento porque si alguien les digan sí, sí, ya sé que es así, pero no lo voy a operar así. 
+
+Speaker 1 (00:57:52):
+Okey, entonces, como cree que lo debamos operar nosotros con lo que les acabo de platicar el doble techo y del o cabeza hombro igual como [00:58:00] el en el pool con pool exactamente con pool solamente que acá es bien importante esto como, vamos a atrasar el objetivo porque fíjense que vamos a agarrar la dinámica de este canal y la vamos usar para cualquier objetivo que, o sea, para cualquier variación que veamos del canal. Entonces, para esto voy a atrasar igual mi extensión de Fibonacci, y voy a poner del punto más bajo al punto más alto del canal. Pero es bien importante que esto sea perpendicular [00:58:30] a esta línea media. O sea, yo tengo que medirlo así completamente 90 grados con respecto a mi línea media, vale? O sea, no se vale que lo trae así. No se vale que lo trae así porque me va a dar otras distancias, verdad? Bueno, aquí cuando estoy este horizontal, no, pero cuando lo vea inclinado, van a ver que va a cambiar. Entonces recuerden que siempre tiene que pintar una cruz. Pues una cruz perfecta hecho. 
+
+Speaker 1 (00:58:55):
+Entonces al memento del rompimiento para donde lo haga. Por ejemplo, yo estoy proyectando de abajo hacia arriba para proyectar [00:59:00] hacia allá mi canal, no? Y ya saben, tres cuartos, vale, si fuera hacia abajo, tú tenías que proyectar primero de arriba hacia abajo, igual platito y hacia acá abajo. Y sería si rompe acá con pullback a los tres cuartos hecho. Está bien sencillo, está bien sencillo. Pero ahora fíjense cuando el canal está horizontal, es neutro, o sea, tiene las mismas probabilidades estadísticas de romper hacia arriba que hacia abajo hecho. Pero entonces ahora fíjense cuando [00:59:30] el precio viene de un movimiento alcista de un impulso alcista y el canal se inclina hacia arriba, es más, se los voy a poner tan fácil. Así de sencillo. Los canales suelen romper en sentido contrario de donde apuntan tan, tan para que no se tenga que aprender los demás porque es innecesario. 
+
+Speaker 1 (00:59:48):
+O sea, si yo vengo un movimiento al cista y el precio y el canal ahora que apunta hacia arriba, lo más probable es que el precio continuación tenga rechazos bajistas y eventualmente rompas hacia abajo. Si el [01:00:00] canal que yo veo apunta hacia abajo, lo más probable es que eventualmente romp hacia arriba. Sí que sí, no lo hace 10 de 10, pero sissie de 10 es la ventaja lo que necesitamos saber. Entonces, fíjense a la ruptura de este canal. Vamos a a hacer exactamente lo que hicimos con el canal horizontal. Pero recordando que ahora este es mi punto clave, mi punto medio, por lo que si el precio a partir de acá, por ejemplo, tuvieron una ruptura, [01:00:30] cómo voy a proyectar el objetivo? Pues voy a tomar la extensión de fibo y voy a tomar el punto más alto. Y como sé que voy a poner un punto más bajo, no lo voy a poner así. Okey, ya sea, no lo voy a poner en 90 grados con respecto a la pantalla. No, no, no, no, no es más notó, si yo hago esto y rompe acá, este es de aquí, sería mi objetivo a los tres cuartos. Vale? Pero si luego como es correcto que es no, porque es esto que acabo de hacer aquí, es el equivalente que hubiera tomado el objetivo de acá para acá. Están de acuerdo? 
+
+Speaker 1 (01:01:00):
+[01:01:00] O sea, aquí lo giré nada más. Pero es como si, si yo esto lo rotara a que el canal quedaba horizontal, mi objetivo estaría así ocho eco, no? Pues aquí lo que exageré más, pero se por aquí, no está bien. Es que lo que te diría que hacer 90 grados con respecto a la media, o sea que tiene que quedar aquí, vale, de tal manera que si yo lo giro, o sea, quede así, verdad chiqui chi, o sea así, no, sí, [01:01:30] aquí, platito mal 90. O sea, tiene que formar una x aquí. Una cruz, perdón, cruz, pam, pa. Ahora sí. Y ven como el objetivo, y es otro, o sea, no cambió tanto en esta ocasión, pero a veces si cambió un montón, entonces yo me hubiera quedado con el stop volando. Si tocaba, así como vieron en bitcoin, no que toque exactamente el 75 y regresa. Entonces eso otro el target. Entonces aquí me hubiera quedado largo aquí. Yo lo hubiera tenido que apuntar aquí. Sí, 
+
+Speaker 6 (01:02:00):
+[01:02:00] Sí, 
+
+Speaker 1 (01:02:02):
+Vale, fácil. Ahora tips con este el volumen cuando son patrones de tapa dos, el volumen es la clave porque te va ir dando la pauta de cómo van las cosas. Entonces, al igual que en la anterior, si yo veo que aquí tengo un pico que va subiendo ose, cada vez que yo tengo un máximo, tendría que mantenerse el promedio de volumen, no más. En cambio, si yo veo que el volumen va quedándose corto, yo voy a ir sospechando que eventualmente el precio ya no va a lograr superar. Sí, que sí. Vamos a poner un [01:02:30] poquito más arriba y que va por acá volumen, volumen. Y si ya para acá va incluso más pequeño, tú ya casi estás esperando nada más. La ruptura del canal para entrar en corto con todo. Vale. Ahora como tip, fíjense que el canal te va dar muestras de que algo no va bien cuando ya no logra completar sus recorridos cada vez que tu veas que se completa un recorrido. 
+
+Speaker 1 (01:02:53):
+Ah, bueno, ahí sigue dando la pelea. Pero cuando ves que en una de esas, el precio se queda por acá y ya no alcanza subir, [01:03:00] sobre todo cuando ven que coincide muy bien entre las medias y el pico superior. Esto es un primer semáforo, así de que prepárate, prende máquina y empieza a dar el acelerón porque esto ya te está diciendo que el precio ya no tarda en romper la parte inferior del canal. Vale, lo van a notar que es bien común, se empieza a quedar corto. Ya no ya no completa las carreras hasta el otro lado, sino que se empieza a quedar que a los tres cuartos más corto ya cuando el plano ve que está de la media hacia abajo, ya es cuestión de tiempo en que el canal se rompa. Sí, que sí. 
+
+Speaker 2 (01:03:29):
+Ah, [01:03:30] va va 
+
+Speaker 1 (01:03:31):
+Tanto como para abajo, como para arriba, eh? O sea, recuerden que esto que le estoy platicando es, eh, ahora sí que el patron es lo mismo. Si yo, en lugar de ven venir de una bajada de una subida, perdón, viniera de una bajada. Y aquí me hiciera el canal. Es exactamente el mismo principio hecho. El volúmen es igual. Recuerdan que, oye, es que si es si es hacia abajo, así es un canal descendente. El volumen se tiene que ver distinto. No, no, no. Recuerden que el volumen no tiene color. O sea que más bien es la caída del interés cuando hace cada récord, el que nos va a decir que [01:04:00] algo ya no va bien, va que va entonces a la ruptura. Recuerdan pullback y tres cuartos? Sí que sí. 
+
+Speaker 2 (01:04:08):
+Sí, sí, sí. Bien, 
+
+Speaker 1 (01:04:09):
+Esto es como reversión, o sea de reversión, porque porque la tendencia principal es alcista, yo tengo un canal al ascendente. Se le conoce como canal ascendente porque va subiendo, pero no es alcista. Curiosamente, los nombres son contrarios, no porque es un canal ascendente bajista, okey? O sea, porque porque va ascendiendo el [01:04:30] precio, pero la estructura te dice que lo más probable es que tengas un movimiento bajista a continuación, caso contrario hacia el precio, lo estuviéramos viendo. Así sería un canal descendente alcista. Okey, 
+
+Speaker 2 (01:04:44):
+Sí, 
+
+Speaker 1 (01:04:46):
+Perfecto. Eso está fácil, verdad? David dígame, dígame, 
+
+Speaker 7 (01:04:51):
+Eh, buscas también entrada de volumen cuando haz el pulpa, o sea, cuando haz el pullback y y ahí entras vos, estás esperando que el [01:05:00] volumen crezca o o ques que siga así como decreciendo. 
+
+Speaker 1 (01:05:04):
+Mira, no es necesario, pero si el volumen empieza a aumentar en dirección de la operación que estás por abrir, es bueno, siempre es bueno, ok? O sea, yo, cuando voy agu rompiendo justamente cuando va rompiendo en los movimientos bajistas, veo que hay un pico más alto de volumen. Eso es muy bueno para tu operación. Pero solo es una confirmación. No es un requerimiento, okey? O sea, es bueno que lo [01:05:30] veas, pero tú no lo ves. No importa porque la estructura es la que te acaba do, o sea, es la que acaba marcando la pauta aquí. O sea, y siempre se volumen, se corresponde a al a tanto movimiento. No? Por se digo que no es una regla porque no siempre lo hace inmediatamente al rompimiento. A veces, eh, digamos que rompe tímido y ya, una vez que desarrolla el movimiento, es donde ya empieza a ver el volumen fuerte. 
+
+Speaker 1 (01:05:53):
+El problema es que ya para cuando ves el volumen fuerte, muchas veces el movimiento ya se desarrolló, [01:06:00] okey. O sea, a veces se queda muy, muy o sea más bien aquí. Digamos que el volumen te ayuda más a saber que algo no va bien más que para una confirmación de de esa entrada. Okey, o sea, no, no, no, no, no, no, no. Porque mira, por ejemplo, acá el volumen, si te das cuenta aumento, pero ya para cuando había corregido el precio, o sea, muchas veces, o sea, vea de los picos, casi siempre el volumen cuando aumenta mucho. De hecho, yo me fijo más cuando aumenta mucho para Arlo como volumen climático que como memento [01:06:30] de entrada, si no es más bien, te está indicando que algo no va bien. Es curioso, pero el volumen a mí me ha servido siempre como un indicador adelantado. O sea, te dice esto no va bien aguas ya en el memento cuando ustedes desarrollándose en las cosas ya. 
+
+Speaker 1 (01:06:42):
+Mmm. O sea, casi no le precio, atención, vale. O sea, en estructuras menores, sí, porque tú, por ejemplo, vas viendo que cada vez que sube el precio, el volumen ca y cada vez que tiene una corrección, sube, eso te empieza a decir, ah, esto ya se está agotando. Y está empezando a ver un mayor presión vendedora, okey? Pero realmente a nivel de patrón se artistas [01:07:00] mucho en vez de que estés interpretando cada vez que pasando el volumen. Pues simplemente marcas los puntos clave y ves en esos puntos clave que son los finales de movimiento cheques atrás, lo voy a repetir. Los puntos claves son los finales de movimiento. Vale? Pues tú te fijas como se comporta el volumen o el indicador en esos puntos clave. Y con eso vas viendo, si corresponde a lo que esperas. Osea, por ejemplo, punto, es clave. Yo estoy viendo que el precio osea viene de un movimiento pa y termina el movimiento porque termina la caja. 
+
+Speaker 1 (01:07:29):
+Entonces, en este punto clave, [01:07:30] yo me voy a fijar como es el volumen, vale, otra vez, esto es otro punto clave, aunque nos ha tenido un patrón cuando tengo la revelación, entonces yo tengo otro punto clave. Vale? Y otra vez, cuando revierte, tengo otro punto clave. Entonces yo puedo comparar este punto clave con el anterior. Entonces yo tengo que decir, oye, esto es un récord mayor que el anterior. Sí, por lo tanto, tendría que demostrarse mayor fuerza, mayor volumen o al menos el mismo volumen. Entonces, si yo veo que este comportamiento comparativo se da bien, adelante [01:08:00] aquí, por ejemplo, si el precio baja pa, y después yaca el movimiento y vuel avertir, yo veo que aquí hay volumen, y aquí hay mucho menos para que se entienda aquí. Yo tuve un volumen por acá. Vale, voy a poner acá arriba porque se supone supone que es el indicador de volumen. Vale, después cuando tengo el segundo pico, resulta que es muy similar. Vale, cool. Ahora, cuando yo estoy acá en este punto clave, veo que el volumen, por ejemplo, o por aquí mayor, [01:08:30] vale. Y otra vez, cuando vuelva hacer el movimiento y yo compro el volumen, si es mucho menor, qué podría deducir de este comportamiento? Creen que vaya a seguir subiendo o que vaya a bajar. Puede hacer las dos cosas, pero qué es más probable? Estadísticamente? 
+
+Speaker 2 (01:08:47):
+Qué vaya bajar, 
+
+Speaker 1 (01:08:48):
+Qué más aportado que vaya a subir ahí les da el porqué. Por qué? Porque yo tengo un primer récord y yo tengo este, eh razón de volumen cuando yo tengo un segundo récord [01:09:00] y veo esta razón de volumen, es muy similar. O sea, no se ha perdido el interés, vale? Pero aplica lo mismo en contra aquí bajo. Y este es mi récord, okey? Y aquí, cuando vuelve a bajar, el volumen es aún menor y de hecho logra menor recorrido. Entonces, simplemente con esta estructura de volumen donde hay más interés en compras o en ventas, 
+
+Speaker 2 (01:09:24):
+Ah, okey, sí, sí, sí. En compras 
+
+Speaker 1 (01:09:27):
+Sí que sí. O sea, digamos que aquí se mantiene constante, [01:09:30] mientras que en los puntos claves de venta, de hecho es como yo lo comparo, punto clave de compra con puntos clave de compra. Y ahí tunes esos puntos tanto en el precio como en el volumen. Dice ah, bueno, ahí va equiparable. Luego punto clave de venta con punto clave de venta ahí me quedo todo chueco, pero iba bajando. Y entonces tú lo comparas y se, ah, pues no hay, o sea, va disminuyendo el interés cada vez que cae el precio. Entonces que hay aquí? Hay más interés en la presión, compradora? Si, que sí, [01:10:00] por lo que puede esto. 
+
+Speaker 7 (01:10:02):
+Sí, no, yo pensé que era al revés. Como que generalmente en las partes de arriba es cuando se genera la la la presión de venta, o sea, cuando hay más interés de venta, que es por eso también que el precio retrocede, como que ahí se frena el precio. Pues si habría, pero es que, 
+
+Speaker 1 (01:10:19):
+Recuerda 
+
+Speaker 7 (01:10:20):
+Presión compradora seguiría subiendo. 
+
+Speaker 1 (01:10:22):
+Sí, pero qué crees es que el volumen no te dice eso porque recuerda que el volumen sólo te dice el número de transacciones. 
+
+Speaker 7 (01:10:30):
+[01:10:30] Claro. 
+
+Speaker 1 (01:10:31):
+Okey, entonces, qué pasa aquí más? Vienes como, hablemos de transacciones a ver para cuando el precio subió esta zona osea, esta gente que estaba por acá le interesó ar. Todo esto cuando el precio superó la zona a la gente le siguió interesando trader. Toda esa cantidad de dinero. Eso recuerden que no son, o sea, son compras y ventas a la vez. Pues, y esto es dinero que se está moviendo. Vale? Mientras que cuando el precio aquí está bajando, hubo menor cantidad de dinero. Y otra vez, cuando volvió a bajar, hubo menor [01:11:00] cantidad de transacciones o seaa. Qué quiere decir esto que en estos puntos, cada vez que el precio está bajando, hay menos interés en desarrollar transacciones. Al contrario que cuando va subiendo, o sea, compras y ventas. Sí, sí, sí. Pero lo que voy es que hay más interés, hay más liquidez, hay más dinero moviéndose en estas zonas, por lo que hablando de estructuras es más sano, lo 
+
+Speaker 3 (01:11:19):
+Vie en dos partes, no? O sea, estás viendo los puntos altos. Y aparte los puntos bajos, 
+
+Speaker 1 (01:11:26):
+Eso mero es que mira para que se entienda algo, el precio va subiendo y hay muchas [01:11:30] transacciones. Quiere decir que hay mucho negocio, hay mucho comercio. Y entonces, más liquidez recuerda que es más difícil una manipulación se acuerda cuando platicamos del TC del low de con 
+
+Speaker 1 (01:11:44):
+O sea, de que cuando son las operaciones con cierra la bolsa y que solo opera por de la vuelta y eso, entonces quedamos que, por ejemplo, si aquí hay compradores y vendedores, tiene que haber un montón de transacción para que se mueve el precio. Pero cuando me voy a alvar a lo mejor en vez de 10, hay 10, no? [01:12:00] Y qué pasa si esos 10 deciden comprar el precio? Se dispara un montón, pero el volumen como se va a ver si así se ve una barra de volumen de 10,000, una barra de volumen de 10, cómo se va a ver por acá? No. 
+
+Speaker 7 (01:12:16):
+Mm-hmm, sí, sí. Entonces, qué pasa? Claro. Entonces, eh, también está relacionado con con el orden. O sea 
+
+Speaker 1 (01:12:24):
+Exactamente, sí, sí, sí, directamente, eh? Porque todo la todo el volumen pasa por el [01:12:30] orden. Book todo, todo, todo. Pues, justamente si yo tengo una operativa, una subida en la cual realmente de todos los jugadores potenciales, solo hay una parte y cita chiquita. Ese movimiento va bien carente de fuerza, osea, porque no hubo un interés realmente transaccional durante esa subida y por lo tanto, la estructura del mercado se debilita. Y lo más probable es que caiga, que cambia aquí es al revés, no, aquí hubo mucho más interés transaccional aquí. Es como si esto fuera el oficial y elute conter. Y recuerden que por lo general con hay poco volumen, [01:13:00] esos recorridos se los suele comer nuevamente. No sé si me explico más, menos 
+
+Speaker 7 (01:13:07):
+No los confundiendo 
+
+Speaker 3 (01:13:10):
+Ahí es. Ahí son ahí cuando hacen las trampas, no? O sea que, por decir, hacen como que subir un poquito el volumen y después un cae 
+
+Speaker 1 (01:13:20):
+Exactamente porque como es tan fácil, o sea, imagínate que ahora vamos a hablar de otra que en lugar de esto hubiera sido al revés. Sabes que yo que tengo el volumen alcista así [01:13:30] aquí no, pam, después este fue el volumen durante el movimiento bajista. Luego otra vez durante el movimiento alcista fue este. Entonces, mira esto, lo voy a enseñar para la o sea, vamos a platicarlo para lo que acabas de decir de las trampas. Okey, qué quieres ir? Esto que hay muy pocas transacciones involucrar realmente en esta subida, no muy poquitas mientras que hay mucho más en las bajadas. Entonces, si yo quisiera manipular al mercado en una subida con poco volumen, es mucho más fácil porque es lo mismo. Oye, sabes que cuando [01:14:00] aquí están vendiendo, hay 1000 no, por ejemplo, por así decirlo, hay 1000 comprando y vendiendo. Y cuando están comprando en esta subida, hay 10. 
+
+Speaker 1 (01:14:07):
+Entonces yo, como institucional, puedo decir, ah, pues cuánto es el volumen que ocupan en esos 10 polo por tres? Y entonces el precio va a subir porque no hay muchos interesados, digamos que ahorita en ventas, pero una vez que sube sin este volumen, el mercado lo nota y los que no saben es cuando entran diciendo ya ya rompió, nos vamos a la luna. Y los que, si saben, es de que esto no tiene nada de fuerza. O sea, no hubo, casi no hubo dinero. No hubo tanto dinero involucrado en esa [01:14:30] subida de precio que curioso, no sé si se entienda esto porque es la oferta y la demanda, o sea, a pesar de que el precio suba, no quiere decir necesariamente que haya entrado más capital. Entonces, justamente es como que vuelve a buscar el precio porque dice oye, subió un montón, pero realmente el volumen involucrado en esta subida fue muy pobre, que es justamente la parte de la trampa. Entonces, los que no miden esto entran junto con ellos. Y cuando el mercado se la ajusta, pa corrige porque aquí se ve al revés, o sea, el interés comprador [01:15:00] donde hay más líquidos es justamente en las ventas, no? 
+
+Speaker 2 (01:15:04):
+Sí, sí 
+
+Speaker 1 (01:15:05):
+Que es por otra razón por la que cuando regresamos acá, no me da mucha confianza. Esta no, este es el volumen que tenemos para esta altura. Okey, pa, pa, ahí este piquito lo alcanzó. Y con un mechazo, o sea justamente la parte de la caja, o sea que en este memento, no le veo un mayor interés. Vale, de hecho, vamos a ser sinceros. Vamos a a corroborar, [01:15:30] vean aquí como fue volumen. Y ahora vean dónde va subiendo esta presión aquí no sube, el precio cayó el volumen aquí ya fue diferente porque aquí aumentó el precio. Aumento mucho el volumen aquí. Si fíjense durante la naturalización, cayó. Pero entonces yo que hubiera esperado, si esta subida hubiera sido ya con un montón de fuerte, con un montón de interés que hubiéramos esperado, que sub hubiera detectado en el volumen. 
+
+Speaker 2 (01:15:56):
+Si también su vida, claro, 
+
+Speaker 1 (01:15:58):
+Tendría que haber subido. Si el precio [01:16:00] empezaba a hacer una subida así, esto diría que sano. Entonces sabes que ahí sí, la probabilidad de que esto se vaya, la luna aumenta. Pero qué crees? Yo estoy viendo que está subiendo, pero pues el volumen que onda y todo está de gente 
+
+Speaker 2 (01:16:13):
+Donde están los bullis de Twitter, 
+
+Speaker 1 (01:16:17):
+Exactamente es lo que les decía los institucionales compraron por aquí, claro. Y hasta se ven el volumen porque ustedes cre que se van esperar hasta este memento para comprar todo el dinero que ya sabían que lo iban aprobar. [01:16:30] Eso sería de tontos, no? O sea, si les vue a repetir estos vatos, tienen a Brothers como yo, como por 10 o como por 20 batos, y los deben tener, yo creo que encerrados en un sótano. Yo que sé este justamente viendo esta estas estructuras, no? Por qué razón comprarías en el peor punto. Por eso es no tanto lo que pasa, sino como pasa. Vale, bien, digamos de reversión de reversión, porque todavía nos faltan. Entonces, canales de reversión, vale, eso es, esto es el reversión. O sea, canales [01:17:00] que apu en una dirección suele romper en contra ese no hay mayor conflicto hecho. Bien, siguiente, este se los voy a poner al revés para que le agarren la forma. O sea, un movimiento bajista. Pa, pa, pa, pa, pam, pam, quién dice cuál es este 
+
+Speaker 2 (01:17:21):
+Cop and 
+
+Speaker 1 (01:17:23):
+Exactamente una copa y mango. Vale, exact la copa y mango es una variación [01:17:30] de otro patrón. Este se los voy a poner normal para que lo puedan ver. Es viene un movimiento sub al, si está y el precio empieza hacer algo que se le conoce como domo o techo redondeado. Vale? Cuando tenemos un domo, un techo redondeado, por lo general es bien novio igual una parte del cuello, el cuello en las tasas y en los domos son igual que con el doble techo rectos. O sea, son horizontales, pues, o sea, no pueden estar inclinados hecho, no pueden estar inclinados. Tienen que estar horizontales. [01:18:00] Y entonces cuando tú tienes un domo, tú entras a la ruptura, el stop, los por arriba del domo. Y al igual que todos los demás patrones, tú proyecta del punto más alto, o sea más alejado al cuello. Y esto lo proyecta al punto de ruptura y al uno uno en la práctica, nosotros ya ya se lo deduce, no pullback entrada tolos por arriba del pool y el target al 5%. 
+
+Speaker 1 (01:18:30):
+[01:18:30] Vale, fácil esos tanto si lo hace en alto como en bajo, pero hay veces que el precio no logra desarrollar, digamos que tanta fuerza para romper inmediatamente, sino que tiene algo como una repetición de sí mismo, un fractal de sí mismo, como si tuviera ahí por repente. Ya voy repente y vuelvo a repetirse a sí mismo y forma algo que se conoce como tasa mango. Esa tasa mango es exactamente un domo con una, digamos [01:19:00] que con un fractal pequeño. Vale, por lo que es más aquí, les vamos a dibujar. Aquí está hasta el el vapor de la tasa de té no. Bueno de la tasa de café. Bueno, entonces está la tasa. Entonces, fíjense eso. Está fácil. La de manera tradicional te dicen que tú debes entrar al rompimiento del mango, o sea, en cuanto rompa el cuello, pues de la tasa y tu stop los tiene que estar por debajo del mango. Y aquí tú vas a tener dos objetivos del [01:19:30] mango hacia el cuello. Es el target uno y del fondo de la tasa al cuello es tu target dos? Sí que sí. 
+
+Speaker 1 (01:19:43):
+Pero nosotros no lo vamos a operar así lo vamos a operar como todos los demás al pullback. Y este sí, lo vamos a proyectar del mango a la parte superior tres cuartos, que es mi target uno, y luego del ma de [01:20:00] la parte inferior de la tasa al cuello target dos va que va y se les voy a poder un poquito más en se este casi siempre. Si no lo ven, claro, se puede trabajar como un triángulo, okey, casi siempre tú puedes acabar. O sea, teniendo un triángulo así ocas. O sea, digo, para cuando platiquemos de triángulos, okey, bien, eso es cuando rompe para arriba, pero ahora hay un tip bien [01:20:30] importante que les tengo que decir para saber la validez del taa mango. Y es el retroceso del mango. Vale, el retroceso del mango. Cómo es esto del retroceso yo para esto voy a dibujar un Fibonacci. 
+
+Speaker 1 (01:20:41):
+Este sí es un retroceso debona vale. Y lo voy a poner de la base de la ta al cuello de la misma. Y para que yo considere que la tasa y mango es un patrón válido como tal, el mango tiene que retroceder entre el 30 y el vale. [01:21:00] Si retrocede menos del 38 o más del c, no lo voy a tomar por una tasa y mango válida. Okey, voy a trabajar lo mejor como un triángulo directamente o como otra cosa, pero como tasa y mango, no? O a qué quiere decir esto que imaginemos que yo tengo un patrón, qué hace esto pa? Y hace esto, pues yo no lo tomaría como tasa mango directamente. Lo trabajaría todo como un suelo redondeado. Ignoraría la la hace. [01:21:30] Sí que sí. Si, por el contrario, okey, okey, el precio pa y va más allá del por acá, no lo trabajaría como una tasa y mango directamente. Lo trabajaría como un triángulo ascendente. 
+
+Speaker 1 (01:21:45):
+Vale, es importante. Solo le vamos a hacer caso. Pues a laza, si está, queda entre 38 y el 50 de hacerlo así. Si a la ruptura lo voy a tomar como objetivo, como targette y no la vamos ignorar y lo vamos a trabajar como otro patrón [01:22:00] chartiste hecho. Y les vuelvo a repetir estos patrones. Lo sé que hemos platicado hoy son de reversión porque este es el que yo lo vi. Dije no puede ser o así SL. Y el meme de cuando todo están pegando en la frente. No porque alguien muy famoso con el que trabaja un tiempo este de repente tenían algo que el presivo por acá y de repente hacia pam y pa me dijo ah, pues es que te tas mango. Nos proyecta el canal al alsa. Y ahí es donde todos es la face pa, [01:22:30] porque por algo se llama patrón de reversión. O sea, la tendencia va bajando y la reversión te dice que va a hacer algo así cuando tú tienes un trabajo por acá y dices que va a romper el alza por fuerza, estás mal porque estoy directamente, no sería una tasa y mango. Es mejor arla como un triángulo ascendente que es neutro, llama adelante, no lo quería platicar. Pero bueno, esto es neutro. O sea que tienes las mías probabilidad que se vaya hacia arriba, pero también hacia abajo. 
+
+Speaker 1 (01:22:56):
+Vale, claro. Entonces eso tiene mayor relevancia, no solo [01:23:00] porque se presenten, sino donde se presentan. Recuerden, estamos platicados de patrones de reversión, por lo que igual de igual manera, si tú tienes un patrón que va subiendo y esto tienes, el patrón funciona como uno de continuación, verdad? Porque el precio va subiendo, descansa y en su resolución seguiría subiendo. No, esto de continuación no es de reversión. Y créanme por algo, no está en la categoría de continuación porque la estadística no lo favorece así. De igual manera, si yo tengo un precio que está en lateral [01:23:30] y de repente yo digo, oye, hay un tasa y mango abo romper al alza. Eso igual es igual una catástrofe es una abominación. Eso no operación, vale, son patrones de reversión. 
+
+Speaker 1 (01:23:45):
+Si no, en verdad es filtro, es que vuelvo a repetir. Es necesario que sepamos qué es lo que estamos haciendo para que tengamos claro los argumentos de invalidez o de validez para saber cuándo nos debemos mantener en la operación o cuándo ya no o cuándo de plan estamos [01:24:00] inventando entradas, no hecho que chi bah, vale. Luego ya para terminar, porque se me me alargué un poquito, pero pues es que está interesante, no está divertido, está cool este, vamos a, este es de mis favoritos, chavos. Este es de mis favoritos, las cuñas, vale, las cuñas. Pues justamente se dan. Tenemos las cuñas de una se los voy a adelantar. Hay dos tipos de cuñas, las cuñas de reversión y las cuñas de continuación, [01:24:30] como les digo, los patrones de tapa dos se trabajan mucho por contexto, por lo que si yo tengo que el precio va subiendo y me hace al final una cuña. 
+
+Speaker 1 (01:24:41):
+Entonces esto es una cuña de reversión. Al igual que con los canales, las cuñas suelen romper en sentido contrario de donde apuntan. Vale, a que sigue cuña. Veo que cuña que apunta hacia arriba, yo voy a esperar que estadísticamente rompa la baja. Vale, digo que sí [01:25:00] igual y yo veo cuña o que precio va bajando y empiezo a tener una cuña que apunta hacia abajo. Entonces es, al igual que con los canales, es una cuña descendente alcista. Y esta sería una cuña ascendente bajista. Entonces, para que yo le pueda poner un nombre, o sea igual, al igual que con el canal, se las puedo poder. Bien fácil. La cuña rompe el sentido contrario de donde apunta estadísticamente tan, tan para que nos hagan bolas. Pero si vamos a platicar [01:25:30] entre nosotros y vamos a ponerle un nombre, tenemos que fijarnos el contexto porque esta cuña podría ser de continuación o de reversión, dependiendo de su estructura anterior. 
+
+Speaker 1 (01:25:40):
+Si aquí el precio viniera subiendo apenas y me genera la cuña, esta en una cuña de reversión o de continuación siempre de reversión, verdad? Porque el precio va subiendo y después está subida. Y yo tengo una cuña. Lo más probable es que había una ruptura bajista, cosa contraria. A qué que pasa si yo veo esta misma cuña, pero [01:26:00] el precio viene así. Esta sería de continuación o de de reversión de reversión también de continuación. Porque, eh, digamos que la tendencia original era bajista, ah, aquí viene el descanso y su resolución sería de continuación. Esta sí puede en las dos de reversión o de continuación a fines prácticos. No los interesa mucho más que para lo siguiente. Fíjense cuando es de reversión. No vamos a dibujar todo esto. Bien, [01:26:30] pa, pa, pa, pa, cuando es de reversión aparte que son los más agresivos y las que más bonitas se ven. Y cuando veamos ondas de Elliot, esto, espero que lo aprovechen bastante. Entonces yo tengo que la cuita, vamos a poner la desde acá. O sea, no tan grande para que viene mi precio. Bien, feliz. 
+
+Speaker 1 (01:26:54):
+Vale, entonces fíjense, al igual que en los anteriores ose, al igual que el doble techo y los demás, el volumen [01:27:00] en los puntos de interés es donde nos va a dar la pauta para saber si va a romper o todavía puedes tardando batalla casi siempre. O sea, no siempre, pero en verdad que casi, casi siempre vamos a ver una caída en el volumen en los puntos de interés, okey? O sea, mayor volumen va cayendo, va cayendo. Eso es bien común. Vale, punto clave también es cuando llega a pasar cuando, al igual que con el canal, ya no completa el recorrido, cuando vemos que el [01:27:30] precio ya no logra tocar la parte superior de la cuña y empieza nuevamente en dirección. Ahora sí contraria, lo más probable es que en esta ya vemos un rompimiento. Vale, es esta hermosa para atrasar el objetivo de esta. Tenemos que ver realmente desde donde, cuál es el punto mínimo de de interés dentro del patrón artista, por ejemplo, para este punto, este no era una cuña todavía hecho aquí se sale de la cuña. 
+
+Speaker 1 (01:27:54):
+Ya vieron no este también, por lo que el primer punto de [01:28:00] interés de mínimo sería este con respecto de la cuña, está realmente la formación, es como si lo viera de acá para acá. Así me explico, este es el punto más bajo de la cuña. Por qué me interesa detectar este punto? Porque desde este punto, yo voy a proyectar un retroceso de Fibonacci. Vale, voy a agarrar el retroceso de Fibonacci, por cierto, el retroceso. Cuando lo abran, quiero que le den doble click. Y en la parte de hasta abajo, corroboren que está seleccionado niveles Fibonacci basados en una escala logarítmica. [01:28:30] Vale? Porque si no, miren, cambian los valores, okey? Entonces basada en la escala logarítmica. Entonces, fíjense, ya que tengo eso configurado, voy a irme al primer punto mínimo. En este caso, que la la cuña es ascendente. Si fuera descendente, sería al revés, no el primer máximo, pero bueno, aquí es el primer mínimo. Y de ahí voy atrasarlo al punto más alto que el precio haya generado. O sea, no a la cuña. No lo voy a atrasar hasta el final de la cuña. Si hasta acá. No, no, no, no, sino al punto más alto del precio. Y mi zona [01:29:00] objetivo va a estar entre el 50 y el 61. Vale? O sea, yo voy a apuntar a esta zona hecho. 
+
+Speaker 1 (01:29:10):
+Habrá cuñas más, inclina las menos y inclinas entre mayores. La cuña, hermoso es el rat que te da porque suele dar mucho más camino a que si tú tienes una cuña muy poco inclinada, vale, entonces, en el caso de que sea bajista, mismo caso, no, o sea, si yo tuviera que mi cuña vaya [01:29:30] acá, por ejemplo, se la voy a hacer menos inclinada para que vean cuña. Se le va a llamar a todo triángulo cuyas dos líneas apunten en la misma dirección, okey? O sea que si yo ya tengo una línea que esa inclinada y la otra va para acá, eso no es una cuña ni a trancazos, eh? O sea, la cuña tiene que tener ambas líneas en la misma dirección, aunque esa, o sea, este est triángulo ya para acá, ya se podría considerar cuña. Vale, con que est está inclinada. Si está así directamente, no lo es. 
+
+Speaker 1 (01:29:59):
+No es [01:30:00] otro triángulo, pero no es una cuña, sino ambas líneas de la cuña puntan en la misma dirección. Nos apunta hacia arriba. Obviamente están inclinadas distinto. Esto es una cuña. Vale, entonces yo tengo aquí esta cuita. Digamos que el precio igual va pa, pam. Y aquí me asestó el precio. Yo voy a detectar el primer mínimo. Digo el primer máximo porque es descendente donde empiece la cuña. Entonces, desde ahí realmente es donde empezaría mi patrón. Vale? Y de igual manera, voy a atrasar [01:30:30] de ese punto al más bajo del precio, un retroceso de fi. Y mi zona clave va a estar entre el 50 y el 61, como vemos este te da menos rendimiento, osea, entre menos inclinada te da menos rats. Y todas las vamos a operar de una manera tradicional. Lo que ellos te dicen es de que, por ejemplo, si el precio rompe por acá, tú vas a entrar al rompimiento y el stop los por arriba, vale, nosotros vamos a esperar a que haga el pullback. 
+
+Speaker 1 (01:30:54):
+Sin embargo, en la cuña, yo les voy a recomendar que el stop los lo dejen un poco [01:31:00] más largo de lo que tradicionalmente lo dejarían en los otros pullbacks porque es muy común, bastante común que se hagan falsos rompimientos en la cuña, o sea que primero, como que rompe como que retest y vuelve a subir y luego se va. Entonces tratemos de dejar más aire o una de dos, porque esto va a depender de la estadística o dejas más aire, o tú lo tomas tal cual. Y si te toca el stop, no pasa nada. Y simplemente preparas una segunda entrada. Vale, yo prefiero dejar sinceramente un poquito más de stop hecho. [01:31:30] Les voy a adelantar un tip bien mágico. Recuerden las cuñas cuando platiquemos de ondas de Elliot, porque los mejores trades, los mejores rats, las cosas más bellas que van a descubrir con Elliot y demás es cuando tenemos cuñas en cinco de cinco. Ya me van a entender después cuando cuando lo vean. Pero cuando tenemos la última onda de una fase impulsiva en cinco y en esas cinco, si llega a ser una cuña, son las entradas más hermosas porque te dan unos rats muy buenos pa que va [01:32:00] entonces cuitas y por lo general al final de movimientos importantes, pa que va dudas con cuña, 
+
+Speaker 2 (01:32:09):
+Eh? Sí, un poco ahí en el en el retroceso, lo o sea, como, decides cuando ponerlos a cuando ya proyectarlo cuando ya está romp o antes. Ah, 
+
+Speaker 1 (01:32:20):
+Ya te lo va a romper. Sí, por qué? Porque no te puedes adelantar tanto porque hay veces en las que tú te dices oye, por ejemplo, no sabes que vaqui la cuña [01:32:30] y tú la calle, estás proyectando tu retroceso. Y de repente esto sigue subiendo. O sea, es hasta que termina hasta que empieza a romper porque ya cuando rompe, digamos que ya puedes definir cómo quedó tu cuñe okey? Es como, por ejemplo, miran aquí, aquí viene la cuita en su memento de tapa dos es más, aquí había una gran cuña de tapa dos hasta la pueden ver aquí. Yo creo que si la ponemos pa 
+
+Speaker 2 (01:32:54):
+También se podría decir que en lo que esperamos que se complete el pullback ya podríamos ir [01:33:00] sido ese trazado. No? 
+
+Speaker 1 (01:33:02):
+Ajá. Chica chi, pa, pa, pa, pa, pa. Ir en su memento aquí haría una cuña. Okey. Y la cuña se formaba por líneas de tapados. Era de acá y esta. Okey, 
+
+Speaker 2 (01:33:30):
+[01:33:30] Okey, okey. 
+
+Speaker 1 (01:33:32):
+Entonces cuita objetivo de la cuña. Yo estoy esperar que bajaba más de acá al punto más alto. Y quedamos que era de él 50 al 61, verdad? Entonces entrada con pool, pam, pam pool es tolos por arriba del pool target. Quedamos que era entre cuál 
+
+Speaker 2 (01:33:58):
+Pool [01:34:00] sería. Sí, 
+
+Speaker 1 (01:34:05):
+Va que va. Pero vean cómo estoy tomando sea realmente la cuña. No le estoy tomando con este mínimo. No, no, no. Cuál es el primer mínimo que está involucrado en la cuña este realmente? Entonces, desde ahí, tomo el punto, vale, hasta el punto más alto del precio, no de la cuña. Porque sino yo puedo haber puesto el retroceso mucho más arriba. Vale, entonces sacó lo que le dije. Mira cuña, pam, pam, pam se queda corto en el recorrido y a partir [01:34:30] de ahí, vámonos volumen. O sea, ya ustedes ya lo sabían, no? O sea, aparte, este era un trade hermoso porque teníamos algo que se llama convergencia. A diferencia de la divergencia, cuando la platiquemos, la divergencia es cuando tú tienes dos fuentes de información con información contraria. La convergencia es lo contrario cuando tú tienes dos o más fuentes de información que te dan el mismo resultado o que vendrían a hacer lo mismo. 
+
+Speaker 1 (01:34:52):
+Entonces, por ejemplo, aquí tuvimos una convergencia de patrones charitas en semanas en el cual yo tengo una cuña ascendente bajista, [01:35:00] vale? O sea, apunta hacia arriba, el resultado me hubiera llevado a una ruptura, la baja y al mismo tiempo en la misma zona, no logra completar el recorrido. Y esto a su vez, me genera un segundo patrón que es un doble techo, okey, doble techo. Cuál es la resolución del doble techo bajista? La resolución de la cuña ascendente bajista ba, o sea que ambas información exactamente. Por lo tanto, este trade era de mucho mayor probabilidad. Esto fue lo que nos pagó la luna de miel, [01:35:30] okey? Porque teníamos la convergencia volume, lo indicaba ya cuando habíamos el r y demás también te te lo marcaba clarísimo. Entonces la zona de entrada ideal era a la ruptura de la cuña objetivo potencial justamente a este de acá van bien. 
+
+Speaker 2 (01:35:48):
+Ah, 
+
+Speaker 1 (01:35:49):
+Ya cuando bajábamos de frames a su vez, tenías otra fuente de información a ver quien me me las dicen de las que detecten. Pero aquí [01:36:00] había una. Miren para luego les vamos a hablar en una sesión específicamente de canales. Vale, canal otra vez, miren, pa, pa, pa media aquí. Como que me dio duda. Pero miren, trató de re completar el recorrido. No lo completa y rompe igual. Canal alcista hacia donde me marca la resolución nación es más posible que rompa 
+
+Speaker 2 (01:36:22):
+Abajo 
+
+Speaker 1 (01:36:23):
+A la baja, no. Aquí ven algún otro patrón [01:36:30] doble techo? 
+
+Speaker 2 (01:36:35):
+Ese se puede trabajar en cuatro horas, no, 
+
+Speaker 1 (01:36:37):
+Eh, efectivamente en 
+
+Speaker 2 (01:36:39):
+Cuatro horas. 
+
+Speaker 1 (01:36:40):
+O sea que para esto desde estos puntos, tú tenías que empezar a abrir cortos. Pero ahora sé quese la fra actualidad porque vean que es muy chiquito esto. Y miren, voy a bajar tantito de frame a esta zona para que maten algo. Aquí está mi doble techo, no [01:37:00] igual. Miren, pam, pam, vean el volumen para esta zona. Okey, aquí está marca de volumen hasta acá arriba. Es esta barra aquí, volumen para cuando está en el doble techo acá esta barra que ven que rompe el volumen. Vean que no es la de arriba, es la que cayó 
+
+Speaker 2 (01:37:21):
+La de bajada, 
+
+Speaker 1 (01:37:23):
+Okey? O sea, para cuando el precio estaba logrando máximos más altos. Vean cómo estaba el volumen. [01:37:30] Okey, 
+
+Speaker 2 (01:37:33):
+Sí. 
+
+Speaker 1 (01:37:35):
+Y apartéis otra fra actualidad. Ya vieron pa pa ahí puede ir marcarlo muy loco. No, pero bueno, aquí el punto era que pa doble techo, el objetivo de donde se marcaba del punto de este primero del más bajo al cuello. Luego lo proyectamos y papá aquí eventualmente. Pues llega incluso hasta más, no, aquí se va mucho más. Pero por qué se va más aquí? Porque tenemos una convergencia. [01:38:00] Digamos que esta era mi entrada ideal, pero para una operativa, no solo para cerrarla en este, sino para cerrarla desde el patrón más grande, no. 
+
+Speaker 2 (01:38:09):
+Y esto 
+
+Speaker 1 (01:38:10):
+Sí, porque es donde, o sea, ese a su vez tuvo la coincidencia de que yo tenía un patrón, otro patrón desde aquí estábamos, podrías haber cerrado aquí o no? Y luego reintegrar un nuevo trade a la ruptura del pu de la cuña. Vale. Y si no entraste acá, tenías otra zona de de entrada a la ruptura del cuello. [01:38:30] De hecho, 
+
+Speaker 8 (01:38:32):
+Sí, 
+
+Speaker 1 (01:38:32):
+Ya cuando estás acá abajo ya no, no, manches. No, eso no lo haces, no? Ah. Y miren, este es otro ejemplo aquí. Si rompe y cumple, pero esto no lo tendríamos que haber operado nunca como un hombro cabeza, hombro. Este está aquí, 
+
+Speaker 8 (01:38:44):
+Es 
+
+Speaker 1 (01:38:46):
+Hombro, cabeza, 
+
+Speaker 8 (01:38:49):
+Hombro. 
+
+Speaker 1 (01:38:50):
+Esto no oose a pesar de que aquí sí bajó. No lo ob. Tendrías que haber operado como un hombro cabeza a hombro. Okey. Porque aquí el cuello te hubiera dado de acá para acá. Sí, continua 
+
+Speaker 2 (01:39:00):
+[01:39:00] Para dónde va? Ajá. 
+
+Speaker 1 (01:39:01):
+Okey, entonces fíjense si hubiera hecho eso aquí está súper exagerado. Y qué genial para que lo vean. Entonces, cuál hubiera sido mi objetivo? Ah, pues se supone que yo tengo que tratar de target de la cabeza al más corto del cuello, no aquí. Y lo tengo que proyectar a la ruptura que fue acá ahí. Le estoy poniendo. Entonces cumple? No, okey, 
+
+Speaker 2 (01:39:24):
+Sí, no. Claro. 
+
+Speaker 1 (01:39:27):
+Entonces esto no era válido como un hombre cabeza hombro. Más bien, esto [01:39:30] después hizo otro patrón artista. Ah, por cierto. Y para trabajar con la etapa dos, aquí es donde si les va ayudar bastante yo, si los recomiendo que lo hagan el camino del precio, pero con movimientos y sean que los justamente los puntos de interés son los finales de movimiento aquí no tocaba hasta donde acaba hasta acá. Luego retrocede. Vale, retrocede, retrocede. Esto va hasta acá hasta acá, hasta acá, hasta acá, hasta acá. De hecho te está el mismo movimiento en este frame. Esto es lo que hubiera importado a mí. Ah, [01:40:00] este inclusive lo podía haber agarrado por context una vez por acá. Y fíjense, estos son los puntos de interés, por lo que si yo uno, estos puntos de interés es donde yo puedo encontrar los patrones artistas, por ejemplo, fíjense, yo agarro un primer máximo, equivoqué de herramienta, vamos a ver máximo, máximo y mínimo. Notan esta maravilla 
+
+Speaker 2 (01:40:28):
+Un canal, 
+
+Speaker 1 (01:40:29):
+Pero [01:40:30] sigue uniendo con los puntos de interés. Si se dan cuenta. Sí, máximo, máximo y mínimo. Y pa. Y tengo un comportamiento que mucho tiempo después este canal lo puedo haber tenido desde aquí, desde por ahí del 18 de abril, porque ella entonces tenía un rechazo. Luego les voy a platicar, vamos a perder una sesión para platicar de canales. Es una maravilla. Dije pa y nos ayuda. No, pero a su vez, yo pude haber trabajado también con sus estructuras. Obviamente este para mira mucho mejor arla [01:41:00] en unre menor, pero aún así pude haber agarrado mínimo, me equivoqué. Y herramienta, perdón, canal mínimo mínimo y canal. Okey. Este canal que es alcista perdon es ascende. Por lo tanto, bajista, no asto bajista. Y esto ya es un patrón de continuación que ya vamos a ver para la aproxima sesión. Pero ahorita lo que quiero que se llevan es esto, o sea que vean que si yo uno de estos puntos de interés más, voy a [01:41:30] los nada más de mínimo con mínimo que va por acá y de máximo con máximo. 
+
+Speaker 1 (01:41:36):
+Yo puedo empezar a buscar aquí algunos patrones chartistas vale, o sea, esto netamente con el comportamiento. De hecho, si este no me funciona, lo puedo trasladar después a aquí está mínimo y mínimo. Y de aquí puedo empezar a ver, este es otro otro patrón que no les alcancé a plar, que es un megáfono, pero o sea, a lo que voy, los puntos de interés para la etapa [01:42:00] dos son los finales de movimiento. Vale, aquí como ven, o sea, a veces coincide con que un punto pivote lo tomes en cuenta para otro patrón, pero cuando no, o sea, por ejemplo, miren aquí la caja como iba pa y fren aquí. Si yo estaba hablando de etapa uno, todo lo que pasó aquí en el inter no me interesaba, verdad? Claro, ruido. Entonces esa los sigues trabajando así. Tal cual etapa uno, no le importa esto, pero para la etapa dos, si tienes que estar al tanto de todos los movimientos, porque son [01:42:30] los que te van a dar la pauta para trabajar en lo que la etapa uno te genera algo más, chico chi. Sí, sí, sí. Voy a poner pausa por hoy porque creo que vimos mucho. Voy a poner aquí, espera al final de la grabación, pero poner de tener transmisión en la otra visto de que la que lo voy a poner en stop a la grabación, nada más. Nos vemos una hora 40.
+

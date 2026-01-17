@@ -1,0 +1,705 @@
+Speaker 1 (00:00:01):
+Gatillos gatillos gatillos, gatillos. Hoy le vamos a tantito a la etapa dos, porque hoy quiero platicar el que, bueno, ya tengo. Hemos las líneas de tapa uno, ya tenemos las líneas de et tapados. Y ahora qué vamos a hacer con estas mentadas líneas valen. Entonces, justamente estas van a hacer las acciones del precio que van a disparar, el que nosotros ejecutemos una operación. Y ahora sí chese esto va para los que llevan tomado la mentoría. A partir [00:00:30] de ahora, vamos a dividir los gatillos en dos grupos los que le vamos a llamar de patrones por reacción a zona. Y vamos a empezar a platicar de un segundo grupo de patrones que van a ser patrones por estructura. Estos patrones por estructura, los vamos a trabajar en el memento del que combinemos el uso de las ondas de Elliot con las estructuras del sistema fortis. Vale, son algunos gatillos que no han visto antes y que estos no van a depend de [00:01:00] un patrón de comportamiento, sino más bien la superación de una zona. 
+
+Speaker 1 (00:01:03):
+Una vez que se identifique en qué fase de la onda estamos, vale, se lo digo para que desde ahorita todos empiecen a ver a ver esto es un Trump recurran que a mí lo que me interesa más es que Forge en un argumento sólido del porqué van o no van a entrar una operación y del porqué van a colocar el soplos y el take profit en ciertas zonas. Todo lo va a definir la estructura del precio. Entonces hoy vamos a platicar netamente de gatillos de reacción, okey, estos gatillos [00:01:30] a su vez se dividen en dos grupos los que le vamos a llamar patrones de reversión y patrones. De continuación, vamos a darle, repito, para todos los que ya lo conocen, para los que no, pues van se los presento como lo vamos a trabajar. Y chan chan chan chan. Pues comencemos para esto. Debo recordarles que para el sistema fortis tal cual recuerden que tenemos tres requerimientos que deben cumplirse todos para que tengamos una operación válida. 
+
+Speaker 1 (00:01:56):
+Esos requerimientos son que tengamos una zona de trabajo [00:02:00] que tengamos el rat. Y por último, pues, que tengamos el gatillo, qué es lo que vamos sobre el día de hoy? Porque es tan importante en lo de la zona porque vamos a notar que si nosotros nos ponemos a buscar gatillos, esos patrones que vamos a platicar hoy se replican montón de veces en todo memento en el gráfico. Entonces, si nosotros nos guiásemos solo por el patrón en cualquier zona, estaríamos como locos haciendo operaciones para arriba para abajo para todos lados y serían en zonas inválidas. Okey. Entonces ahora sí, para que se entienden, nosotros [00:02:30] solamente vamos a estar en modo detección de gatillos. Cuando el precio haya llegado a una zona de interés en ningún otro memento va que va. Entonces, vamos a comenzar. Primero que nada, voy a poner mi línea ficticia, sea, voy a poner una línea de cualquier temporalidad para esto. 
+
+Speaker 1 (00:02:46):
+Lo voy a poner nada más blanca y sólida para la que veamos, vale, y vamos a empezar con los patrones de reversión. Estos patrones ahora sí que como su nombre lo dicen, vienen a cambiar la dirección [00:03:00] del movimiento, tal vez del impulso, pero ahorita lo que nos interesa es el movimiento, y lo vamos a detectar justamente. Pues cuando se dan zonas de interés, entonces digamos que yo vengo el precio con un movimiento alcista no ascendente San chacha. Y entonces nosotros vamos a buscar estos patrones de reversión y le vamos a llamar de reversión siempre y cuando el resultado estadístico de este patrón vaya en contra de la dirección anterior del precio. Por ejemplo, aquí la dirección es alcista. [00:03:30] Esa no hay duda, no. Entonces nosotros vamos a ser capaces de buscar patrones de reversión en cuanto el precio llegue a la zona por la zona. Recuerdan que puede ser que el precio llegue exactamente a la línea de tendencia que se pase un poquito o que revierta porque para nosotros la zona, pues es más como que esta zona de influencia que tiene la línea a que solo sea una línea de tendencia. Pero para esto, vamos a tener unos unas pautas más fáciles de seguir. Y para esto, vamos a comenzar en orden con los de reversión hoy vamos a ver todos, [00:04:00] osea, voy a ir un poquito acelerado porque me interesa a ver cuántos gatillos son. Quién recuerda, 
+
+Speaker 1 (00:04:07):
+Dice Mick que ya recuerda, pero ella no se vale porque siete, creo siete. Efectivamente vamos a tener cuatro de reversión y tres de continuación. Entonces empezamos con los de reversión. Voy a empezar con el que es para mí el más obvio de trabajo. Y entonces voy a dibujarles aquí unas velitas. Voy a exagerar aquí las velas un poco. Vale, entonces vamos a poner [00:04:30] la velita uno chacha para esto. Vamos a poner que no se extienda y vamos a dibujar nuestras velas. Okey, esta en esencia, tendría que ser primero verde. Okey, vamos a ponerle todo aquí. El verde chacha chaan. Me echas. Creo que está de más que las ponga también del color porque se entienden que son verdes, no? Y por qué no te clona? Gracias. [00:05:00] Y esta va a ser de color roja. Okey, roja, roja. Vamos a cunar también nuestra me echa tuya, no? Y entonces empecemos con el primer patrona, ver quién lo recuerda. Vale, vamos a ver quién se acuerda de este patroncito. Espero que todos y este se adelantar, se adelantaron este de acá. 
+
+Speaker 2 (00:05:30):
+[00:05:30] Qué? 
+
+Speaker 1 (00:05:32):
+Pat no sería este 
+
+Speaker 1 (00:05:35):
+En golfing sí, en golfing. Muy bien, es una engolfen, es un envolvente. Y justamente como su nombre lo dice, mire, les voy a platicar algo desde ahorita que va a aplicar a todos los patrones. Les voy a platicar cuál es el ideal del patrón, o sea el que cumpla el 100% los requerimientos. Y les voy a platicar de ahí. Ahora sí que quiero que nosotros hagamos como que un patrón así de [00:06:00] lo que es aceptable para que sepamos qué tan confiable va a ser un patrón para nosotros. Adelante. Vale, entonces esto va a ser más como una medida, o sea, en vez de verlo así, vamos a verlo de esta manera, no en el cual para nosotros hasta arriba va a ser cuando el patrón sea ideal. O sea, cuando el patrón cumpla los requerimientos de una manera fenomenal, brutal, noose que gua ose casi casi baje una luz divina. 
+
+Speaker 1 (00:06:24):
+Y te diga, eso es un patrón perfecto, vale. Y hasta bajo de la escala, vamos a poner en el que, eh, pues [00:06:30] es válido, okey, ose, esto es lo mínimo válido, pero es como el que de panzo no sea es con el que apenas si apruebas la materia, o sea, apenas logras llamarle, pero digamos que es de de la peor calidad, no? O sea de ahí, pa abajo, ya no es válido, o sea tantito menos y ya no sería válido. Entonces, porque quiero que lo pensemos así porque a partir de ahora, quiero que nosotros notemos de que los patrones ojalá fueran todos perfectos, pero no hay tanta variedad. Entonces aquí [00:07:00] para que no tengan que prenderse cientos de patrones, ciertos de variaciones, vamos a ponerlos simplemente mira, esto es lo mínimo válido para que yo lo considere como tal. Esto es lo ideal. Entonces, a partir de ahora, en la medida en la que se acerca lo más posible, a lo ideal va a ser más confiable. 
+
+Speaker 1 (00:07:16):
+El patrón sí que sí se entiende este concepto, esta idea, sí, o sea nosotros de que lo tengamos válido, pues se vale para operar. Pero pues, si queremos darle una mejor calificación al trade, entre más se acerca a lo ideal, [00:07:30] va a ser mucho mejor para nuestra ejecución. Vale, entonces vamos a empezar. El ideal del engulfing es cuando el cuerpo, o sea, primero que nada, la engulfing se compone de dos velas, vale, la primera va a ser en el caso de que sea un movimiento así al sista. Pues el primer patrón tendría que hacer un movimiento en vela verde, o sea que va subiendo. Y el segundo en roja, idealmente el cuerpo de la vela roja, la segunda vela tendría que envolver por completo [00:08:00] al rango de la vela izquierda. Cuál es el rango? Quién me lo recuerda? 
+
+Speaker 1 (00:08:08):
+Y mínimo de la vela. Exacto, máximo y mínimos de la vela, no el cuerpo, sino el máximo y el mínimo de toda la vela. O sea, con todo y me echas, o sea, aunque esto fuera por ejemplo por acá, pero si la mecha llegara por aquí, esto no sería una engolfen, vale? Porque el cuerpo no está envolviendo todo el rango de la vela izquierda hecho bien en el [00:08:30] ideal es así. Y así se le llama en golfing, porque justamente está envolviendo por, o sea, todo el aumento, todo lo la el récord que logró subir la vela roja se la come por completo, el cuerpo de la vela, perdón de la vela, verdad? Se lo come por completo. La vela roja, vale, miren para comprender aquí qué es lo que estamos buscando. Este tipo de rechazos a de vela envolvente es un rechazo en b, okey? 
+
+Speaker 1 (00:08:55):
+Un rechazo en b. Digamos que es otra manera de llamar un rechazo climático. O sea que es [00:09:00] un rechazo fuerte que llega a la zona y es repelido inmediatamente por la zona. O sea, es el equivalente que nosotros busquemos esto y que esto baje. Okey, este primer patrón es muy fuerte. Es muy bueno cuando lo detecta eso la zona porque directamente es como que, miren, vamos a dibujar tantito el camino del precio en estas dos velas. Vale, entonces el precio abre, va por acá, mínimo máximo y cierra. Entonces aquí incluso sería como que el precio suba tantito más [00:09:30] y baja por completo y cierra. Entonces que estamos teniendo aquí un rechazo en b, o sea, es durísimo en b. Lo que quiero que van, que es esto no, obviamente no, no se ven así todo el tiempo, pero vean que la esencia del precio es un rechazo con agresividad. 
+
+Speaker 1 (00:09:43):
+Entonces vean que acá el récord, cuando la vela es envolvente, es de que no solamente recorre el 100 percent de la vela anterior que llegó al climax, sino que va más allá. Por lo tanto, se ve más fuerza impresa en este rechazo. [00:10:00] Sí que sí. O sea, digamos que este es el rechazo, digamos que el segundo más violento no quiso explicar el primero más violento para que primero comprendamos la esencia de lo que estamos buscando en estos patrones. Vale, entonces son reversiones en u en b, o incluso que se dan como nombre, cabeza, hombro. Ahorita lo vamos a ver. Entonces este es el primero que me interesa porque es como que, bueno, la última vela que es alcista propone esto y en la siguiente se come por completo y va más allá. Es un rechazo en b. Ahora todos los patrones [00:10:30] de reversión, recuerden que aquí lo estamos dividiendo en dos. 
+
+Speaker 1 (00:10:33):
+O sea, son patrones de zona, okey, sí que sí, no por estructura, pero a su vez esto estamos dividiéndolo en reversión y continuación. Entonces todos los patrones de reversión se operan al cierre de la vela. Okey, esto porque porque imaginen que yo digo, bueno, esto es un patrón envolvente listo, yo voy a entrar, pero resulta que faltan cinco días para mi cierre aquí dice no. Y entonces yo ya abrí mi operación y resulta [00:11:00] que para el día uno, o sea, ya que va a cerrar, de repente el precio regresó y me está pintando esta vela era un patrón envolvente válido, no? Okey, porque porque todavía no estaba cerrada la vela, o sea, todavía estaba trabajando. Por lo tanto, podría terminar en cualquier otra variación del precio por lo mismo, los patrones de reversión, nos vamos a esperar. Y hasta que se dé el mismísimo cierre o este por a punto de cerrar, osea, ya cuando es prácticamente improbable que la vela acabe de otra manera. Ahí es el momento en el que vamos a abrir la operación. [00:11:30] Sí, que sí. 
+
+Speaker 1 (00:11:33):
+Fácil, no? Sí, sí, sí. Y no se preocupes, vamos a platicar algunos tips de justamente ya cuando hablemos de la operativa. Esto de las alarmas, recuerda no que por ejemplo, se los voy a adelantar. Oye, fíjate que yo voy a operar en un free semanal. Entonces yo, como, sé que esta vela no ha cerrado, para que estoy todo cinco días pegado a la gráfica sin necesito esperar a que la vela la la cierre no sea, mira fácil. Esto me dice que va a cerrar en cinco días, ocho horas. Ah, pues cuánto tiempo necesito yo para ver la [00:12:00] gráfica? No? Pues fíjate que voy a tomar la en el desayuno. Algo así. Bueno, voy a poner una alarma para que en cinco días vaya viendo cómo se comporta el gráfico. No que quiero ser más exacto. Ah, pues en ese caso voy a poner la alarma en cinco días, siete horas para que prácticamente cuando quede una hora, yo pueda ir viendo cómo va a cerrar mi gráfico y me dé tiempo de hacer mi ejecución de riesgo y demás, digamos que esto no son días, sino que fueran este horas hoy. 
+
+Speaker 1 (00:12:26):
+Sí, o sea que fueran cinco horas, ocho minutos, por ejemplo. Ah, [00:12:30] pues mira esto va a ser en medida de que tan rápido seas tú abriendo la operación. No te presiones de una vez. Les digo esto con presión jamás va primero. No tiene que foga foguearse para que no sientas primero la ansiedad de que ya tengo que apurarme para abrir la operación, sino que tengas el tiempo necesario de poder alejar tu gráfica, ver tus estructuras, ver cuáles se sería tus posibles targets cuando veamos Elliot incluso para incorporar Elliot, o sea el chiste de que no te sientas presionado, porque cuando te sientas presionado, y [00:13:00] se lo digo por experiencia personal, es donde se dan más comunes estas entradas que va ya rápido mids entras a la operación y ya cuando las la tienes abierta y pasa cierto tiempo y ya te relajas y ves la gráfica. 
+
+Speaker 1 (00:13:11):
+Y si, pero faltó tal no esto de continuación, o tengo cosas que no que no eran, digamos que te das cuenta que la entrada no fue buena. Okey. Y eso pasa justamente porque tienes este sesgo de información por la prisa de tener que abrirlo pronto. Por lo tanto, les digo vamos acostumbrarnos [00:13:30] a operar en los frames en donde nos dé el tiempo excelente de abril operación. Y conforme ganamos este expertise, es buena idea que ya vayamos bajando de frame para que lo hagamos sin prisa. Pero pues obviamente vaya a ir el momento en que te vas a preparar. Y si a ti te interesa, tú puedes ser capaz de hacer esto en un minuto en segundos. Incluso no es más divertido, más estresante, pero de que se puede, se puede. Vale, entonces el primer patrón ideal así tal cual como lo se vería así. Pero oh, mágico es justamente [00:14:00] este patrón en el cual el cuerpo por completo se come a la vela izquierda. 
+
+Speaker 1 (00:14:05):
+Vale, ahora vamos a hablar del mínimo aceptable. Primero que nada, para que sean golfing aquí, si no hay de dos, el cuerpo es el que tiene que cerrar más allá del rango aquí. No me importa el rango de la vela roja, sino que fij es un poquito juego de palabras para que no nos perdamos. O sea, el cuerpo de la vela roja tiene que cerrar más allá del rango de la vela [00:14:30] verde. O sea de la primera vela. Recuerden que si esto fuera de un movimiento bajista, tendría que verse en contra aquí, si es donde me va a ser muy importante que recurran constantemente a este ejercicio que hicimos del camino de la vela. Porque porque el orden de los factores, si cambia ahora sí que el resultado imaginen que yo tengo exactamente esto. Pero imaginen ustedes ustedes que la vela está fuera roja, es más, no lo imaginen, vamos a hacer el camino, no? O sea, está fuera roja y está fuera verde en este caso, este patrón me estaría dando [00:15:00] el mismo movimiento de de rechazo que yo estoy buscando. O sea, esto sería un patrón válido de entrada? 
+
+Speaker 3 (00:15:07):
+No, 
+
+Speaker 1 (00:15:09):
+No, porque estaría el movimiento. Habíamos el 
+
+Speaker 4 (00:15:11):
+Piso. Sí, 
+
+Speaker 1 (00:15:13):
+En el piso. Sí, exacto. Si esto viniera caminando así, tal cual lo acabas de decir, o sea cayendo, cayendo, cayendo y primero tuviera esta roja y luego está verde aquí. Sí, porque tengo el rechazo en b, excelente aquí, no, porque aquí en lugar desde trabajar como un patrón de reversión, estaría trabajando más como [00:15:30] un patrón de continuación. Y eso no va por qué? Porque mira en camino del precio aquí, quería decir que el precio abrió por aquí, luego bajó y cerró en la roja. Luego abrió por acá, la verde bajó un poco más, subió y bajó. Y si el precio venía de un movimiento que era al cista, entonces esto continúa con el camino del precio alcista y por algo, esto no nos sirve como un patrón de continuación. Vale, entonces aquí el orden de los factores, vaya, que cambia el resultado. [00:16:00] O sea que si es bien importante, sobre todo que recordemos las figuras que estamos buscando en los patrones de reversión. Este es nuestro ideal, vale? Lo que también puede ser, digamos que útil para nosotros es que el rechazo se haga más lento, o sea como redondeado, pero a fin de cuentas, tiene que haber un rechazo. No se vale que busquemos o que entremos en una operación que va a ser de reversión con patrones de de estos de perdón, un patrón de continuación con patrones de reversión. Sí, se entiende esto. 
+
+Speaker 4 (00:16:29):
+Sí, sí, sí, 
+
+Speaker 3 (00:16:30):
+[00:16:30] Sí, 
+
+Speaker 1 (00:16:31):
+Seguros cualquier udita denme. Porque esto es importante para que no vayan a entrar al revés. No, 
+
+Speaker 3 (00:16:38):
+Pero puede eso último? 
+
+Speaker 1 (00:16:40):
+Mándenme mandame 
+
+Speaker 3 (00:16:42):
+Cómo fue su último? Perdón? 
+
+Speaker 1 (00:16:44):
+Sí, mira, es que lo que nosotros estamos buscando es, digamos, una estructura de precio que, por ejemplo, si el precio va subiendo y llego una zona de interés, si me da un patrón de reversión, es porque me hace un rechazo, no? O sea, lo que busca es que si viene el movimiento al cista al rechazo, resultado sea bajista. [00:17:00] Entonces aquí es donde es bien importante el resultado de las velas, porque por ejemplo aquí por el camino, ya que lo vimos de que abre, baja, sube. Y luego aquí pa, pa, pa, cuando vemos esto en conjunto de esta subida, pues acaba haciendo un rechazo, okey, esto es correcto. Esto sí, se vale que lo veremos. Pero si las velas fueran al revés, como ahorita lo dibujamos, o sea de que fuera primero la roja y eso, entonces la roja sería más bien esto no pa, pam, pam, pam, pam, pam. Pues si esto viene un movimiento alcista, pues esto no es una reversión, no, sino más bien es un pan [00:17:30] y continuación. Por lo tanto, estaríamos tomando muy mal este gatillo. Chica chi. 
+
+Speaker 3 (00:17:37):
+Sí. 
+
+Speaker 1 (00:17:38):
+Entonces por eso me es tan importante lo que vimos en la primera sesión que aparentemente pareciera que es medio tonto, pero ya ven que no, que sirve bastante justo como filtro para ver estructuras y demás demás de por dónde va caminando el precio y qué es lo que es válido o no. Vale, entonces en este patrón, el ideal es este, sin embargo, podemos ser un poquito más permisivo [00:18:00] en la práctica. O sea, para que nosotros trabajemos como un envolvente, me funciona más que yo. Sepa que lo mira más como rangos para que se entiendan. Osea, por ejemplo, el rango de la verde va siendo este. Entonces, a mí lo que me interesa es que el rango de la roja acabe cerrando por debajo del rango de la verde, okey? O sea que estos acabe viendo pa, déjele, quito esto y lo que memos de color. 
+
+Speaker 1 (00:18:25):
+O sea, fíjense lo que me interesa. No sé si los había explicado así. Esta la vez más anterior, pero [00:18:30] creo que así me gusta más para que se entienda para que yo lo considere envolvente a mí. Lo que me interesa es que el rango de la vela roja acabe cerrando más abajo del rango de la vela verde. Es como si a mí me interesara que esto frenara la caja, o sea, así es que iba sumando. Vale, entonces fíjense que esencia habíamos quedado que lo ideal es cuando el rango del cuerpo, este es el del cuerpo, okey, okey, okey. Pero fíjense que, o sea, no solo es el rango, perdón que lo diga, pero es más el cuerpo lo que va a frenar el [00:19:00] rango de la vela izquierda, o sea el de la vela verde. Por qué les digo que tiene que ser el cuerpo y no el rango porque que tal si el precio frena por acá, pero yo tengo que la vela, o sea, me hace un cuerpo más abajo. 
+
+Speaker 1 (00:19:12):
+Si yo hablo específicamente del rango, el concepto estaría mal porque esto no es la misma intención. O sea, esto fue como que sí, tuvo el rechazo, pero eventualmente también tuvo un rechazo de continuación a favor. O sea que si es bueno, es válido, pero no es tan bueno como una envolvente por la esencia, porque el envolvente, lo que hace [00:19:30] cuando la vela, o sea el cuerpo, perdón, cierra más allá del rango. Ese sí de la vel verde. Lo que me demuestre es un rechazo con más intención a uno en el que simplemente rebota, pero sigue peleando en el rango de la verde. No sé, se entendió esto, disculpen, es que de repente suena medio complejo, pero es muy sencillo. 
+
+Speaker 4 (00:19:49):
+Tengo una pregunta y qué pasa por favor? Por ejemplo? O sea, si cierra el rango por debajo, como está marcado ahí, pero tenés un mechazo sea de la de la vela verde para arriba, [00:20:00] okey. Porque ponle que tengas el mechazo. Pero la bueno, sí, eso sería, 
+
+Speaker 1 (00:20:05):
+Sí, sí, no por eso a eso vamos, no te preocupes, ahorita estamos hablando del rango. O sea, del rango, puede ser que el precio a lo mejor en lo real. Pues se vea algo como que la mecha va así no? Y el cuerpo real a lo mejor no cerró por o sea tal cual no, sino que a lo mejor quedó por aquí. O sea, lo que a mí me interesa es que el cuerpo de la roja se coma a todo el rango. O sea, por es que estoy encerrando el rango aquí, el rango, cual sería [00:20:30] máximo de la mecha mínimo de la mecha. Vale, 
+
+Speaker 5 (00:20:34):
+Entonces el cuerpo, 
+
+Speaker 1 (00:20:36):
+Ajá. 
+
+Speaker 5 (00:20:37):
+Sí. O sea, tú dices el rango, cierto? Supongamos que en la verde, el mechazo sale un poquito arriba 
+
+Speaker 1 (00:20:44):
+A eso vamos. Pues se me están adelantando. Pero me tantito es que digamos que este es el ideal, osea, este es el ideal, lo que está explicando acá. Pero fíjense acá, estoy tomando en cuenta de la vel izquierda el rango, no el cuerpo, sino el rango. Vale. [00:21:00] Entonces aquí en la vela, la derecha del envolvente, lo que me interesa es el cuerpo, o sea el cuerpo, idealmente, o sea, cuando el cuerpo encierra por completo el rango de la izquierda, este es el ideal. O sea, este es el que cumple sin mayor conflicto, vale? Pero en la práctica, no ten, no siempre se dan así de perfectos. Y no tenemos que ser tan estrictos, sino que vamos a dar un poquito de rango de error a este patrón. Pero lo que nos va a importar para que la [00:21:30] sigamos definiendo como un envolvente es el resultado del cierre, por lo que fíjense, idealmente podría pasar, o sea que el precio, como digo, el cuerpo se coma por completo todo el rango. 
+
+Speaker 1 (00:21:41):
+Pero en la práctica, vamos a ver que es muy común que justamente las ve oose. Imagínense que la vela justamente verde hace algo así. Okey? Entonces, si yo soy estricto, el rango de esta vela verde, pues queda hasta acá arriba. Por lo tanto, está como, tal [00:22:00] no es una envolvente, estamos de acuerdo. O sea, si somos muy, muy, muy estrictos, ok, porque justamente el cuerpo de esta está cerrando por debajo del rango de la verde, pero no está envolviendo a toda la mecha. Sin embargo, en la práctica, esto no se si igual de útil a que si hubiera envuelto por completo o no el rango, no sé si me explico. O sea, porque fíjense, vamos a ponerlo más en velas reales. Te imaginemos que la vela justamente hizo algo así. [00:22:30] Hey, no sé, seleccionó acá. Vale, entonces vamos a empezar con la primera. Vamos a comparar movimientos rápidos aquí los voy a poner dibujados sala ladito no tan grandes. Entonces vela, hablando de rangos, es más, es como si vamos a poner el rango que quedó por acá. 
+
+Speaker 1 (00:22:49):
+Vale, entonces, si yo dibujo el camino del precio de la primera izquierda baja, sube baja, luego abriría que hubiera tenido un micro gap por ahí, [00:23:00] pa y baja, o sea, vean, este es el rechazo que estamos buscando en esta. No es el b, okey? O sea, está en dos patrones, pero cuando nosotros lo simplificamos, es como si el precio hubiera pa, sube y baja. Sí que sí. Ahora vamos con el ejemplo que dijeron qué pasa si este justamente la mecha se sale del rango de la roja, pero la roja sigue estando su cierre del cuerpo por debajo de todo el rango de la izquierda. Vamos a comparar [00:23:30] el movimiento del precio. Entonces este es igual, abre, baja, sube, cierra, baja ligeramente y baja hasta acá. A fin de cuentas, si yo simplifico esto es lo mismo, exactamente, no sube y tengo un rechazo más allá. Entonces por eso les digo ideal es cuando directamente el cuerpo de la roja cubre todo el rango de la verde. Sin embargo, a fines prácticos, me va a interesar más [00:24:00] que el cuerpo de la roja. Cierre más por debajo que el rango de la vera. O sea que, aunque no lo parezca, para mí es igual de útil que haya hecho esto a que haya hecho esto. 
+
+Speaker 1 (00:24:13):
+Okey? Sí, se entiende. Por qué? 
+
+Speaker 4 (00:24:17):
+Perfecto. Perfecto. Sí. 
+
+Speaker 1 (00:24:19):
+Y porque aquí es como que hubiera habido un mega. Entonces vamos a poner te hacer caso, no. Entonces, precio abre, baja, sube, pan, cierra gap que va hasta [00:24:30] acá y acaba cerrando por debajo. Entonces, a fines prácticos, es exactamente el mismo rechazo. Ya vieron. 
+
+Speaker 4 (00:24:38):
+Sí, sería, sería lo mismo. Si, por ejemplo, el cuerpo de la vela verde lo pones a la misma altura que donde arranca la vela roja, me explicó ahí. 
+
+Speaker 1 (00:24:48):
+Sí, ya no. O sea, diga, cambia, cambia la intención. O sea, si este, por ejemplo, hubiera sido por acá ahí ya el nivel de rechazo va, nos va a valer, pero nos va a valer para Arlo como otro patrón, [00:25:00] no como un envolvente. Por qué? Porque al lo que somos así, cómo, cómo, o sea que la 
+
+Speaker 4 (00:25:06):
+Que la parte de arriba la bajes de la vera verde, eh, eso ahí a no a como a donde está el comienzo de como que, como si no hubiese ga me explico o sea 
+
+Speaker 1 (00:25:18):
+Así 
+
+Speaker 4 (00:25:19):
+Ahí. Y la otra, como estaba antes, la parte de abajo, o sea, sigue, sigue cubriendo, la sigue, sigue sirviendo. 
+
+Speaker 1 (00:25:26):
+Así es porque a fin de cuentas igual, mira, mismo caso, este [00:25:30] está la maravilla de la primera sesión porque mire, cuando tenemos estas dudas, el camino del precio es el que muchas veces, porque a veces los patrones son bien novios, no bien fáciles. Pero a veces dice ahí que hago camino del precio y sin el camino del precio, te demuestra rechazos en b, nos va a servir valeto vamos a ver igual. Miren, abre, baja, sube, baja, ahí, abre la roja y baja es el mismo rechazo. 
+
+Speaker 5 (00:25:59):
+Yo ahí lo es [00:26:00] como con más potencia, no para bajar 
+
+Speaker 1 (00:26:02):
+Incluso más intención de rechazo. Okey? Pero a fin de cuentas, como ven, es un rechazo en b, que es el que nos está sirviendo para determinar el eh. Ahora sí que la entrada en corto chica chi. 
+
+Speaker 5 (00:26:14):
+Sí. 
+
+Speaker 1 (00:26:15):
+Sí, se entiende esto. O sea, fíjense, es más importante comprender en este memento el camino del precio que el patrón de velas, o sea, el patrón de velas dio una, se las voy a adelantar. Es más, no sé si les quedó claro la vez pasada a los demás. El patrón de velas está bien aprendérselo porque es una pauta rápida para identificar [00:26:30] justamente estos rechazos. Pero vaya el memento en que si tú comprendes más que nada del camino del precio, no vas a necesitar estos patrones porque tú lo que vas a buscar son estos rechazos. Desde repente pueden ser más rápidos, más lentos. Pero si. Pero si tú claramente ves una intención de rechazo, ahí es donde está bien, ahora es bien importante para mí que comprendan que necesitamos buscar los rechazos que sean en b y va a depender por así son en b en u y la intención de dónde cierra la segunda parte? Porque, por ejemplo, un rechazo así nos funcione. [00:27:00] Pero obviamente un rechazo así es menos potente, menos confiable que uno que se coma por completo el rango de la izquierda. Así me explico, no, okey, 
+
+Speaker 1 (00:27:12):
+Okey, igual para mí es válido que nosotros veamos un rechazo nu, pero para mí es mucho mejor este rechazo en nu a que veamos este rechazo. Nu, este es válido, pero este es ideal, tiene mucho más fuerza hecho lo que sí quiero por completo que evitemos si empiezan a manejar más [00:27:30] lo de el camino del precio es que de repente hay momentos en los que se juntan muchas velas. Y uno dice ahí tengo mi rechazo, pero realmente el precio está haciendo esto. No sé si lo han visto. O sea que hay muchas me velas con mechas, hay como bail, la línea exacto. Entonces ahí realmente no ha habido un rechazo. Claro, hay una pelea más que nada. Tú podrías bajar de frame y muy seguramente encontrar ahí un rango. Vale, entonces no, osea, se tiene que ver un rechazo [00:28:00] en b o en u, pero claramente, o sea, tiene que rechazar pam o tiene que rechazar, okey, si vemos que está oscilando dudando, esto no nos sirve, okey? Pero lo lo vamos a ir comprendiendo conforme vamos, el ejercicio de los de los patrones. Entonces, hasta acá se comprende el eh. Ahora sí, que el primero que es este justamente la en golfing o envolvente, 
+
+Speaker 1 (00:28:23):
+O sea, es rango de la izquierda, se lo come, idealmente el cuerpo de la derecha. Ese es el ideal y en el [00:28:30] que es aceptable para nosotros es que el cuerpo de la derecha acabe cerrando por debajo del rango de la izquierda, sin importar que no se come el rango. Obviamente para nosotros es mucho más confiable esto que esto. Pero a fin de cuentas, esto es lo digamos que este se acuerda que dijimos la el rango no de valor. Este sería el ideal, mientras que este sería el mínimo aceptable. Okey, okey, perfecto. 
+
+Speaker 4 (00:28:58):
+Eh pregunta ahí vi rápido, [00:29:00] eh? Por favor. Por ejemplo, la engolfen esta si igual estás la la estás trabajando en semana por decirte algo. Si vos bajaría bajas de frame, estaría po. Quizá podés ver un rango, el rango que acabas de decir de que está peleando. Entonces 
+
+Speaker 1 (00:29:17):
+No voy a lanzar eso porque va pa, dónde va? Y antes de que que te hagas bolas, fíjate, nosotros vamos primero, eh, a trabajar con la regla que dijimos de los horarios. O sea de que, por ejemplo, si yo tengo una línea de semanas donde [00:29:30] podría operar en semana o días, no? Y vamos a poder arla en cualquiera de esas dos. Sin embargo, más adelante, vamos a ver una manera en la que podremos trabajando mucho más bajo. Entonces, fíjate algo que se puede hacer. Me voy a adelantar un poquito, aunque ahorita, tal vez te confunda, perdón, pero lo tengo que decir. Pero fíjense que cuando tú habrás una operación, por ejemplo, si esta fuera una línea de semanas y yo lo abro en semanas, no me importa lo que pasan en France menores, okey, directamente lo olvidas porque así como las líneas de friends menores no se ven cuando [00:30:00] tú gatillas en semanas, no te importa para nada lo que hay hacia abajo. 
+
+Speaker 1 (00:30:04):
+Okey? Lo que si puedes hacer es que, por ejemplo, si fuera una línea de semanas y yo me bajo un frente de días, yo puedo abrirle en días y controlarla en semanas. Eso lo vamos a ver después, entre más avanzados que quieres ir esto que yo, tengo una zona de trabajo me bajo a un frente de días en el frente de días. Me espero que aquí está el gatillo, que claramente podría ser mucho antes a que aparezca el gatillo de semanas. Porque, por ejemplo, el de semanas ahorita tardaría cinco días, mientras que [00:30:30] el velas diarias hoy va a cerrar una vela, no? Entonces yo hoy cierra la vela y me hace el patrón. Yo podría entrar en ella. Y lo que sí puedo hacer como un trade avanzado es que puedo abrirla en unre menor, pero cabe, le acabo cerrando en un fre mayor ya. Luego les explico eso. Sí, más o menos por ahí iba encaminado. La duda 
+
+Speaker 6 (00:30:48):
+Tenía, tenía, sí, sí, 
+
+Speaker 1 (00:30:50):
+Si no. Y lo vamos a ver porque hay maneras de bajarle mucho más de frente porque vue a repetir ahorita en este memento. La regla es de que solo vas a poder abrir operaciones en la línea y en un fray [00:31:00] menor. Pero más adelante, vamos a buscar cómo romper esta regla, por lo que aunque sea una línea de semanas, podrías llegar a abrir una operación en 15 minutos, vale, pero se tiene que cumplir unos requerimientos estrictos para que se valga que lo hagas hecho. Entonces, sí, sí, ata acá. Bien, entonces el ideal, el mínimo. Ahora sí que de aquí, pa acá todas las variaciones se valen ya. Si el precio vemos que no rompe, [00:31:30] o sea, no cierra por envolviendo o, o sea, esto llena es una enol ya como le buscas. Esto no es una en golfing y es otra cosa. Vale, chico ch, sí, sí. 
+
+Speaker 1 (00:31:41):
+Ahora en entiendan que importa mucho el orden de los factores, o sea, eso es un movimiento ista los ejemplos. Pero si va, eh, perdón ista si va bajista, es exactamente al revés, pero que tendría que ser primero vela la roja y luego ve verde, porque si no sería de continuación, siempre que tengan duda, les digo no se, [00:32:00] ahora sí que no se azoten de más. Basta con que hagan este caminito del hora. Sí, del precio de haber, dónde abre un cierta ta ta tal. Y si es un rechazo en b, es válido. Si no es un rechazo en b hecho. 
+
+Speaker 1 (00:32:13):
+Con esto nos vamos al segundo que pasa justamente cuando yo tengo un patrón en el cual no alcanza a y, bueno, y esperen, me tantito antes de cambiar donde es valido y donde se entra y donde se pone el esto, los ok, bueno, primero que nada, [00:32:30] quedamos que vamos a entrar al cierre de la vela, por lo que lo más cercano al cierre ideal. Entonces, por ejemplo, yo sería que abriría un corto, no? Entonces sería al momento de de cierre de la vela, pam, pam, pam. Y ahora fíjense el stop los va a quedar pasando el patrón o pasando la línea, lo que quede más lejos, okey, por qué? Porque recuerden que los patrones es válido que lo busquemos como en la zona de influencia de la línea, no exactamente en la línea, por lo que podríamos trabajarlo [00:33:00] de esta manera, pero también podríamos trabajarlo de esta manera. 
+
+Speaker 1 (00:33:04):
+Y es valid a ver, ahí va. Déjeme borro tantito este, vamos a platicar esto de las zona. Manera ideal de operarlo es que justamente el patrón fuera tocar exactamente la línea, no que maravilla muchas veces lo hace así. Mucha en link apenas nos hizo uno así, osea, así. Así que punto como y se fue, vale, pero la gran mayoría de las veces vamos a ver que es una zona de influencia. O sea, esta zona no es como que se exactamente la línea no, [00:33:30] sino que es como que esta zona y entonces el precio podría reaccionar antes, después o tantito pasando no, lo que nos importa es ver la intención del precio por eso mismo es que operamos al cierre, no antes. Entonces este es el ideal, o sea que el precio papa. Y entonces en este caso, la entrada sería aquí el stop los ligeramente, pasando la zona tan, tan okey, así de fácil, okey? 
+
+Speaker 1 (00:33:52):
+Pero ahora vamos a ver, este es el ideal y cuál es el mínimo que es requerido para que fuera [00:34:00] válido que la totalidad del patrón quede el pasando y el percent debajo, o sea, si yo encerrase todo el patrón, todo, todo, todo, todo el patrón, o sea mínimo, máximo, todo. Y yo viese que el percent del patrón que es aquí el 50, o sea que da ahí la línea, este sería el mínimo. O sea, sería el peor, eh, versión del patrón, pero que seguiría siendo válida, vale? O sea, siempre y cuando tenga al menos 50 [00:34:30] a favor del rompimiento a favor del regreso. Porque porque al menos el retorno en b, o sea, el rechazo en b se está dando con una intención de rechazo de la zona. O sea que no me encanta, pero al menos eso es lo mínimo válido. Si hay más del percent, estuviera a favor del rompimiento. Para mí ya no va a ser un patrón válido, okey, sa en aquí, el 50 o más, queda a favor, o sea, para que se ve un poquito más visual. Si yo veo aquí las zonas, claramente tengo más zona a favor del [00:35:00] rompimiento de la zona que del retorno, verdad? En este caso, este patrón ya no es válido. Se entiende esto? 
+
+Speaker 7 (00:35:11):
+Sí. 
+
+Speaker 1 (00:35:13):
+Entonces, para qué se entienda el mínimo? O sea, para qué quede más claro, perdón, el mínimo es este, o sea que de aquí para acá, ideal. Este es el mínimo válido ya un poquito más abajo de esto. Ya no es válido y ya lo vamos a dejar pasar. Okey, ahora el [00:35:30] precio podría incluso no llegar a la zona, pero se tiene que ver por la estructura. O sea por el contexto que está reaccionando en la zona. Se podría hacer que el precio no llega aquí, sino que directamente veamos que rechaza tantito antes, pero se ve claramente el rechazo. Entonces, en este caso, la entrada es al cierre y el stop los es como, quedamos el stop, los va o pasando el patrón o pasando la línea, lo que quede más lejos. En este caso, la línea está más lejos, por lo que el stop tendría que quedar pasando esa línea. [00:36:00] Así que sí, ahora y el patrón fuera lo que estuviera más lejos. O sea, vamos a poner el ejemplo. Sabes que aquí está el 50, no? Y sigue siendo válido, pero quedó por ahí. Entonces la entrada es en el mismo lugar, pero el stop los queda pasando el patrón, no pasando la línea que queda más lejos en este caso. Eso que es lo que queda más lejos, el patrón, por lo tanto, el stop no lo dejo pasando la línea, sino lo dejo pasando el patrón. 
+
+Speaker 1 (00:36:27):
+Sí que sí. 
+
+Speaker 8 (00:36:29):
+Sí, 
+
+Speaker 1 (00:36:30):
+[00:36:30] Fácil, verdad? Si es pasando, pasando, okey, entonces recuerden, es en rompimientos. Entonces, por la estructura, nos interesa que el rompimiento entre la parte del patrón que esté más a favor de tu rechazo más confiable. Si queda así, justamente al es como que el peorcito pero sigue siendo válido, okey, me voy a adelantar un poquito a los otros patrones. Bueno, les voy a adelantar algo. Por qué no me gusta que queden al? O sea, imaginen [00:37:00] que justamente quede el patrón y queda a la mitad, pero es un patrón de reversión. Bueno, pero qué tal si esto justamente está en la pelea? Es como que el precio sube baja y eventualmente continúa esto, que es 
+
+Speaker 9 (00:37:14):
+Patrón de continuación. 
+
+Speaker 1 (00:37:16):
+Exacto. Es un patrón de continuación que ahorita vamos a ver. Entonces, como ya cabe la posibilidad de que eso muta esta otra cosa ya las estadísticas. Bueno, la estadística en general ya no nos favorece. Por lo tanto, si no. Ahora sí que entre más parte del patrón [00:37:30] está favor del rechazo más confiables en ya de lo mínimo que puedo aceptar es el percent del patrón en general. Ya menos de eso olvídate y mejor esperamos algo más. Una confirmación que le vamos a llamar. Va que va? 
+
+Speaker 8 (00:37:43):
+Sí, 
+
+Speaker 1 (00:37:45):
+Vamos al siguiente. Entonces, en el siguiente tenemos, voy a ponerles primero del caso ideal. Y ahora sí, el que habían dicho hace rato es el correcto. A ver quién me dice el nombre de este patrón en cuanto la cabe de acomodar [00:38:00] que te pegues este, qué patron es 
+
+Speaker 8 (00:38:06):
+Pizzas tuer. 
+
+Speaker 1 (00:38:08):
+Eso muy bien, son las pinzas, son los twitterer. Y esto que es, es exactamente la misma dinámica del precio que esperamos en la engolfen, pero representa menos fuerza entre comillas, porque ahorita vamos a ver que hay t, que incluso para casos prácticos, podríamos nosotros pensarlas como si fueran en golfing. Pero ahorita vamos a ver aquí que es en [00:38:30] las engolfen directamente. Es como que viene el rango de la última vela. Y la segunda vela se lo come y va más allá por completo. Ose. Tenemos un rechazo en b con más intención de rechazo en las tweers. Lo que más buscamos es un rechazo en b que va a reflejar un poco menos de intención que la en envolvente. O sea, aquí lo que se espera es un rechazo en b, pero que no necesariamente va más allá de de de la inicial. No sé si me explico. 
+
+Speaker 1 (00:38:58):
+O sea, sigue representando la [00:39:00] intención de rechazo, pero tiene menos intención que engulfing. O sea, sigue siendo muy buena, pero a fin de de qué tanta potencia demuestra una u otra, la engulfing demuestra más potencia de rechazo que una envolvente. Si se entiende el por qué, es como si hablamos de los rangos de las velas, no sea aquí va el rechazo. Vamos a ver el camino del precio. Entonces vela, abre, baja, sube, pa, sube, baja. Aquí está el rechazo en b, aunque aquí hay ligera pelea, no? Pero digamos que tengo el rechazo en b, [00:39:30] aunque claramente es un poquito menos fuerte que el rechazo en b que te lleva más abajo. Sí que sí. 
+
+Speaker 8 (00:39:37):
+Sí. 
+
+Speaker 1 (00:39:38):
+Les voy a explicar algo bien curioso. O sea, porque es más potente la engolfen que esto por algo que se llama justamente fra actualidad en el mercado. Se vamos imaginar lo siguiente, esto que querría decir, vamos a ver como a nivel de estructuras, vamos a analizarlo más allá. Vale, precio abre, intenta bajar pan. Tuve baja. Entonces [00:40:00] aquí que se da a entender que se pintó como que una zona de es resistencia y una zona de soporte por el rango de la vela hecho. Entonces, en un segundo intento, no logra superar este rechazo y por lo tanto se podría interpretar como que en pequeño se forma un pequeño doble techo doble suelo dependiendo la intención del precio. Y cuando rompe, ahora viene y no logra todavía romper la ahora si son nada de soporte que está generando la misma vela, vale, por lo que es bien común que queda aquí, como que una pelta. [00:40:30] Y entonces tienes probabilidad de que siga bajando, pero también tienes probabilidad un poquito más alta de que también el precio lateralize no porque está dentro de un rango. Sí, se entiende. 
+
+Speaker 8 (00:40:39):
+Sí, 
+
+Speaker 1 (00:40:40):
+Muy distinto. Bueno, no tan distinto, pero más distinto a cuando hace esto porque okey, porque vamos a poner que está la mecha aquí. Entonces, cuando analizamos la acción del precio en esta zona, es de que el precio abre baja, sube, rechazo igual, podría hacerlo lo del doble techo. Pero cuando el precio baja rompe la zona de soporte. [00:41:00] Y recuerden que hay una dinámica en el trading que te dice soporte que es roto, pasa hacer una, una resistencia, resistencia que es rota, pasa hacer un soporte? Sí que sí. Si la han escuchado, sí, qué pasa si el precio viene y rompe directamente el soporte de los mínimos del rango? Entonces, qué pasa continuación que ahora esta zona pasa a ser una resistencia del precio, por lo que es más probable que aquí la estructura en lugar de tiene mucho menos chance de later alizar en estas condiciones porque más [00:41:30] bien, ahora, como esta zona pasa a ser rota, ahora es muy posible que esto pas hacer una resistencia, por lo cual lo más probable es que el a partir de aquí sigue continuando el camino hacia abajo. Sí, que sí, interesante, verdad? Habían pensado alguna vez? 
+
+Speaker 8 (00:41:47):
+No? 
+
+Speaker 1 (00:41:48):
+Pues entonces ya tenemos esta estructura ahorita estamos trabajando más con la de las pinzas. Entonces, entonces, si es válida, si es válida, y si las debemos tomar, eh, solo recuerdan que a nivel de jerarquía, [00:42:00] para mí me da más pesos envolvente. No? De hecho, hay una más que me da incluso más fuerzas, pero ahorita se las digo. Entonces aquí lo ideal, fíjense el ideal igual. O sea, cuando hablamos del rango, no de que esto es lo que apenas vale. Y esto es lo ideal, el ideal sería este en el que tanto digamos que la localización de los rangos de las velas como la apariencia de una contra la otra, sean lo más similares posibles. O sea, cuando tú ves que el rango aquí, sí, estoy hablando del rango del rango del rango, entre [00:42:30] más similar sea el rango de las dos velas, esto es lo ideal. Sí que sí. 
+
+Speaker 8 (00:42:36):
+Sí. 
+
+Speaker 1 (00:42:37):
+Entonces, fíjense hablando de esto, hay un montón de variaciones. Ahora, lo más ideal, o sea, perdón, algo que debo mencionar de ideal es cuando el rechazo se acerque lo más posible al comienzo del rango de la vela izquierda. O sea que entre más bajo que el cierre de la vela derecha a esta zona va a estar mucho más or. [00:43:00] Sí que digamos que el ideal ideal ideal para mí hablando ya con este tip sería que justamente el cierre se d, lo más cercano a la parte inferior del rango de la verde. Vale? Porque porque al hacerlo así directamente, sería como que el precio abre, sube, pam sube. Y entonces el cierre se queda aquí mismo. Vale, o sea, es un rechazo en b con más intención de ahí es lo ideal de ahí en fuera. Sigue siendo válido, siempre y cuando los rangos se parezcan. 
+
+Speaker 1 (00:43:26):
+Pero entiendan que no son las, o sea, a pesar de que si es válido, [00:43:30] no es igual de potente unas pinzas que se vean así a unas pinzas que se vean. Déjenme cambio así. Okey, estas siguen siendo unas pinzas y sigue siendo válida. Estamos de acuerdo? No porque acabamos decir que mientras el rango de ambas sea similar, valen como pinzas. Pero cuando lo vemos como acción del precio, qué pasa con esto? Que este no cierra aquí, sino que cierra aquí arriba, no, por lo que la intención es un poquito más peligrosa [00:44:00] a cuando tenías la primera del rechazo en b, si me explico 
+
+Speaker 8 (00:44:05):
+Sí, 
+
+Speaker 1 (00:44:06):
+O sea, sí, esto es válido, sí, podría revertir, pero es mucho más probable que revierta cuando el cierre se acerca mucho más a la zona de los mínimos del rango a que rompa cuando tienes un rechazo justamente en esta zona. Sí que sí. 
+
+Speaker 8 (00:44:22):
+Sí. 
+
+Speaker 1 (00:44:23):
+Entonces, como ven en los patrones de reversión, me va a importar más para el peso de lo que es ideal el cierre [00:44:30] de la segunda vela. Entonces habíamos platicado que para engulfing si el cierre va más allá del rango ideal en velas que son pinzas con que los rangos sean similares, se les considera, eh, se les considera pinzas. Pero aquí, entre más cercano sea el cierre de eh, de la vela, el cierre, o sea, el cierre, el cierre como tal al rango inicial de la de la izquierda va a ser mucho mejor para mi rechazo porque porque miren, yo podría tener variaciones bien raras. Esto son unas [00:45:00] pinzas. También valen por pinzas las pinzas que más variaciones van a encontrar, porque esto es pinzas, esto es válido, esto más raro, pero también serían pinzas. Vale, esta a fin de cuentas me es mucho más práctica, mucho más válida a que si el precio, o sea, esto me da lo mismo casi casi el cuerpo, no? 
+
+Speaker 1 (00:45:17):
+Si está así, si es una doi, si tengo casi puro cuerpo en la izquierda, a mi me da prácticamente lo mismo, siempre y cuando la derecha esté cerrando lo más cercano al rango de [00:45:30] la izquierda, el problema para mí viene, esto es para mí, sigue siendo igual de confiable que si lo hubiera hecho así es lo mismo. De hecho, hasta había más intención bajista aquí. Okey? Pero a fin de cuentas es dónde está el cierre? Lo que me importa. En cambio, estás acá, sigue, este es válido también. Pero cuando el precio papá me hace algo así, ya es válida. Pero digamos que de todas las velas que estemos platicando es válida. Pero esta sería la peor de todas. [00:46:00] Si se explico por qué se entiende, por qué? Sí, es la menos ideal. Exacto. Porque el precio aquí sería de abre tierra baja y vuelve a subir hasta acá, no? 
+
+Speaker 1 (00:46:12):
+Entonces, si somos muy estrictos, esas son unas piezas y sería válido, pero en la estructura yo prefería decir, sabes qué mejor me espera una estructura que sea más sólida? O sea, si, si yo tuviera cosas que van sumando o osea, no solo fuera el patrón, sino cuando veamos de convergencia de información, yo tengo otros datos que me dicen que voy a bajar. Ah, bueno, listo con [00:46:30] esto es válido. Y con esto me basta para abrir la operación. Pero si la única condición de entrada de mi operación sería el patrón y tengo este, yo prefería mejor esperar otra cosa. Sí que sí. Sí, ya porque es válido, pero no es ideal ni de lejos, no. Entonces ahora eso es el ideal en cuestión de de amplitud. Pero ahora fíjense que no necesariamente se tienen que dar también en la misma ori, digamos que a la misma altura, o sea, podría pasar de que, por ejemplo, [00:47:00] yo tenga una vela cuya segunda sea igualita que la anterior en amplitud y todo, pero está desfasada. 
+
+Speaker 1 (00:47:09):
+Esta también es válida, pero también no es ideal, sobre todo cuando vemos el camino del precio, no? O sea, porque pan sube por alguna razón aquí. Bueno, aquí fue al revés, no? O sea, aquí el pam sube por subir, ha subido y bajo. Es un rechazo en b, solo que tiene menos intención, no? O sea, se vale si la podría tomar, pero vuelvo a repetir [00:47:30] cuando tengan duda, vamos a tratar de que tengamos una intención más clara de rechazo. Para mí, por ejemplo, sería mucho mejor que en lugar de tener justamente el rango de la vela hacia arriba, que pasa si la tengo hacia abajo, osea, igual es válida, tiene exactamente la misma, el mismo rango y todo. Pero aquí el rechazo en b incluso es mejor. Es más, a pesar de que son unas pinzas estrictamente hablando, yo la podría trabajar con la confianza como si fuera un envolvente. No sé si [00:48:00] me explico acá, porque porque el precio aquí sería de qué precio sube. Luego tengo un pequeño ga brinca y acaba cerrando más abajo. O sea, me acababa demostrando la intención de rechazo que vimos en el patrón envolvente. Sí que sí. 
+
+Speaker 9 (00:48:14):
+Sí. 
+
+Speaker 1 (00:48:16):
+Y eso que el patrón como tal son unas pinzas. Entonces, como les digo aquí va más la dinámica del camino del precio, o sea fin de cuentas, entre más. Ahora sí que esto es válido, se vale, no? O sea, eso es un rechazo, pero no es lo mismo un rechazo. Así que un [00:48:30] rechazo así. Y no es lo mismo un rechazo. Así que un rechazo así no, o sea, ambas me demuestran un interés en entender un rechazo del precio. Pero claramente este lo demuestra con mucho más fuerza que este, verdad? Entonces doy en adelante esto lo que me gustaría que incorporasen, o sea, no solo que detecten el patrón, sino que vean la fuerza para que se acostumbren a ver a ver qué tanta intención tengo realmente en el patrón de un rechazo. Y entre más intención haya, más confiable [00:49:00] es, vale, qué cool, verdad? Qué cool. Ah, no 
+
+Speaker 9 (00:49:07):
+Antes de brincar al otro. No sé si como para que también, eh, con el primero que vimos ahí estoy viendo en la gráfica una el mechazo ese rojo. No sé si ese podría servir como ejemplo del envolvente. 
+
+Speaker 1 (00:49:20):
+No, no es envolvente, 
+
+Speaker 9 (00:49:21):
+Pero pero tiene un mechazo muy alto. 
+
+Speaker 1 (00:49:24):
+Sí, tiene un mechazo muy alto, pero además, o sea, hubiera, estoy ideal que la roja cerrase por debajo [00:49:30] de la verde, pero la roja cerró por dentro de la mecha de la verde. O sea, está el rango de la verde. Es este? 
+
+Speaker 9 (00:49:37):
+Sí. A pesar de que el cuerpo de la roja, si estén envolviendo el de la verde ahí, si. Si, si. Tendría que estar debajo del mechazo de la verde. Exacto. 
+
+Speaker 1 (00:49:44):
+De hecho, este patrón se pudiera haber tomado como pinzas. 
+
+Speaker 9 (00:49:49):
+Okey? Ah, okey, okey, okey. O sea, porque 
+
+Speaker 1 (00:49:51):
+Por, mire, la amplitud de los cuerpos es muy similar entre una y otra. Miren esto es de una y cuando ella te lo traslada, lo a la otra es ligeramente mayor [00:50:00] la intención de rechazo. Pero pues idealmente, o sea, digamos que este es un envolvente, 
+
+Speaker 9 (00:50:09):
+Ah, okey, ya 
+
+Speaker 1 (00:50:10):
+Roja, cierra por debajo. O sea, a pesar que vean aquí es el caso mecha verde fue más allá de la roja, pero la intención de rechazo va de que el precio la envuelve y el precio continua bajando. Sí que sí. 
+
+Speaker 9 (00:50:22):
+Sí, sí, sí, sí. 
+
+Speaker 1 (00:50:23):
+Aquí está una que está incluso un poquito mejor. Bien, rango de la verde 
+
+Speaker 9 (00:50:28):
+Por 
+
+Speaker 1 (00:50:28):
+Acá y aquí, pam, pam y cierra [00:50:30] por debajo sin fallas y se va. Entonces, fíjense que curioso se acuerdan que platicamos justamente a esta zona de la resistencia de la vela. Miren, viene por acá. Y esta línea donde cierra el precio, vean que después funciona como una resistencia para de las demás. Ya vieron, son micro estructuras. Se porque aquí, como ya rompe sí, sobre esta misma zona, pan, frena 
+
+Speaker 9 (00:50:50):
+De resistencia 
+
+Speaker 1 (00:50:52):
+O que acá lo contrario, miren aquí está frenando el rango de la vela verde viene, frena por acá. Intenta romper. Pero pum, aquí se un [00:51:00] rechazo. Entonces, qué pasa que aquí? Sí, se ve un rechazo, pero todavía hay probaría de que esto siga la realizando un rato antes de que o que caigo continúe, no? 
+
+Speaker 9 (00:51:11):
+Sí, okey, okey. 
+
+Speaker 4 (00:51:12):
+Pero esas, eh, esas envolvente que que marcaste de abajo. En realidad las deberías trabajar en frente menores porque estás como más 
+
+Speaker 1 (00:51:21):
+Exact. No, de hecho, aquí no fue un ejemplo, pero yo les decía que esto no se tiene que hacer porque miren envolvente. Yo voy a encontrar en todos lados, en todos y patrones de [00:51:30] todos. Sí. El problema es de que si tú operas nada, conozco patrones, te vas a volver loco. Mira, ahí te va ejemplo, pinzas corto envolvente largo. Luego tienes qué otro patrón tenemos acá a los que ya conocen estas tres cuales son, eh? Empezando por esta es un estar corto, no? Y luego que viene otra que sería envolvente, largo, [00:52:00] así no se puede operar. Okey, les digo por eso que los patrones solamente los vamos a buscar en zonas de trabajo. Porque si no te vas a encontrar patrones cada tres velas aparte, lo como reversión. Claro, claro. Sí, no, no, no, por eso es que no, no importa. O sea, los patrones no se buscan en medio de la nada. 
+
+Speaker 1 (00:52:19):
+Solamente le prestamos atención a la o sea, tú no buscas patrones en ningún memento, sino hasta que el precio llegue una zona de trabajo. Mientras tanto, no te importa, es que hay patrón no, no hay patrón, no hay nada. [00:52:30] Ok, eso es hasta que llegue una zona de trabajo. Vale, vale. Si por eso digo que son tres condiciones, zona radio y gatillo. O sea, si no hay zona, tú no buscas gatillos. Porque si no te vuelves loco, o sea, vuelvo a repetir, mira, pa, pa, pa, estar otra vez, pa, pa, pa, otra estar pa. Pa. Pan está rara? No. Bueno, esta no vale tanto por estar, pero aquí hay pinzas. Y otra vez viene por acá estar hacia abajo y y qué horror? No? Un patrón a punto hacia va arriba. Luego trabajo abajo, ose [00:53:00] van van cambiando una yune. Entonces aquí le hago caso, no te preocupes, vamos a esperar primero que llegue una zona de trabajo y dependiendo el patrón que nos dé, vamos a ver si buscamos una reversión o una continuación hecho. 
+
+Speaker 1 (00:53:13):
+Bien, ahora entons igual, idealmente hasta acá. Incluso se puede quedar un poquito corto. Si está la zona de influencia igual el patrón, el stop va a ir pasando la línea, pasando el patrón, lo que esté más lejos. Y al igual que en todas para de una vez, me la adelanto para no repetirme tanto [00:53:30] todos los patrones, al menos el tiene que estar a favor del rechazo. Si más del está a favor de la ruptura, no lo vamos a tomar por válido. Okey, tiene que estar esto es lo mínimo aceptable que la mitad del patrón esté a favor de la ruptura a favor del rechazo. Vale, entre más parte del patrón esté a favor del rechazo, más confiable es el patrón hecho. 
+
+Speaker 1 (00:54:00):
+[00:54:00] Sí, fácil. No, vámonos con el siguiente. Es prácticamente lo mismo, pero aquí le vamos a añadir le vamos a añadir otra de acá. Nada más que fíjense acá esta. Le voy a cambiar el color hoy te van a ver por qué. Vale, yo tengo ahora esto de acá. [00:54:30] Idealmente se ve así. Quién identifica ese patrón? La ahí es una i vinar. Muy bien, se les conocen como stars. Así lo vamos a poner porque dependiendo si es bajista o alcista, va a cambiar su nombre. Por ejemplo, este es una y star. Si fuera bajista, o sea que fuera primero la vela roja, la cabeza abajo y luego la vela verde se le conocería como morning star. O sea, esto es una estrella del atardecer cuando está al revés, pero primero la arroja [00:55:00] luego la verde y la cabeza abajo se le conoce como estrella del amanecer, este del atardecer del amanecer a fines prácticos para nuestro orderer book para nuestro trading book, perdón, le vamos a llamar stars o estrellas. Nada más. Vale. Y fíjense qué es lo que vamos a buscar acá. Es una reversión en u, okey, a diferencia de las otras que son más rápidas, este es más lenta para lo que nos interesa buscar es justamente este comportamiento a precio. Abre, sube pa, como que vuelve a subir pa y tiene una [00:55:30] reversión. O sea, es la reversión, pero en lugar de ser tan rápida en dos velas, es más lenta en tres, pero acaba formando una u, sí que sí. 
+
+Speaker 1 (00:55:42):
+Ahí. Bien, no importa el la vela del centro, cierto? Exactamente por eso mismo. Esta la puse amarilla porque esta vela podría ser roja. Podría ser verde, podría ser una a, doy, no nos interesa lo que sí nos interesa que tengamos. A esta se le conoce como hombro izquierdo, hombro derecho y cabeza. Vale, entonces, [00:56:00] lo que sí nos interesa es que el hombro derecho sea bajista. El hombro izquierdo ista en el caso de un patrón que va a revertir un movimiento alcista y que sale al revés cuando viene de un movimiento bajista. Si viene un movimiento bajista, el hombro izquierdo tendría que ser a favor de la tendencia original, o sea bajista cabeza, no me importa el color. Y luego el hombro derecho tendría que ser alcista. O sea, lo que estamos buscando es este patrón de comportamiento una u vale. Ahora el ideal, el ideal y el ideal es cuando tenemos un comportamiento que claramente hay una u y el cuerpo [00:56:30] del hombro derecho acaba cerrando ligeramente más allá del hombro izquierdo. Por qué? Porque acaba siendo la intención de rechazo que platicamos en lan golfing, pero un poquito más lenta, okey? Pero a fin de cuentas, acaba haciendo el mismo. Sí, se entiende, no? 
+
+Speaker 1 (00:56:47):
+Mientras que el mínimo que nosotros vamos a aceptar cómo válido. Fíjense este tip que este, si nadie lo dice, vamos a ver que al menos el cierre del hombro derecho tiene que estar por debajo [00:57:00] de la mitad del rango del hombro izquierdo del rango. O sea, vamos a ver cuál sería el rango, o sea su mínimo y su máximo. Vale, entonces este es el rango de la vela izquierda, vale, del hombro izquierdo. Pues el precio, el mínimo que yo podría aceptar es que cierre ligeramente por debajo del 50. Vale? Si cierra en el 50, no lo voy a tomar como válido, okey? O sea, tiene que estar pasando [00:57:30] el 50. Si es hasta acá, ya valió, si es pasando, está bien. Idealmente, entre más se aleja del 50, mejor. Okey. Ahora el hombro izquierdo y el hombro derecho, no por fuerza se tienen que parecer, eh? 
+
+Speaker 1 (00:57:44):
+O sea, podríamos tener un hombro izquierdo claramente más pequeño y un hombro derecho con mucho más intención. O sea, podrías tener algo así. Y esto sería un igual, una, estar súper interesante. O sea, por qué? Porque miren acá lo que hablamos de los rangos. La intención de rechazo [00:58:00] es mucho más clara en esta a que, por ejemplo, si yo tuviera esto, no ahí sería válido, pero es mejor la otra. Sí que sí. Bien, sí, sí. Ahora los hombros tienen chance en sus rangos. O sea, puede ser tanto el cierre como la mecha de llegar hasta el máximo de la cabeza. Pero si se pasa eso es un monstruo y ya no lo podemos operar como tal, no? O sea, al menos puede estar, no eso. O sea que es como quasimodo que tiene el hombro más arriba. [00:58:30] Dale, o sea, eso. Sí, ya no. Vale, podríamos esperar después esto un envolvente. 
+
+Speaker 1 (00:58:35):
+Podríamos esperar otra. Pero pero, pero, pero como tal, ya no es una estra si el hora sí que el rango de la izquierda incluso de la derecha, o sea, casi este brother no tiene cuello, no? Bueno, no hay falla, sigue siendo válido, siempre y cuando se ve esta intención del precio, vale ideal. Vuelvo a repetir que el cierre de la derecha vaya más allá del rango de la izquierda mínimo aceptable, al menos el percent pasando [00:59:00] del rango izquierda, okey, la cabeza está así, no importa mucho, puede, siempre y cuando no es una vela completa, porque si hay, como, vas a hacer un estar con una cabeza más grande que el cuerpo no, pero está incluso puede ser una, doy, puede ser verde, puede ser roja. Esto no importa aquí el que importa es la ahora sí que el comportamiento de los tres y lo que estamos buscando en el patrón de estrellas es un rechazo en u sí que sí. 
+
+Speaker 8 (00:59:26):
+Sí, 
+
+Speaker 1 (00:59:28):
+Casto, claro. Está fácil, no? 
+
+Speaker 8 (00:59:30):
+[00:59:30] Sí. 
+
+Speaker 1 (00:59:33):
+Y al igual que todas, el del patrón tiene que estar a favor del rechazo. Ese es el mínimo aceptable si está pasando. Pero aquí sí, les voy a poner una un tip más, a pesar de que el 50 percent está a favor del patrón. Y por ejemplo, yo tuviera, voy a poner un caso medio raro, no? O sea aquí que esté, pero el cierre de la roja no se da favor del del rechazo. Entonces no lo voy a tomar como válida porque porque, por ejemplo, aquí el [01:00:00] cierre de la roja está más allá del 50 de la verde, verdad? 
+
+Speaker 8 (01:00:04):
+Sí, 
+
+Speaker 1 (01:00:04):
+Esto sería válido. Y si yo veo el percent del patrón, o sea que desde mínimos a máximo. Pues de hecho aquí vamos a poner la línea un poquito más pa acá. Ahí está, no que se cerrase por ahí, por ejemplo, ahí. Pues sería válido no porque tengo más de 50% a favor del rechazo. Vale? Pero si el cierre de la roja se da por arriba, o sea, pasando la zona, o sea que no se ve claramente [01:00:30] que el cierre se ve por debajo de la zona, entonces me voy a esperar. O sea, si lo veo a pesar de que cumpla el rango de que esté más abajo del hombre izquierdo en el 50. Ah, bueno, eso lo cumple la mayoría del patrón esté a favor del rechazo. Ta bien, lo cumple. Pero si el cierre se da por arriba de la línea, me voy a esperar mejor. 
+
+Speaker 1 (01:00:46):
+Voy a tomar otra entrada. Vale, por qué? Por qué esto podría mutar a un pullback hecho aquí? Si me importa muchísimo el cierre. O sea, si se da más alejado aquí, no importa aquí, ya cumplió, no, mira, estamos del 50. [01:01:00] Pasó listo? Oye, que va por acá igual. Ta tantito. Pasó. Pero bueno, estamos del 50 y el cierre está a favor. Bueno, no hay falla, se vale. Pero si el precio está por acá ahí, si ya ya ya mejor espérate otra cosa porque eso, eh, ya te pone la probabilidad del 50 51 50 50. No nos sirve hecho dudas. Preguntas, amenazas aquí 
+
+Speaker 9 (01:01:28):
+Todavía y 
+
+Speaker 1 (01:01:29):
+Toda [01:01:30] perfecto. La tarea que me voy a adelantar es que vayan haciendo igual el apunte de aquí. Si una hoja completita de puros gatillos, vale, para que lo tengan al lado de los patrones hecho. Este es el tercero. Vamos con el cuarto. El cuarto es mi favorito sépalo porque es un rechazo con mucha intención y agresividad. Y este puede ser igual. Fíjense este, lo voy a poner amarillo porque realmente no importa mucho el color, siempre y cuando velita. [01:02:00] Y vamos a poner esto aquí. Este col es 
+
+Speaker 9 (01:02:07):
+Marilla, 
+
+Speaker 1 (01:02:09):
+Eso es un faout. Okey, escribe así. Fake out. Okey, vamos a descomponer el nombre para que se lo aprendan. Fake out viene de fake 
+
+Speaker 1 (01:02:21):
+Break out, okey. O sea, hace falso rompimiento. Okey, okey, okey. [01:02:30] Entonces, qué pasa? Yo tengo una línea de tendencia. No importa el color, obviamente, entre más se aleje el rechazo de la línea más confiable es okey, este es el único patrón que se puede dar en una sola vela porque no necesitas más que cierre la vela para ver si fue un patrón osea, tú tienes una línea de tendencia y el precio pudo haber sido primero una vela verde y luego se transforma una roja o acabar como una verde. Pero el chiste que estamos de que estamos buscando acá un rechazo en b, pero es más agresivo, vale? O sea, digamos que esta vela fuera verde, si fuera verde, el camino del [01:03:00] precio sería abre, baja, sube. Y tengo un rechazo aquí en b. Vale, demuestra menos intención que la envolvente. Pero como el tiempo es mucho menor, suele ser más agresivo que la envolvente. O sea que a pesar de que en la estructura completa no se viese la misma intención de fuerza por el tiempo, solo imprimirse mejor. El rechazo es raro. Es un efecto chistoso, no? Pero es como más agresiva. Vale, eso si fuera verde, [01:03:30] si fuera roja, fíjense que es aún mejor, porque entonces sería apertura rompe. Y entonces aquí si tengo una intención que no solamente es más rápida, sino que es más agresiva que el envolvente, se dan cuenta. 
+
+Speaker 1 (01:03:45):
+Sí, porque el precio pan se la come por completo y va más allá. O sea que estas ambas son válidas en la medida, la que quede claro, el rechazo por debajo de la línea va a ser mucho más confiable. Y obviamente, pues una roja va a ser mejor que una [01:04:00] verde, no porque demuestra más intención. Pero ambas son válidas igual el la entrada se da al punto dentro de cierre el stop. Los pasando aquí. Si por fuerza el patrón, porque este es el único patrón que sí tiene por fuerza que atravesar la línea. Okey, si no la atraviesa, no es válido. O sea, si el precio hace directamente esto no me sirve como un faout porque, como dice su nombre es un falso rompimiento. Y aquí no existió un rompimiento. Vale? Solo cuando el precio rompe 
+
+Speaker 5 (01:04:29):
+A tener [01:04:30] en 
+
+Speaker 1 (01:04:32):
+Cómo 
+
+Speaker 5 (01:04:34):
+Ahí lo que toca tener en cuenta es cuando uno va a entrar el color de la vela, porque no es lo mismo entrar en una roja que en una verde cierta. 
+
+Speaker 1 (01:04:43):
+Exactamente. Porque una vela verde en este caso te demuestra menos rechazo que la roja va que va y 
+
+Speaker 5 (01:04:50):
+La entrada sería distinta. 
+
+Speaker 1 (01:04:53):
+Exacto. Porque por ejemplo, si esta vela fuera verde, tú entrarías aquí. Si [01:05:00] la vela fuera roja, tú entrarías acá. 
+
+Speaker 5 (01:05:04):
+Si, okey, vas a tener bien en cuenta porque me pasó alguna vez? 
+
+Speaker 1 (01:05:10):
+Sí, no, entre mejor si el rechazo entre más, digamos en patrones en general, no sólo de este patrón, sino en pates en general, entre más sea la impresión de fuerza en el rechazo, más confiables que entres a favor de ese rechazo va que va 
+
+Speaker 1 (01:05:27):
+Entonces con el fake igual [01:05:30] con que al menos el se d. Sin embargo, aquí hay una variación aquí. Me va a interesar más. Incluso el mínimo válido aquí no va a ser de 50, sino que el mínimo válido va a ser a que el cierre quede a favor de la ruptura. O sea, si esta fuera una vela roja, vamos a poner la roja. O sea, pa, papá, vela roja, el precio podría incluso quedar aquí y yo lo podría tomar por válido. Vale? Porque es una impresión de fuerza muy fuerte. Vale, [01:06:00] idealmente yo esperaría que tuviera mucho más de 50, pero aquí es una de las condiciones en las que, sobre todo si tienes dolis, si se vale que la tomas, a pesar de que más del 50 está favor de la ruptura, si se entiende aquí, claramente el 50 quedaría por aquí, no de todo el patrón. Pero cuando yo veo el comportamiento del precio, es como que abre pa y pam, okey, esto si me sirve como un patrón de rechazo, vale, 
+
+Speaker 5 (01:06:30):
+[01:06:30] Si si fuera verde ahí no sería, o sea, si la línea, o sea fuera verde y terminara por encimita de la línea. No, no, vale. 
+
+Speaker 1 (01:06:40):
+Ah, no, eso sí, no. O sea, si esto va por acá, esto no es un faout eso sí hizo un rompimiento. 
+
+Speaker 5 (01:06:45):
+Sí, okey, 
+
+Speaker 1 (01:06:46):
+Sí. Porque aquí más bien, eso se puede transformar en un pullback porque entonces, cuando ves el camino del precio es pam baja pa y rechaza. 
+
+Speaker 5 (01:06:54):
+Mm, 
+
+Speaker 1 (01:06:56):
+Okey, entonces es que podría pasar a continuación, ya rompió esta resistencia, por lo cual [01:07:00] esa resistencia pasa hacer que un soporte no? 
+
+Speaker 5 (01:07:03):
+Sí. 
+
+Speaker 1 (01:07:04):
+Entonces el precio a partir de aquí tiene más probabilidades de continuar su camino, chico chi. 
+
+Speaker 5 (01:07:11):
+Sí, 
+
+Speaker 1 (01:07:12):
+Incluso si va por acá, puede ser que yo diga está chido, pero no me da mucho la no me da mucho la confianza a co. Así que con consideración, si, si la está fuera roja, no si fuera roja ahí, si se ve la intención bajista mucho más clara hecho. 
+
+Speaker 5 (01:07:29):
+Sí, 
+
+Speaker 1 (01:07:30):
+[01:07:30] Igual stop blood. Pues aquí pasando por fuerza el patrón este. Sí, no hay duda. Este a mí me va muy bien. Pero les aclaro esto lo tiene que ver cada uno con su estadística hecho Bambi. Vi 
+
+Speaker 3 (01:07:43):
+Cómo era dij cómo eso que dijiste? Re de cuando quedaba sin velas rojas que un poquito por encima de la línea. Como 
+
+Speaker 1 (01:07:53):
+Es que, por ejemplo, si esta es una vela roja, pero está un poquito por encima aquí, no importa mucho, porque aquí más bien, cuál sería el camino del [01:08:00] precio? Precio abre 
+
+Speaker 3 (01:08:02):
+A bastante. 
+
+Speaker 1 (01:08:03):
+Exacto. Sea, tenemos un rechazo porque precio abre pa, rechaza y pam, okey, ahí está bien. Pero si es verde ahí, si la cosa ya te cambia por completo y eso ya no sería un patrón válido, porque si lo vemos ahí, sería apertura, pa rompe y queda por arriba, por lo cual aquí hay probabilidad de que esto sea un patrón de continuación después. Claro, claro, [01:08:30] chica. Sí, por eso le digo que esa primer sesión del camino del precio, espero que le pien haber la la importancia y lo hagan mentalmente, porque esto te va a filtrar muchas entradas que no son buenas simplemente por camino del precio. A ver. Y recuerdan esto camino del precio mas Amazonas de soporte y resistencia. Recuerdan zona que es un soporte roto? Pasa, se cambian de bando. Soporte que roto pasa. Hacer resistencia, resistencia que rota. Pasa, hacer soporte? Sí que sí. 
+
+Speaker 1 (01:08:55):
+Sí. Teniendo este en mente mas el camino del precio, van a tener un montón de filtros [01:09:00] de gatillo simplemente. Y recuerden lo que estamos buscando en patrones de reversión son rechazos y son rechazos, ya sea en b o en u hecho. Okey, mm-hmm. Sí, eso ya. Si ves que empieza hacer lo que en triple t hecho o algo así, eso no es un patrón de reversión. Vale, se lo digo para cuando está lateral, por ejemplo, aquí que vamos a buscar que más aquí. Otras pinzas. No, no. Ah. Y otra cosa bien importante, fíjense nosotros cuando vemos el movimiento [01:09:30] im, imaginen que es como si fuera un tiro de una pelota de tenis. Okey? Y esa pelota tiene probabilidades de que si no tiene la fuerza suficiente, cuando llegue a una zona de resistencia o de soporte, son paredes, entonces se se busca que reboten. Entonces, por lo tanto, fíjense el rebote va en la punta del movimiento, no en los movimientos que tengan posteriores, sino sólo en la punta. 
+
+Speaker 1 (01:09:53):
+O sea, para que se entienda ch equense yo tengo aquí un muro. Vale? Y si viene la pelota, va a rebotar en la punta, no [01:10:00] de que si el precio hace esto, voy a poner un poquito más claro. A ver, precio viene por acá. Idealmente se sería el climático que toque apenas y rebote. Vale, el otro tipo, dimos de que se pasa tantito y rebota. Okey, eso es válido. Si el precio viene después, o sea en otro movimiento, y vienen por acá y rebota, es válido, okey, siempre y cuando estos sean las puntas del movimiento actual, o sea, la punta del punto más alto que se haya logrado en este récord, lo que ya no es valido, por ejemplo, [01:10:30] qué pasa si yo tengo aquí un rebote? Y aquí tengo o no un gatillo después, el precio sigue siendo parte de un impulso al chiste. 
+
+Speaker 1 (01:10:38):
+Vale? O sea, esto no ha cambiado la estructura sigue siendo un impulso al chiste, pero el precio ahora sube y más aquí un patrón, esto no es la punta del movimiento. Fue esta no? Sí, por lo que aquí ya no es valido buscar el rebote. Okey, esto es parte del ruido. Pues sí que sí. Sí, sí. [01:11:00] O sea, es como ejemplo raro. A ver, chequee viene el precio, llega por acá y más un patrón de reversión. Ah, bueno, es válido. Vine por acá y más otro patrón de reversión. Ese no es, es válido porque este no es la punta del movimiento o este. O sea que esto es parte del ruido, este lo ignoro. Y después de esto viene y sube tantito. Y aquí más otro patón de reversión aquí, nuevamente, sería válido porque ésta se convierte en la nueva punta del movimiento. 
+
+Speaker 5 (01:11:30):
+[01:11:30] Vi ahí ahí tu lados pasa pasada. Habías puesto que, por decir bueno, se busca así la punta listo, pero se busca el rechazo y decías solo se busca una vez. O sea, si volvía a bajar el precio y subía, eh? Pues no, no, no se operaba 
+
+Speaker 1 (01:11:48):
+Siempre. Y cuando te genere la misma punta, ya sea la misma altura o una nueva punta, si se le puede operar, o sea, lo que no puedes opera es cuando se queda corta. Sí. Cuando 
+
+Speaker 5 (01:11:56):
+Está debajo, sí, 
+
+Speaker 1 (01:11:57):
+Eso o sea, por ejemplo, aquí pan, tengo un patrón [01:12:00] de rechazo. Se vale, pan, tengo un patrón de rechazo aquí. Aquí. No se vale, no, pero si el precio vuelve a llegar a la misma zona y más otro patrón de rechazo, sí, lo puedes operar, 
+
+Speaker 5 (01:12:10):
+Okey, 
+
+Speaker 1 (01:12:11):
+Vale. O sea, a la misma altura o tantito superior es válido cuando es, o sea, 
+
+Speaker 5 (01:12:16):
+O si en ese pedazo, por decir me diera cinco patones ahí los operó sin. O sea con desde que no, no, no sé, antes de la punta. 
+
+Speaker 1 (01:12:28):
+Sí. O sea, vamos a poner ejemplo. No [01:12:30] secate yo tengo una estructura. Y viene un primer trade pan trade. Y aquí está el target y lo líquido. Sí. El precio sigue subiendo. Y más otro patrón a la misma altura. Pam, puedo volver a abrir ese trade. Sí, 
+
+Speaker 1 (01:12:43):
+Otra zona de target y lo líquido. Pam, vuelva a subir el precio y más otra entrada por acá. Pan es válido, lo puedes hoed vale, siempre y cuando sean movimientos, recuerden que tiene que haber movimientos porque no es lo mismo que el precio en el mismo movimiento. Me haga esto [01:13:00] y digas, entro y vuelva a subir tantito más otro patrón y vuelvo a entrar y otro patrón, oye, no, espera, te sigues en el mismo movimiento bajista? No, entonces no, de hecho deberías. Te dio varias oportunidades entrar, pero sólo deberías entrar una vez. Sí, que sí. 
+
+Speaker 5 (01:13:14):
+Sí, 
+
+Speaker 1 (01:13:16):
+Hecho 
+
+Speaker 1 (01:13:18):
+Qué otra? Bueno, estos son los patrones de reversión ya para terminar y no alargarme tanto porque me alargué otra vez, disculpen. Pero di una vez para que viéramos todos los gatillos es que ya quiero platicar esto todo en conjunto, porque para la próxima, quiero que comentemos [01:13:30] de cómo vamos integrar etapa dos y etapa uno, pero ya platicando etapa dos con etapa uno más gatillo o sea ya para que le pesen a dar patadas voladoras para que para el tercer período, lo integremos desde el inicio con Elliot. O sea, viene cosas mágicas. Entonces, si orfa, estudien, lo me morí, lo hagan sus apuntes y téngalo ahí al lado porque le vamos a dar durísimo con esto. Entonces, los patrones de continuación están muy fáciles porque solo son uno, pero tenemos la variación en tres partes. Cuáles son los patrones de continuación? 
+
+Speaker 5 (01:14:00):
+[01:14:00] Los pullback, 
+
+Speaker 1 (01:14:03):
+Pullback eso. Y tenemos tres tipos de pullback de una vez, los voy a dibujar todos para que yo creo que se entienda mejor. Así pullback perfecto, pullback largo, pullback, corto. Okey, entonces cense el pullback. A diferencia, quedamos que los patrones [01:14:30] de reversión se operan al cierre de vela. Vale? Los patrones de continuación se operan al superar la zona. O sea que ahí no me voy a esperar a que se a que se cierre la vela en cuanto el precio supere x zona es válido a que yo le pegue hecho. Qué quiere decir esto aquí? Sí, tiene que haber línea tie del precio rompiendo la línea. Tiene que haber un cierra de precio. Y después de que rompe, va a ver un reesto de la, [01:15:00] o sea, cuando hay un reesto, yo voy a fijar a gracias a esto mi zona de superación, okey, por lo que el precio, este es el pullback perfecto. 
+
+Speaker 1 (01:15:08):
+Se le conoce pul perfecto. Porque el precio rompe, cierra retest de manera perfecta, la zona, la línea de tendencia. Y a partir de ahí continúa. Cuál es mi entrada? En cuanto se supera el máximo anterior? De hecho, van a ver que esta dinámica ya la conocen porque está directamente ligada con la técnica de holding que platicamos. La primera básica se acuerda, [01:15:30] no? Sí, que cada vez que seas el pa pa, pam, esa entrada y esto los por debajo, sí, bien, es exactamente la misma dinámica. Es exactamente esa. Ay que ahí se me regrese. Es exactamente esa. Vale, por lo que si el precio acá, déjenme borro esta pa, pa, pa entonces viene rompe tierra retest teaa desde aquí yo podría poner alarmas o incluso mi posición desde [01:16:00] antes, porque aquí la entrada sería al memento de que no es exactamente en el punto máximo. No, no, no, es un poquito más arriba. 
+
+Speaker 1 (01:16:07):
+Vale. Pues ligeramente más arriba, el stop los va a estar pasando el pullback o la zona, lo que esté más lejos, a excepción del corto ahorita. Vamos a ver. Entonces aquí el stop los se pone directamente pasando el pullback y el take profit. Pues vamos a depender la siguiente zona. No? Pero lo que voy, la entrada se da, o sea en tiempo reales, como que el [01:16:30] precio rompe por acá y frena. Empieza a retear, por lo que yo puedo empezar a medir mi riesgo. Vale? Y desde que empiezas a se rechazado, yo puedo preparar mi entrada, pero mi aquí es donde yo puedo entrar con entrada. Es límite. O sea, desde antes de que pase, puedo preparar las órdenes. A diferencia de las entradas de reversión ahí. Tengo que esperar a que el precio cierre en esta, no en esta con que el precio supere. 
+
+Speaker 1 (01:16:54):
+Yo puedo preparar mi operación, por ejemplo, desde aquí, yo ya podría ir midiendo. Mira, si el precio va bien, yo voy a entrar en esta zona y el stop [01:17:00] los va a quedar por debajo, por lo que aunque no llegue en este memento, yo me podría ir a dormir y dejar la orden puesta, no? Entonces, en cuanto el precio supera la zona, te activa mi trade, el stop va por debajo y vámonos. Eso está fácil porque se le conoce como pullback perfecto, porque justamente va a retear idealmente la línea de tendencia. Pero en la práctica, vamos a ver que casi siempre son pullback y largos o cortos, si no. Entonces, fíjate aquí, es bien interesante, porque esta es la que tiene un poquito [01:17:30] más de truco porque casi siempre el precio, vamos a ver que no frenen exactamente en la línea, sino que trata de o romperla o se queda cortito. 
+
+Speaker 1 (01:17:38):
+Pues cuando lo rompe, aquí es donde va estar la regla adicional. Nosotros tenemos que ver que este reesto la mayor parte del reesto quede a favor de la continuación, por lo que al igual que veíamos lo del percent con los patrones de reversión aquí, aplica lo mismo. Lo ideal para nosotros para un pullback es esto que el precio retest perfecto [01:18:00] y se vaya. Esta es la mejor de todas las variaciones del pullback. Vale, lo mínimo aceptable cuando es un pul, claro es de que el percent de el retroceso, el retroceso es lo que se da después de que rompe, o sea, a retear justamente la zona. A eso le vamos a llamar retroceso. Vale, este retroceso es el que vamos a medir y al menos el tiene que quedar a favor de la ruptura. O sea, como, es esto, puedo medirlo con un fibo o de ojo, si quieres ser muy exactos con el fibo es [01:18:30] yo voy a medir el retroceso, no el impulso, sino el retroceso. O sea, dónde empieza el retroceso? Dónde acaba el retroceso? Entonces, por ejemplo, aquí hasta el 50, o sea, lo mínimo aceptable es que el 50 quede exactamente en la línea de tendencia. Si que sí. 
+
+Speaker 10 (01:18:47):
+Sí, 
+
+Speaker 1 (01:18:48):
+Si queda el 50 para acá por acá, yo tengo neutro. Pues si eventualmente el precio continúa y rompe más allá, es una entrada válida. La entrada va a ser superando ligeramente la parte superior del máximo [01:19:00] por romper. Y el stop los en donde quedaría el checa, chico. Sí, 
+
+Speaker 10 (01:19:04):
+Sí, 
+
+Speaker 1 (01:19:05):
+Fácil, verdad? Idealmente, entre más parte del rechazo queda a favor del rechazo de la perdón de la continuación. O sea, esta el reesto, o sea la corrección entre mayor parte de la corrección, queda a favor de la continuación ideal. O sea mucho mejor ideal. Este no incluso este vuelvo a repetir con que al menos que en el es válido. Por [01:19:30] lo tanto, tú, desde que va retrocediendo, podrías ir midiendo tu o sea, imaginemos que el precio apenas va por acá desde aquí. Tu pudieras ir midiendo tu posibilidad, tu máximo stop, aunque tu te fueras a dormir, tu puedes decir, mira, máximo, máximo, máximo. El precio con este retroceso tiene chance de regresar hasta acá. Si regresa más, ya no es válido, verdad? Entonces, desde aquí tu podrías medir un riesgo potencial en si no te vas a quedar y que Tom mínimo podrías decir, bueno, pues pase lo que pase, mi entrada va a estar superando los máximos y el stop máximo que le podría tocar esta [01:20:00] posición es por aquí. Porque si pasa más allá de esto, ya no es una entrada válida y se anula la entrada, chico. Sí, 
+
+Speaker 9 (01:20:08):
+Sí. 
+
+Speaker 1 (01:20:09):
+Ya en la medida en la que, por ejemplo, esto oye que haya frenado por aquí y luego ya superado. Ah, pues ahí desde que va subiendo, dice bueno, la entrada es el mismo lugar, pero el stop los ya no quedó ahí, no, sino que el stop ya fue más corto. Fue por ahí, chico. Sí, 
+
+Speaker 9 (01:20:24):
+Sí. 
+
+Speaker 1 (01:20:25):
+Si se comprende esto donde va el stop, es bien importante. 
+
+Speaker 9 (01:20:29):
+Sí, [01:20:30] eso okey, 
+
+Speaker 1 (01:20:34):
+Bien, bien, bien. Y por último, y esta es la misma razón por la cual en los patrones de reversión, no nos sirve cuando el queda más allá de la ruptura, porque porque ya quedan en la dinámica en la que podría hacer un pul que en lugar es una reversión. Sí, se entiende. 
+
+Speaker 9 (01:20:51):
+Sí, sí, es 
+
+Speaker 1 (01:20:52):
+Más, si aquí mismo el retroceso del pullback fuera más del percent, muy probablemente tendrías patrones de reversión aquí. 
+
+Speaker 9 (01:20:58):
+Mm-hmm. 
+
+Speaker 1 (01:21:00):
+[01:21:00] Bah, como ven, todo está conectado interconectado, pero está fácil. Y el tercero es el que a mí más la meda. Y la verdad es que muchas veces yo lo dejo pasar, que es el pullback corto. Esto se da cuando el reo no alcanza pasar, no le alcanza a tocar la línea de tendencia. Entonces, cuando el precio, o sea, claramente tiene un rete, o sea que digamos que tengamos velas que hubieran frenado una caja, porque cuando ves que es puro ruido, esto son horribles de tomar [01:21:30] la continuación, okey? O sea, en la mira la que ves que se hubiera frenado la caja y tienes un reesto esto vale, de aquí, claramente lo vamos a tomar válido, siempre y cuando la distancia que quedaría entre donde termina el reesto y la línea de tendencia no supere a la corrección misma. O sea que, por ejemplo, si yo tuviera esto, esto no sería válido para mí, vale? 
+
+Speaker 1 (01:21:53):
+O sea, porque cuando yo comparo el tamaño de la corrección con respecto al la distancia, pues se [01:22:00] queda muy, muy corta, vale, chica chi, entonces al menos tendría que ser del mismo tamaño. O sea, así es mi de lo mismo, el espacio acá que el espacio de la corrección válido, si es menos, entre menos mide más peligrosa es, o sea, o más probable es que haga un re mayor, vale, en la mía en lo que hace parejo. Así que más grande y el espacio, o sea menor, es confiable. Ahora cense aquí el truco está donde va [01:22:30] a colocar el top, los vale? Porque si el espacio es menor, or, sí, que el espacio este es menor a la corrección que existen entre ambos. Entonces elop los en automático queda pasando la línea de tendencia. Va que va, o sea, lo vamos a poner tal cual, como si hubiera sido un perfecto elop plos pasando cuando el espacio mida exactamente lo mismo o muy similar que la corrección, entonces elop los [01:23:00] va a quedar a la mitad de ese espacio, okey? O sea aquí cuando lo hace así, papá se queda corto. Y por ejemplo, sé que es válido porque el espacio acá mide lo mismo que acá. Ah, bueno, entonces el stop los en lugar de ponerlo pasando, lo voy a poner a la mitad del espacio chiqui che. 
+
+Speaker 9 (01:23:19):
+Sí. Okey, 
+
+Speaker 1 (01:23:22):
+Eso, qué tan complicado lo ven este 
+
+Speaker 9 (01:23:27):
+Poquito más? Si se ve como, menos menos seguro, 
+
+Speaker 1 (01:23:30):
+[01:23:30] Menos seguro. Pero espero que de aprender al menos de este difícil no, yo les digo que en la práctica, este es el que muchas veces es que mira ya esto, no hay manera de medirlo. La única manera en la que le hemos logrado dar una gran probabilidad y que funciona muy bien, es cuando lo comparas con Elliot porque ves el potencial de recorrida que tienes en las ondas. Entonces, ya con base en eso, es más fácil que terminees qué tanto espacio le queda no? 
+
+Speaker 9 (01:24:00):
+[01:24:00] Claro. 
+
+Speaker 1 (01:24:02):
+Ocas ocas 
+
+Speaker 9 (01:24:05):
+Ahí ya entraría más adelante también ver volumen. Y eso no 
+
+Speaker 1 (01:24:09):
+Exactamente exactamente va que va. Sí. Porque miren aquí, no lo hemos platicado. Estos son gatillos a raja tablas. Pero obviamente no es lo mismo un gatillo cuyo comportamiento de ambos máximos tenga un eh, un volumen equiparable. Sea que sea similar a uno en el que, oye, tengo un primer intento. Y para el segundo tengo una divergencia. Marcad. No, [01:24:30] ese podría ser, por ejemplo, el primer filtro no sea si, oye, yo tengo aquí un volumen climático. Y justamente tengo una entrada por pullback. Pero para el pullback después del volumen climático, tengo un volumen prácticamente inexistente. Ese es un trade que a pesar de que es un gatillo válido por la calificación del tren, es muy baja. Entonces, diría, sabes qué es válida, pero no la voy a tomar 
+
+Speaker 9 (01:24:48):
+Claro, 
+
+Speaker 1 (01:24:49):
+Muy diferente que cuando rompe. Ves un buen volumen baja y ves que el volumen sigue aumentando. Ah, vámonos, vámonos. Órale, chuchi ahí. Ahora, ahí hay, 
+
+Speaker 5 (01:25:00):
+[01:25:00] Pones un límite para las velas ahí en el pulm o 
+
+Speaker 1 (01:25:04):
+Sí, o en el si estás ahí presente y se está dando el rompimiento, entras al mercado, vale? Pero vaya que con el pullback, si te puedes ir de la gráfica y y listo, irte, o sea, porque la puedes ser como límite, pero era cense el pullback tiene una característica que a mí me encanta más que el pullback. Tu lo puedes operar en dirección del rompimiento siempre que hay un rompimiento, [01:25:30] o sea, este, si no, no, no es como el patrón de reversión. El patrón de reversión solo se vale. Cuando, por ejemplo, vas en un impulso chista o un impulso bajista, no? Ahí es donde se vale el patrón de reversión. De hecho cense estos tips que les debo decir, si tú vas a operar ahora sí que en zonas de etapa uno, lo ideal es de que tú vayas. Llega tomando en cuenta siempre cuál es tu impulso actual. Por ejemplo, ahorita el impulso actual es alcista, no? Bueno, apenas bueno, entiendo muy estricto. Ya es alcista. O sea que se vale que busquemos acá patrones bajistas. No? 
+
+Speaker 1 (01:26:00):
+[01:26:00] Vale. Sin embargo, cuando trabajamos con la etapa dos con que el patrón se den, la zona es válido. Por qué? Porque eh, ahí lo que estamos operado en la etapa dos son más las dinámicas de los movimientos, por lo cual se vale que yo pere. Si el precio va por acá y me hace un patrón de reversión ahí, vamos a dibujar tantito precio que va pam pam pam, y va bajando de aquí más ese patrón de reversión. Y si fuera válido, se vale que lo tome aquí más. Ese patrón de reversión es válido. Se vale que lo tome aquí más un patrón [01:26:30] de continuación se vale que lo tome, pero ahí les va aquí. Te vale que lo tomes como etapa dos, pero el pul va que es maravilloso porque te permite tomarlo casi de inmediato. O sea, pongamos que tomé este pullback y después viene el precio y me hace esto, se vale que lo vuelva a tomar. 
+
+Speaker 1 (01:26:48):
+Okey, ahí les daré algunos tips más con estos de pullback porque ahí veces, eh, cómo vamos filtrando cuando sobre todo lateralize el precio para que no se entre y entre y entre como loco? No, no, no, no. Ahí vamos a tener algunas condiciones. [01:27:00] Unas condicionales en operativo un poquito más avanzada, pero con etapa dos. Por eso quería platicar todo esto para que la próxima sesión ya platicásemos de que, bueno, esta es mi mapa de etapa uno. Ahora con esto de etapa uno, dónde voy a encajar la etapa dos? Ya cuando tengo la etapa dos? Bien, cuáles son mis probabilidades y qué gatillos se vale que tomen? Qué dirección y con qué probabilidad de que sí, okey. Entonces, para resumir todo lo que platicamos hoy, vamos a platicar que tenemos los gatillos de patrones, o sea tal cual, [01:27:30] y vamos a llamarle co, eh? También los gatillos por estructuras, esos gatillos por estructura. 
+
+Speaker 1 (01:27:35):
+Los vamos a trabajar con Elliot. Vale? O sea que todavía nos los vemos hecho. Entonces esos patrón, esos patrones ahora sí que son de zona, patrones de zona recuen son de zona y de estructura, vale? Los patrones de zona se dividen en dos, los que son de reversión y los de continuación, los de continuación está fácil porque es pullback. Tan tan oye, se rompe y se va sin pullback. Yo no los tomo porque [01:28:00] estadísticamente, casi todos los movimientos sanos los hace con pullback. De repente los hace sin pullback. Pero por mi estadística me acaba perjudicando más cuando tomo esto sin pullback. Ah, que si los dejo pasar, okey, eso también lo pueden ir definido ustedes, pero la por, así que les digo que por muchas operaciones por algo ponemos el pul aquí. Eso ha sido la maravilla para evitar caer en chorro de trampas y fallas. 
+
+Speaker 1 (01:28:22):
+Les voy a platicar también que es una trampa y una falla, y como lo podemos aprovechar, espero que lo recuerdan los que yo lo hayan estudiado, pero con trampa y con falla [01:28:30] tienes otro es más yo hasta me atrevería a decir que la trampa y la falla es otro tipo de gatillo. Vale, pero bueno, eso lo vamos a a ver ya cuando platicamos rompy falla. Bien, entonces quedamos que los pullbacks esto son en cuanto se supera la zona aquí. No tiene que haber cierres. De hecho, si tú te esperas al cierre, muy probablemente el eh el ahora sí que la estructura ya se haya cumplido. Y para cuando tú ya hayas apenas entrando, muy probablemente, ya sea casi un momento de cobrar osea ahí, si en cuanto se supera [01:29:00] la zona porque luego suele, suele ser muy agresivos. Esos rompimientos vale, este los patrones de reversión recuerdan que son cuatro. 
+
+Speaker 1 (01:29:08):
+Yo los pondré en la dinámica que a mí me han funcionado de agresividad. El número uno para mí es el fa out. El número dos serían los envolventes. El número tres, la dependiendo las stars porque hay a veces se combina no es una star, pero que bien podías trabajar como un envolvente, no por la intención. Y las pinzas son buenas. Lo único que las pinza son muy teosas, por lo que yo les voy a comentar que el camino [01:29:30] más fácil para determinar que tan buen es un gatillo es de que en cuanto vayas entrar, hágase lo del camino del precio. Y cuanto más se asemeje a un rechazo en b, mejor un rechazo en nu es bueno, pero es mejor un rechazo en b, no, pero o sea, un rechazo no sigue siendo bueno. Sí que sí. Sí, eso y otra, los gatillos solo se buscan cuando tenemos una línea de tendencia. 
+
+Speaker 1 (01:29:52):
+Porque si no, en verdad vamos a ver gatillos en todas partes. Miren aquí que hay un feca pizzas, estar [01:30:00] pizzas otra vez envolvente. Nada, nada, nada, nada, nada, nada, eh, nada. Bueno, pizzas otra vez, esto, esto nada, nada, nada pins, eh? Estar. Pero aquí no hay nada. O sea, como ven, yo puedo encontrar un motón de patrones, pero no por eso tienen que ser válidos, no? O sea, si solo se buscan cuando tenemos una línea de tendencia, en pocas palabras, esta línea de tendencia puede ser perfectamente de etapa uno y de tappa dos, si es de etapa uno, lo ideal es que tú per estos rechazos, [01:30:30] tomando en cuenta la dirección de tu impulso. O sea, yo estoy llegando una línea de tendencia y me impulso. Sal cista voy a darle más peso a los eh, a los patrones bajistas. En cambio, si yo estoy operado líneas de tendencia de tappa dos, el que sea en la dirección que sea, es bueno, okey, ahora hay condicionales, eh? 
+
+Speaker 1 (01:30:47):
+Para que entiendan el por qué no solo trabajo hasta aquí. Así, si ya con esto, por qué no? Simplemente nos lanzamos a operar al ruedo porque la estadística todavía nos podemos apoyar en otra cosa. O sea, fíjense la maravilla de la etapa uno es que incluso lo [01:31:00] podrías operar sin indicadores alguno. O sea, así como va pelón acción del precio. Y muy probablemente le vas a pegar bien, okey. La etapa dos, al no estar tomando tanto en cuenta la dirección del impulso que estás midiendo, sino que digamos que en etapa dos, acabas trabajando la fra actualidad, o sea, los movimientos que tienes de manera interna. Entonces ahí lo mejor, o sea, los resultados se logran optimizar cuando lo comparas con indicadores, ya sea de fuerza de volumen, o [01:31:30] sea, cuando tienes una convergencia de información, okey. Ahora ya en la práctica, es mucho mejor cuando tú operas zonas que tengan convergencias, o sea, cuando tú tienes más de una información en una zona que te dice que funciona como soporto resistencia, son mágicos ideal cuando tienes una línea de etapa uno y de etapa dos que coincidan en la zona porque es donde se dan los mejores rechazos. 
+
+Speaker 1 (01:31:52):
+El ejemplo de eso, de hecho les voy a poner en una que a ver esta apenas pasó 
+
+Speaker 11 (01:31:59):
+Que fue, [01:32:00] ay, qué hice? 
+
+Speaker 1 (01:32:06):
+Y sí, todo grande. Perdón, siguen viendo mi pantalla, verdad? 
+
+Speaker 11 (01:32:13):
+Sí, sí, ahí donde dej link. 
+
+Speaker 1 (01:32:22):
+Vean, por ejemplo, esto ven este rechazo de aquí? 
+
+Speaker 8 (01:32:30):
+[01:32:30] Sí, 
+
+Speaker 11 (01:32:30):
+Sí, 
+
+Speaker 1 (01:32:34):
+Tengo una línea de tapa. Dos de un frame aquí fueron por convergencias de tapa dos. Esta la parte superior de un canal de tapa dos en días y la media de un canal de tapa dos en cuatro horas. Y esta zona brutal la que a que no la rompiera. Vale, ahora esta entrada no la podrían haber tomado a ustedes porque esto fue una entrada más por una estructura [01:33:00] de zonas por Elliot, porque como ven aquí aquí, aquí, aquí, aquí, no ha hecho un patrón de reversión. 
+
+Speaker 8 (01:33:07):
+Sí, 
+
+Speaker 1 (01:33:09):
+Okey. En este frame ya en menores, ya es otro cantar. Pero antes de llegar a eso, ya les dije que voy a explicarles cómo romper esa regla ya platicando de esto aquí que patrones notan? 
+
+Speaker 8 (01:33:23):
+Sí, ahí. Sí. Hay como una estar 
+
+Speaker 1 (01:33:26):
+Aquí. Hay un estar primera. Muy bien, hombre izquierdo, cabeza como derecho, [01:33:30] cerrando por debajo pinzas también. Muy similar. Se puede haber trabajado. También hay otro más, 
+
+Speaker 8 (01:33:36):
+El fake, 
+
+Speaker 1 (01:33:37):
+El fake, porque acabo siendo la punta del movimiento. Vale, pa pan, fake, entrada tolos por arriba, todos por abajo. Por eso les digo que le stock no queda pegado. Si los pasando la zona vale, entre menor elre más, más espacio, lo tienes que dejar, porque eso es de días. Luego les voy a explicar por qué se podía abrir una operación ahí. Porque ahorita hemos platicado que no es válido, verdad? Porque es de días, tenías que trabajar menos en cuatro horas, okey? Pero [01:34:00] hay maneras de que si los trabajemos, pero calma, calma. Vale. Pues ya con esto, pam pan gatillas y vámonos hecho. 
+
+Speaker 8 (01:34:09):
+Sí, 
+
+Speaker 1 (01:34:10):
+Va a tan interesante. Entonces, tarea de hoy, así como han hecho, terminen sus apuntes. Los que han faltado, por favor. Muy bonitos, eh, no se importan por la letra. No se preocupen lo que ustedes se lean. De hecho, este alguna les va a mandar mandar una foto de cómo yo escribo y la verdad es que hay por Dios, no sé por qué dibujo tan bonito. Y escribo tan horrible. Dios, no, no, 
+
+Speaker 11 (01:34:29):
+No 
+
+Speaker 8 (01:34:30):
+[01:34:30] Del médico. 
+
+Speaker 1 (01:34:32):
+No, yo mataría a alguien, es y le escribo la receta. Entonces no, aquí acaben las de los patrones por porque si son información que me interesa, que tengan a mano, okey, o sea como para que rápido puedan ver a ver este, tengo un patrón tal y tengo un gatillo tal es válido. Entonces eso, si escríbalo o prep enlo como liste fabri e impr Melo va que va 
+
+Speaker 11 (01:34:56):
+Acá, 
+
+Speaker 1 (01:34:57):
+Que hay que eso. Déjenme. Le doy stop [01:35:00] a la transmisión acá en para que queden la de youtube. Disculpen, la me alargué un poquito, pero espero no haberlos aburrido mucho.
+

@@ -1,0 +1,438 @@
+Speaker 1 (00:00:00):
+Entonces, la vez pasada hicimos otro ejercicio de las cajas ahorita. Vamos a dejar tantito. Bueno, no les vamos a dejar ya nunca más en paz, eh? Algo que quiero que noten es que todo lo que vamos a estar manejando trabajando en el ahora sí que en el sistema completo, nada es nada más como para echar la plática, sino que todo, todo, todo lo que vamos a estar comentando, ya lo vamos a aplicar de fijo ose, que si la pregunta es oiga, profe, esto viene en el examen, la respuesta. Si, si todo viene todo, todo, todo, todo viene en el examen, [00:00:30] porque la idea es de que seamos capaces de hacer un análisis en donde estemos del activo que sea en el frente que sea. Vale, entonces vamos a empezar a trazar el mapa. Pero fíjense que ahora lo voy a hacer completo. Y vamos el día de hoy a integrar las líneas inclinadas y de una vez, les voy a platicar de la regla del, espero que se acuerden bien desarregla los que ya la platicaron.
+
+Speaker 1 (00:00:54):
+Okey, uno, dos, tres, cuatro. Y esto va con base en los pivotes. Entonces rápidamente voy a hacer nada [00:01:00] más mapa. Ahora sí que dónde quedarían los pivotes? Vale, entonces voy a atrasar con esta línea solamente los impulsos. Vale, por lo que yo tengo un inicio de impulso aquí. Aquí está mi último check aquí. Continúa aquí. Sé que rompe el check y sé que además cumple la estructura de máximo y mínimos. O sea que aquí tengo un impulso. De hecho voy a atrasar todos los impulsos. Impulso, impulso, San chichan aquí también. Ah, aquí hubo una falla. Esto continua hasta acá.
+
+Speaker 2 (00:01:29):
+Bi chuchu [00:01:30] chicha. Tuve sub su sub
+
+Speaker 1 (00:01:32):
+Hasta acá. Esto sí cumple porque retroceso
+
+Speaker 2 (00:01:37):
+Pa, pam baja, baja, baja, baja,
+
+Speaker 1 (00:01:41):
+Baja de memento. Estamos así. Estos son los impulsos que en este memento son válidos y existen en el frente semanal. Esto lo pueden corroborar cuando hagan el ejercicio de las cajas. Vale, de hecho algo así debe similarmente tener y justamente la última caja, la debiesen tener en este memento más o menos [00:02:00] así. Okey, estoy en lo correcto. Así lo tienen los ejercicios los que le hicieron del ejercicio.
+
+Speaker 1 (00:02:10):
+Perfecto. Ahora fíjense que quedamos que hacíamos con esto cada vez que un impulso terminaba y por lo tanto comenzaba o uno en contra. Nosotros decíamos que ese preciso punto se convertía en un pivote. Vale. Entonces para nosotros, el paciente cero o punto x va a ser el origen del primer impulso, [00:02:30] sin importar si este es alcista o bajista. Vale? Y entonces nosotros quedamos que estas zonas de trabajo van a ser las primeras o más en las únicas en las que vamos a estar trabajando nosotros vale, para esto. Entonces, en el paciente cero, vamos a poner una primer línea de tendencia y de una vez vamos a platicar de un código de color que me gustaría que apuntaran en algún lado para esto, vamos a estar manejando ahora sí que estos colores para que nos podamos entender y para que ustedes, cuando vean los streaming, le sacar mucho más jugo [00:03:00] al saber de dónde vienen esas líneas y a dónde pertenecen en los fras vale, para tanto en un frame semanal, vamos a manejar el color morado ahorita.
+
+Speaker 1 (00:03:09):
+De hecho, ahorita los vamos a poner para que quede clarísimo cuáles son? No en un frame diario. Vamos a manejar un color. Deme, voy a poner diario, va a ser un color turquesa, okey? En el de cuatro horas, vamos a manejar el color blanco en el de una [00:03:30] hora. Vamos a manejar el color azul en 15 minutos. Vamos a manejar el naranja y en cinco minutos o menos vamos a manejar el color verde. Okey? El color amarillo va a ser para anotaciones. Si le estuvo bien anotaciones y alarmas, [00:04:00] o sea, el color amarillo no tiene realmente un frame, vale, es de apoyo, como quien dice apuntase esto porque va a ser ahora sí que los colores con los que vamos a estar trabajando al bueno, de hecho, si ustedes ven los streamings van a ver que esos colores ya están dominantes ahí, disculpen, es que tengo un poquito de to y si todo es igual uno, dos, tres, cuatro, ok, entonces apuntan por ahí.
+
+Speaker 1 (00:04:25):
+Eso se los voy a dejar aquí. Y entonces, qué pasa que desde el inicio, nosotros vamos a empezar a trabajar con ciertos [00:04:30] códigos justamente para que se nos facilite la información que vemos en la gráfica. También vamos a contar con tres tipos de líneas. Vale, de hecho, ahorita que estoy en el frame semanal, voy a aprovechar y esta primer línea se las voy a manejar de ejemplo pa. Papá. Pues va a estar de color morado, vale, color morado. Y ahora fíjense que tenemos varios tipos de línea de una vez, les voy a explicar y ahorita les va a cobrar, eh? Sentido? En cuanto vean, eh, la regla del uno, [00:05:00] dos, tres, cuatro. Vale, entonces vamos a tener tres tipos de línea. Entonces, línea uno, la línea dos es sólida y la línea tres que va a ser punteada, okey, estas líneas también les vamos a ocupar como un código.
+
+Speaker 1 (00:05:18):
+Entonces, fíjense ahorita, a lo mejor nos entienda hasta que expliquemos la regla de pero para que vayan captando estas dos líneas, la sólida y la que es la línea discontinua, [00:05:30] las vamos a ocupar en algo que vamos a conocer como etapa uno, que es ahorita lo que nos concierne. Nada más osea, nada más ahorita. No se preocupen, es como una semillita para que en el futuro lo entiendan mejor. Estas dos líneas van a ocuparse en etapa uno, mientras que esta específicamente es para todas las estructuras de etapa dos. Vale, hasta ahí lo vamos a dejar ahorita. No, no, nada más. Recuerdan esto tantito en el futuro? Lo vamos a repasar. Pero para que lo sepan, el día de hoy, las que nos van a importar son estas dos, porque vamos [00:06:00] a empezar a trabajar con ellas con base en una regla que se llama uno, dos, tres, cuatro.
+
+Speaker 1 (00:06:04):
+Ahorita la van a comprender, vale, por lo que ahorita les explico, pero esta los vamos a ocupar para cuando son pivotes no confirmados o más. Vamos a llamarle líneas no confirmadas. Y las sólidas van a hacer líneas confirmadas, nada más. O sea que no confirmadas, discontinuas, confirmadas continuas hasta ahí. Ahora sí, con base en esto, fíjense lo que vamos a hacer. Voy a explicarles [00:06:30] primero cómo quedarían todas las líneas, vale? Todas las que vemos. Entonces, para esto es tan fácil como determinar dónde están todos los pivotes? No? De hecho, vamos a ver que los pivotes vamos a ponerlos con un cirillo un elipse. Pues tenemos el punto x que se esté aquí. Me mantengo en el dibujo. Tenemos el primer pivote porque hay un cambio de dirección acá. Otro cambio de dirección acá. Pues básicamente es donde cambia toda la dirección de del impulso, no?
+
+Speaker 1 (00:06:58):
+O sea, eso, creo que es más que obvio. Sí que [00:07:00] sí o o ahí duda. Ahí son un pivotes donde termina un impulso y donde comienza el otro. O sea, es tan fácil como eso, nada más las que sí, me importa muy bien que comprendan el nombre. Pues, para que aquí todavía no hay un pivote porque a pesar de que ha revertido al no confirmarse, esto no está confirmado como un final de pivote porque podría ser el caso de que el precio, en lugar de seguir subiendo justamente de acá, baje para acá. Y entonces que tendríamos que hacer nosotros, pues simplemente [00:07:30] recorrer el check, no el check de que estaba acá, lo recorreríamos un poquito más abajo. Están de acuerdo?
+
+Speaker 3 (00:07:38):
+Sí, sí, sí,
+
+Speaker 1 (00:07:40):
+Perverso. Entonces, fíjese que vamos a hacer una vez que tenemos nuestros pivotes y cada vez que se genere uno nuevo, nosotros vamos a tener ahí una primera línea de tendencia. Entonces, las primeras líneas de tenencia que vamos a trabajar son las horizontales, osea, justamente donde tenemos el punto x, yo pondría una línea de tendencia y [00:08:00] esta va a estar discontinua porque apenas tengo un pivote que lo tiene, que lo está formado. Es más de una, vamos a la regla del uno, dos, tres, cuatro. O sea, desde ahorita, espero que se vayan comprendiendo de que donde va a ver un pivote, va a ver una línea de tendencia tan, tan no. Pero para que de una vez, hablemos como el todo, vamos a platicar de la regla del cho cha.
+
+Speaker 1 (00:08:25):
+Entonces fíjense a qué se van estas dos primeras reglas tienen que ver con la creación [00:08:30] de la línea, o sea, el uno y el dos es el cómo se forma o cómo se confirma la línea y el va a ser en cómo se elimina. Vale, para esto vamos a ponerle formación. Y para este vamos a poner eliminación. Vale? Entonces fíjense en esto. Va tan fácil como que nivel de sea uno o dos pivotes que la confirman que la [00:09:00] validan y tres o cuatro strikes ahorita. Les voy a explicar eso. Entonces, fíjense, por ejemplo, en esta primer línea, cuántos pivotes están involucrados en su formación o cuántos pivotes han reaccionado sobre ella uno, okey, o sea, apenas tengo nada más una un origen que es el x, o sea este, digamos, como que una nada más una excepción de la regla porque es el mero origen, no? Ahora yo tengo otra vez aquí, un nuevo pivote, en cuanto existe un pivote, cumple la regla uno. Entonces [00:09:30] todos los pivotes que apenas sea un pivote donde va a estar la línea, van a hacer líneas discontinuas por porque vanamos a llamarle líneas no confirmadas o zonas no confirmadas. Vale, hasta ahí. Espero que estamos bien.
+
+Speaker 1 (00:09:47):
+Si no, tal vez. Bien, ahora nosotros vamos a empezar a diferenciar algo que se le va a llamar reacción. Y otra que se le llame un pivote como tal. Okey? Entonces [00:10:00] vamos a notar que el precio por lo general reacciona a estas zonas de trabajo, pero no por eso genera un pivote en automático. Okey? Entonces fíjense nosotros, gracias a estas líneas de tendencia en alguna ocasión, platicamos que para tener una operación válida, debemos tener los tres requisitos, okey? Estos son los tres. Se tienen que cumplirlos a no uno, no dos, sino los tres de tres. Estos tres son tener, primero que nada, una zona de trabajo, [00:10:30] vale? Segundo, tener un gatillo. Y tercero, tener el radio, okey, sepan, ahorita vamos a explicarlo del rat más adelante. O sea, todo esto, lo vamos a ir despedazando. Si alguien no lo comprende a perfección, no se preocupen, todo lo vamos a comentar. Pero quiero de, una vez, platicar estas tres cosas para que veamos en conjunto cómo vamos a ir formando todo nuestro mapa. Entonces eso nada para dependiendo el frame donde vamos a atrasar las líneas, vale? O sea, de qué color este [00:11:00] ya lo apuntaron para que lo elimine?
+
+Speaker 1 (00:11:03):
+Sí, yo ya total el día de hoy. Eso lo vamos a trabajar en semana. O sea, todo va a estar morado, vale, por si acaso. Quiero que veamos cuáles son los colores que vamos a ocupar. No? Entonces voy a poner esta línea sólida. Y dan que cuando ustedes tienen el eh, ahora sí que la línea seleccionada, nosotros vamos a configurar algo que me es muy importante porque yo no, como ven la línea no se ve a la infinito hacia la izquierda y hacia la derecha. Esto porque es porque me es muy importante a mí [00:11:30] comprender desde qué punto es que se formó esa línea. Por lo tanto, fíjense que no estamos ocupando la línea horizontal. O sea, hay una herramienta aquí que se llama directamente línea horizontal que está cuando la pongo, se va al infinito hasta la derecha y hasta la izquierda. Esta no me sirve.
+
+Speaker 1 (00:11:47):
+O sea para otras cosas, tal vez alarmas, tal vez, pero para el mapa, no para el mapa, es muy necesario que yo sepa desde qué punto es que se originó la línea para que yo pueda contar el número de reacciones que parten [00:12:00] desde que se originó la línea. Vale, por reacciones. Fíjese que le vamos a cambiar el nombre. O sea, le vamos a llamar reacciones cuando el precio llegue a una zona y tenga ahora sí que un nuevo pivote vale, pero como es medio confuso, he decidido dejar de llamarle reacciones porque, por ejemplo aquí yo tengo una reacción aquí tengo otra reacción, pero no por ello tengo la creación de un pivote. Entonces, qué vamos a hacer que yo, a partir del punto donde se originé, le voy a empezar a contar cuántos pivotes [00:12:30] se crean en esa zona de trabajo. Por lo mismo, no vamos a ocupar la línea horizontal, sino que vamos a ocupar una herramienta que se llama rayo horizontal.
+
+Speaker 1 (00:12:39):
+O sea que las dos que vamos a ocupar y yo les recomiendo que le vayan poniendo esta estrellitas. Estas estrellitas cuando las ponen, se van a crear en una barra de herramientas que te permite tener a mano las herramientas que más ocupas. Vale? Y así, incluso podrías desaparecer esto y ver que pura gráfica es mucho más más práctico. Entonces, bueno, esto lo voy a quitar. Vamos a ocupar sobre todo [00:13:00] lo que se llama rayo y line. Línea horizontal y rayo horizontal, perdón, rayo horizontal y rayo. Vale? Porque con el rayo, cuando yo le doy doble click, fíjense que me da la opción chan cha chan chan chan es Miami y me da la opción tercera de hasta el infinito, pero no, ya ya vienen automáticos aquí. Ya está perfecto. Entonces ya no tienen que hacer nada. Simplemente cuando eligen rayo con ustedes, la creen desde el punto donde dibujen el rayo que aquí ya lo tengo en favoritos.
+
+Speaker 1 (00:13:25):
+Desde ese punto se cuenta la línea hacia la derecha, pero ya no hacia la izquierda. [00:13:30] Entonces ya no me confunde, va que va. Y cuando ocupemos el inclinado, como ven, se llama esto es línea de tendencia. Pero pues aquí ya lo podemos manejar más fácil con la del rayo. Okey, rayo. De hecho, aquí mismo lo voy a agregar yo porque ya me va a ser más favorable. El rayo que la línea de tendencia me es más práctica. Vale, dicho, déjenme esto. Lo pueden arrastrar a su gusto o podían porque ya no me está dejando arrastrarlo.
+
+Speaker 1 (00:13:57):
+Oigan, qué extraño. Bueno, esto es nuevo [00:14:00] de trade invio ya no te permite arrastrar las las cosillas. Ah, ya no las de organizar. No, ya no. Ya se quedan fijadas. Ah, eso no está cool. Bueno, ahí luego vemos cómo lo re. Acomodamos esto es nuevo porque antes si tú las voy a acomodar como tú quisieras. Pero bueno, entonces ya tenemos el rayo. Ya tenemos este rayo horizontal y rayo normal. La ventaja del rayo es que al igual que la otra, me va a permitir [00:14:30] ver desde donde se original la línea. Van a ver porque tiene importancia esto. Bueno, una vez platicado esto, pues todas las líneas en el semanal, pues se da por entendido que le vamos a manejar en morado, no? Entonces fíjense aquí. Yo tengo un pivote involucrado en la formación, nada más de esta línea. Por lo tanto, es una línea sin confirmar otra vez.
+
+Speaker 1 (00:14:50):
+Tengo el final de un impulso al final, como se lo originó este impulso. Papá, papá, ahí genero otra línea otra vez. Aquí termina el impulso. Genero otra línea. [00:15:00] Entonces, si yo hablo de puras líneas horizontales, mi mapa se tendría que ver algo así. Nada más que como no hay otra formación. Vamos a ponerle en exactamente pa aquí otro dejo el de dibujo puesto para que no tenga que, cuando ustedes dejan este de aquí, prendidio en automático, este tú puedes seleccionar la de dibujo y cada click va a dibujar una nueva línea. Vale, otro tip. Fíjense que para que ajusten de una manera más perfecta, [00:15:30] las líneas pueden andar activando y desactivando el imán. Pero fíjense que si ustedes dejan apretar la tecla control, ven cómo se aprieta el imans aunque yo no esté sobre la herramienta. Entonces lo que hace eso es que te pega el cursor o donde vayas a dibujar en el cualquiera de los cuatro datos de la vela más cercano.
+
+Speaker 1 (00:15:51):
+O sea, qué quieres ir esto que si yo me acerco acá y por ejemplo, yo quiero dibujar una un rayo, si yo estoy muy cerca del máximo, se me va a pegar al máximo. Si estoy muy cerca del [00:16:00] high, o sea, perdón del máximo, va a ser esta del open del close o del mínimo, valen cualquiera de estos cuatro puntos se va a pegar el el imán. Entonces, de esta manera, yo puedo ser muy exacto en dónde pongo mi línea exactamente en los máximos o los mínimos de las velas. Vale, entonces fíjense, vamos a pegar primero vamos a poner todas, todas, todas las líneas. Vale, todas, todas las líneas, todas las que serían siendo así hiper estricto, okey, porque vamos a platicar de las reglas. Okey? [00:16:30] Entonces tengo línea línea y de memento aquí. No puedo trazar línea porque este impulso no ha terminado. Ahí va otro tip que quiero que vean una línea se traza hasta que existe el pivote, no antes.
+
+Speaker 1 (00:16:46):
+O sea, yo sé que en este memento, si el precio superas esta zona de los en cuanto rompa los en cuanto rompa esto, ya habría cumplido la regla de la estructura [00:17:00] y de la caja. Y es hasta ese punto donde yo tendría que trazar esta línea porque hasta ese momento es cuando existiría este pivote. No antes se entiende bien esto porque es importante si, si, o sea, es como si nos programáramos a nosotros mismo como robots. Y hay una instrucción que dice si yo tengo la estructura y ruptura de check en ese memento existe el pivote. Y en cuanto existe el pivote, existe una línea, existe una zona, vale? Pero es hasta este memento, [00:17:30] no antes, okey, okey, okey, entonces, o sea,
+
+Speaker 4 (00:17:35):
+Más bien, la la regla sería si se rompe el check o si hace el eh, el contrario, no?
+
+Speaker 1 (00:17:42):
+O osea, en cuanto se crea el el impulso en contra y ese impulso en contra no existe sino hasta que se rompe el che y se tiene la estructura.
+
+Speaker 5 (00:17:52):
+Ah, okey, okey, inclusive también, si llega a ser una una trampa, o sea una trampa de que rompe y vuelta, [00:18:00] se mete de vuelta, también lo marcaría,
+
+Speaker 1 (00:18:02):
+Inclusive así, porque para eso lo vamos a ver después con las fallas, o sea, con las fallas y la y vamos a recompensar el mapa. Pero en el momento, osea, yo no sé si va a ser una trampa. Entonces, si el precio en este momento rompe la caja en automático, está cumpliendo las reglas en la cual rompe el check y tengo una estructura de máximo y mínimos. Entonces, a pesar de que después se corrija el precio, tú en este memento por haber cumplido las las [00:18:30] condiciones, tú tendrías que tener aquí un pivote tan tan vale. Ya si después con el tiempo, vemos que el precio en vez de, déjenme quito esto de dibujo en lugar de continuar. Ahora sí que en el sentido original, si hubiera venido todo por acá, entonces ahí sí, vamos a ver realmente ya. Pero esto es ya con información a posterior, es algo que nos vamos a apoyar mucho en algo que se llama contexto.
+
+Speaker 1 (00:18:54):
+O sea, ya cuando después tengo una información más completa, o sea, en este memento, el contexto me estaría diciendo [00:19:00] que el checkpoint se está rompiendo y que además tengo una estructura de máximo y mínimos que me forma un impulso. Por lo tanto, en este memento, el contexto me dice que este es un pivote y yo ya estoy en un impulso cista en semanas. Si posterior a esto, yo, por ejemplo, veo que el precio llega por esta zona, o sea que apenas hubiera roto, pero posteriormente a esto continúa la baja y rompe el que hubiera sido el mínimo hora. Sí que original. Entonces yo quería, podría decir, para este punto, o sea, una vez con esta información, yo podría preguntarme, rompió [00:19:30] o reaccionó a la zona de la caja, ustedes qué dirían?
+
+Speaker 1 (00:19:41):
+O sea, sobre todo si vemos que frenen exactamente ahí o tantito más y por sever en el memento, tú no lo sabes. Por eso en el memento, tú tienes que ser estricto y trazar las líneas que to toquen. Pero una vez que se completa la información y por lo tanto, tu contexto cambia, desde, sabes, esto ya no fue una ruptura. Esto fue una reacción. Entonces, como no fue una ruptura, entonces [00:20:00] el check que hubiera roto se recorrería al nuevo máximo y la línea que se hubiera trazado se hubiera tenido que eliminar. Pero solo vamos sirviendo en el repaso, no se preocupe ahorita vamos a ir bien a esta regla. Entonces, fíjense con este, estamos en el número uno osea, en cuando tenemos un pivote, la línea va a estar sin confirmar, vale, si yo tengo una zona en donde haya dos o más pivotes, vamos a llamarle que es confirmada.
+
+Speaker 1 (00:20:30):
+[00:20:30] Vale? Y ahora fíjense, esta regla va de esta manera, déjeme porque es de pincel, va de uno con tres y de dos con cuatro. Qué va con esto? Fíjense nosotros le vamos a llamar strike cada vez que tengamos una de trabajo y el precio la cru es sin generar un nuevo impulso, osea en contra. O sea que si yo tengo, por ejemplo, esta línea de acá, bueno, ni tan ejemplo, aquí está la línea y el precio viene acá. Yo hubiera esperado que el precio tuviera una reacción. [00:21:00] Si tuviera una reacción, y esto me genera un nuevo impulso, o sea que rompa el check y que tenga un impulso y todo el asunto aquí se generaría, generaría otro pivote y por lo tanto, yo ya entraría en el dos. Por lo tanto, esta línea en lugar de estar punteada, yo la pasaría a confirmar, pero ahorita vamos a eso aquí, como no rebotó, sino que más bien el precio continuo a esto, yo le voy a conocer como strike.
+
+Speaker 1 (00:21:30):
+[00:21:30] Vale? Y entonces fíjense la regla es todas las líneas de tendencia que estén en uno, o sea que solo tengan un pivote en este memento en su formación, se eliminan cuando cuenten tres strikes, o sea tres veces que el precio la atraviesa claramente sin crear una nueva reacción sin crear un nuevo impulso. A esto le vamos a conocer como strike uno, strike dos. Y en cuanto se da el strike tres, podríamos trabajar con esta línea, pero una vez que [00:22:00] pasa, se elimina la línea, vale, eso es para aquellas líneas que solo tengan una reacción en su formación para aquellas líneas que tengan dos o más. Vamos a necesitar cuatro strikes. Sí que sí.
+
+Speaker 6 (00:22:17):
+Okey, okey,
+
+Speaker 1 (00:22:18):
+Bien, voy a quitar esto y voy a dejar esto el de la formación. Vale. Entonces uno con tres, dos con cuatro, o sea, todas aquellas que se formen con un pivote, necesitan tres strikes para eliminarse y todas aquellas que tengan [00:22:30] dos pivotes. Se necesita cuatro strikes para eliminarse. O sea, tienen más importancia. Va que va. Entonces yo tengo un primer paciente cero. Hay que tengo mi primer zona de trabajo, mi línea de tendencia. Luego tengo final de impulso. Siguiente pivote es un nuevo pivote. Y aquí yo genero una nueva línea de tendencia. Ambas están en uno. O sea, están en discontinua porque no están confirmadas. Ahora baja. Y aquí me falta una línea aquí. Yo tendría que atrasar otra línea de tendencia. [00:23:00] Vale, chacha ahorita hablamos de los ajustes a los que ya ya saben que ahí tienen esa esa necesidad de ajustar las líneas tranquilos.
+
+Speaker 1 (00:23:08):
+Vamos primero a hablar de los pivotes. Entonces, ya que tengo todas mis líneas, yo voy a contar si tengo algunas con strike, por ejemplo, esta no tiene strikes esta ahorita. Vamos a ver que si los tiene, esta no tiene, esta no tiene, esta no tiene. Entonces aquí fíjense pam, por eso me es importante que no sean líneas infinitas hacia la izquierda, sino que yo sepa exactamente desde [00:23:30] desde donde están originadas, para que yo pueda saber cuántos se traéis. Les puedo contar o cuando se confirma. Por ejemplo, yo aquí cuento y yo, aunque esté yendo la gráfica super cerquita así, yo veo que el precio aquí va a haber reacción o no. Y pum, la traviesa. Ah, bueno, tengo un strike. Entonces, como se la tengo que eliminar o no? Entonces, para eso que tengo que hacer, simplemente le doy zoom o me voy al punto donde se haya originado la línea.
+
+Speaker 1 (00:23:54):
+Ah, mira, se originó, es aquí. Y desde este punto cuento los strikes que tiene aquí solo tiene uno. Entonces [00:24:00] no hacen falta otros dos para que le elimine. Por lo tanto, no hago nada. Simplemente le estoy sumando una strike. Vale, vamonos. Si. Como maneras, ya muy, muy, muy, muy, muy, muy intensas de llevar ACTIV de llevar el control, si quieren, pueden hacerlo de esta manera. Por ejemplo, si tú le das doble click a esta línea, hay una parte que dice texto. Y entonces en la parte de texto, yo puedo alinear que sea por la parte superior, el medio o la parte inferior. Yo lo voy a poner en la parte superior y a la derecha para que se me [00:24:30] ponga aquí hasta la derecha porque se ponga hasta a la izquierda. Pues de repente no voy a ver bien, dónde van las líneas? Aunque ustedes lo pueden poner como quieran, no? Entonces fíjense a la derecha y yo lo podría ir contando cuantos extraes tiene, por ejemplo, yo podría poner strike uno, vale? Y fíjense aquí a la derecha, parece la leyenda. Sí, le alcanzan a ver.
+
+Speaker 4 (00:24:50):
+Sí.
+
+Speaker 1 (00:24:51):
+Pues ahí está strike uno. Vale. Y los y las que ustedes quieran poner de anotaciones ahí puede estar. Entonces, así pueden estar llevando las notas, no sabes qué? Strike [00:25:00] uno listo. Entonces aquí ya ya no haría nada. Otra vez pivote, línea pivote, línea pivote, línea aquí, el precio. Si ustedes lo ven por contexto, ustedes que me dirían el precio aquí rompió o rebotó en la línea
+
+Speaker 4 (00:25:21):
+Reboto.
+
+Speaker 1 (00:25:22):
+Para esto, les voy a platicar lo siguiente. Fíjense que vamos a darnos una idea por más o menos la inercia que genera la línea. [00:25:30] Miren, tenemos que aprender a ver que las líneas representan a zonas de trabajo. Hay una manera en la cual yo podría encerrar toda la zona, pero la verdad es que no están práctica o más bien te va a contaminar mucho el mapa. Por lo tanto, en lugar de estar trazando todas las las líneas de influencia, lo mejor que puedes hacer es mejor trazar líneas y saber en tu mente que representan a zonas más o menos para que sen una idea en un tamaño promedio, así como la aves en el mapa. Esto realmente es más o menos la zona de influencia [00:26:00] que tiene una línea vale, de semanas, de hecho, o sea, es más o menos esta zona.
+
+Speaker 4 (00:26:07):
+Sí, okey.
+
+Speaker 1 (00:26:08):
+Porque okey, pues cuando yo veo esto, es como que a ver, sí, se ve que la atraviesa, pero realmente ya cuando veo la información a posterior, realmente fue así de que la cruzo y no le importó, o más bien rebotó. Pues rebotó, verdad? O sea, a pesar de que se pasa tan Tito ya con la información completa más que una ruptura, parece un rechazo. A diferencia de esta, esta es un rechazo o es una ruptura
+
+Speaker 4 (00:26:30):
+[00:26:30] Ruptura
+
+Speaker 1 (00:26:32):
+Sin problema, no? O sea, esta la traviesa y, o sea, esta no lo puedo contar como un, como una ruptura como tal, porque más bien se ve que frena, estuvo peleando y se regresa, pero está claramente si lo atraviesa. Entonces, qué pasa que aquí yo tengo otro strike aquí se cuenta por movimiento osea, no por una vez de que digas, una vez atravesó dos veces, atravesó tres veces, atravesó cuatro veces cinco o seis. No, no, no, si no es el movimiento, vale, o sea, por ejemplo, aquí, pam, como que atraviesa y sería una dos, pero realmente la frenó oose que realmente aquí no [00:27:00] cuento un strike es hasta que atraviesa acá que realmente tengo un strike. Entonces, cuando tengo otro strike, yo puedo darle doble click aquí a mi línea de tendencia. Y aquí en el x, le aumento a dos, no? Y hacían y tengo que llevar el conteo, sino simplemente sé que x dos tan tan vale es más hasta para que yo llevo un control más a fondo cuando yo lo esté viendo en todos los demás frames, lo puedo poder hasta en el control. O sea, hasta en el colorcito no aquí lo voy a poner del color por si alguna vez lo quiero ver. Okey, entonces ya no importa el frame. [00:27:30] Yo ya sé que cuando veo un numerito por acá, se refiere a los strikes de esta línea. Eso lo pueden hacer. O simplemente cuando vean que atraviesa la el precio una línea, pues alejan vende donde se origina y cuentan los strike. No hasta ahí vamos. Ya.
+
+Speaker 4 (00:27:47):
+Sí, chica
+
+Speaker 1 (00:27:48):
+Chiqui vale, entonces sí, sí, por favor, por favor, si hay dudas o todos. Perfecto.
+
+Speaker 4 (00:27:58):
+No hasta ahor está bien
+
+Speaker 1 (00:27:59):
+Eso eso. [00:28:00] Entonces, por ejemplo, aquí otra vez viene el precio aquí tengo una reacción o tengo un nuevo strike para esto.
+
+Speaker 4 (00:28:11):
+Strike puede
+
+Speaker 1 (00:28:12):
+Ayudar mucho del camino del precio. O sea, cuando yo hago el camino del precio, se ve así. Miren, pa, pan baja, baja, baja, baja, baja, baja, baja, hasta acá realmente luego sube, baja, sube, baja, sube, baja y sube así más o menos, lo podría ver gracias al camino del precio. Yo también. O [00:28:30] sea, con las los rangos, yo puedo contar los strikes más fácil. Y ya vieron, miren, strike uno, aquí hay otro, pam sakira el uno el dos. Y fíjense que en esta vez que lo atraviesa, sería el tercer strike de esta línea, pero que creen que esta línea estaba en la fase de unos sin confirmar, por lo tanto, a los tres strikes que de que debo hacer con esta línea
+
+Speaker 4 (00:28:54):
+Eliminarla
+
+Speaker 1 (00:28:56):
+Carlos, este efectivamente se tiene que eliminar solamente [00:29:00] que para el ejercicio que van a ejecutar hoy no las van a quitar, sino lo que quiero que hagan es de que pongan pam, le elijan y simplemente la pinten de rojo. O sea, para que yo sepa que ahí había una línea de tendencia, pero que ya tuvo los strikes necesarios para que se eliminase tan, tan okey se tendió hasta aquí. Excelente. Entonces, vamos a ver con estos extra cuántos extrais tienen esta línea de aquí?
+
+Speaker 4 (00:29:29):
+Cero
+
+Speaker 1 (00:29:30):
+[00:29:30] CE. Ninguno. Eso es de acá.
+
+Speaker 4 (00:29:34):
+Cero.
+
+Speaker 1 (00:29:35):
+Ninguno. Esta es acá cero. Esta de acá.
+
+Speaker 4 (00:29:38):
+Cero. Uno, uno,
+
+Speaker 1 (00:29:40):
+Uno, aquí está uno. Entonces, si yo quisiera ponerle la notación aquí, yo le pondría x uno no, aquí está por una strike hecho. Sí. Ahora esta de acá. Cuántos strike tiene?
+
+Speaker 4 (00:29:58):
+Cero? Ninguno.
+
+Speaker 1 (00:30:00):
+[00:30:00] Ahí vamos a la parte interesante aquí. Más bien la atravesó o reaccionó a la línea,
+
+Speaker 4 (00:30:09):
+Reaccionó que reaccionó.
+
+Speaker 1 (00:30:11):
+Reaccionó la línea. Entonces, ustedes, qué creen? Una vez que ven en el contexto que sea más correcto decir que aquí tengo un nuevo pivote o que más bien, este impulso se originó desde esta zona del pivote anterior.
+
+Speaker 4 (00:30:27):
+Mmm, desde el anterior. O sea, [00:30:30] no, no, no habría en línea ahí.
+
+Speaker 1 (00:30:32):
+O sea, se ve que está justamente reaccionando a la zona que había dejado este pivote. Por lo tanto, fíjense lo que vamos a hacer en esta condición en esta ocasión, en lugar de trazar un segundo pivote, yo voy a quitar esta y más bien, yo voy a ver que tengo una y dos reacciones. O sea que estas ya entran en el campo del dos, vale? Por lo tanto, al ser dos que pasa que en cuanto vamos a ver la lógica [00:31:00] primero, cuando el precio apenas iba haciendo esto, yo incluso pude haber sospechado de un strike. No te strike, pero no hace nada. Yo tengo patrón de entrada van cortos, vámonos en corto y fíjense, aquí estaba mi último che. Ya vieron porque sube, retrocede y rompe. Aquí está mi último checkpoint. De acuerdo,
+
+Speaker 4 (00:31:21):
+Correcto. Pues
+
+Speaker 1 (00:31:23):
+Ya rompió el check, pero todavía no tengo una estructura de impulso. Vean aquí este rango encierra todas [00:31:30] estas velas. Por lo tanto, no es una estructura de impulso. O sea, este pivote todavía no existe para este punto viene. Y ahora si frena la caja, porque tengo una ruptura del rango en contra, es hasta este preciso punto hasta este, este, este de aquí, pum, que rompe. Y entonces, en este preciso memento, ya se le puede llamar a esto un impulso bajista. Por lo tanto, en el mapa hasta este punto es donde yo ya puedo decir aquí hay un pivote aquí. Yo iba a atrasar mi línea de tendencia, pero aquí más, yo me pregunto, [00:32:00] estoy trabajando en una nueva línea o reaccionó en la anterior? Y la respuesta reaccionó en la anterior. Por lo tanto, en este preciso memento en que se cumple las condiciones del pivote, este escala pasa de ser un pivote por confirmar, por así decirlo, a uno confirmado. Por lo tanto, ahora se le pone una línea continua. Y entonces, a partir de este memento para que yo eliminé esta línea, se necesitan cuatro strikes. Sí, sí.
+
+Speaker 4 (00:32:29):
+O sea, okey, [00:32:30] okey, sí,
+
+Speaker 1 (00:32:31):
+Ya no es como esta que necesita tres, sino que ahora esta necesita cuatro para que se eliminen porque es más importante. Ya hemos tenido al menos dos reacciones históricas en esta zona va que va
+
+Speaker 4 (00:32:45):
+Entonces, por ejemplo, la la primera que habías trazado, la que ya quedó como roja, eh, es a pesar de que sí tuvo otra reacción, queda invalidado porque lo primero fue un strike no,
+
+Speaker 1 (00:32:57):
+Exacto, no, de hecho, ya no tuvo una reacción. Ya no [00:33:00] tuvo reacciones. Mira, o sea, perdon es que yo, por reacción, me refiero a que se genere un hubo pivote. O sea, porque si somos estrictos en la definición de reacción, sí las tuvo, pero no me genero un nuevo pivoto. O sea que va aquí, se ve que el precio va libre y de repente, al llegar esta zona se comporta de una manera al llegar esta zona que comportar una manera aquí. De hecho, retest teaa okey, pero lo que voy por reacción, hablando de mapas, solo la voy a tomar válida cuando se genere un impulso, o sea más bien, yo me voy a corregir con ustedes. O sea, vamos a llamarle más bien, hay, no, no hay muy impulso. O sea, [00:33:30] eh, tengo o no nuevos pivotes, o sea, uno o dos pivotes en su formación para que se primero para que se cree y dos para que se valide, o sea, para que sea más importante y por reacción, le vamos a llamar simplemente a los puls a los faout a las reversiones.
+
+Speaker 1 (00:33:46):
+Vale, para que ya hablemos el mismo idioma. Porque creo que yo los confundí ahí. Perdón, perdón. Entonces no, no, no, vamos a llamarle más. Bien, si tengo uno o dos pivotes en su reacción en su creación y a reacciones, van a ser simplemente cómo se comporta en la zona. Pero aclaremos entonces [00:34:00] una reacción no va validar la línea, sino solamente la creación de un nuevo pivote. Vale, o sea, estas líneas justamente que estamos viendo discontinuas y continuas, van a entrar en algo a lo que vamos a llamar etapa uno, okey, o sea, la etapa uno va a estar formada por las zonas de trabajo que las estructuras nos se indiquen y por lo tanto en la jerarquía van a ser las líneas más importantes de todo nuestro mapa. Estas son las más importantes. Vale. [00:34:30] Entonces líneas de uno o dos pivotes van a estar o no continuas.
+
+Speaker 1 (00:34:35):
+Y dependiendo si son discontinuas, necesitamos tres strikes para que se eliminen. Si son continuas, necesitamos cuatro strikes. Y ahora fíjense hablando de los strikes, si yo tengo, imaginen que esta tuviese es más, no imaginen porque, bueno, no se imaginen porque sí lo vamos a quitar este. Esta línea esta de acá de cuatro. Esta es de confirmada. Por tanto, necesita cuatro strikes, no? [00:35:00] Entonces imagínes así que hago uno, dos, tres, pero acá hace algo así. Y después pa, pa, pam, pam, pam, pam, pam, pam, okey, yo aquí tendría un strike, dos strike tres strike. Pero por la estructura aquí se me estaría formando un nuevo pivote. Están de acuerdo?
+
+Speaker 4 (00:35:25):
+Sí,
+
+Speaker 1 (00:35:26):
+Lo más obvio. Entonces se me generó un nuevo pivote sobre la línea. [00:35:30] Este nuevo pivote borraría todos los strikes. O sea, imaginemos para este momento. Yo estaría contando strike uno por la cruzada de acá. Okey, strike uno viene este otro. Yo pondría strike dos. Okey, es más, sería uno, dos strike tres porque viene ese de acá. Vale, entonces, si estuviera atravesado, hubiera sido el strike cuatro y por lo tanto, yo hubiera eliminado esta [00:36:00] línea, pero en lugar de de en lugar de cruzarla, se me genera un nuevo pivote. Por lo tanto, al generar ese nuevo pivote, estos strikes pasa nuevamente a cero, okey? O sea que a partir de este punto, necesitaría cuatro nuevos strikes para eliminar la línea.
+
+Speaker 7 (00:36:21):
+Okey, okey,
+
+Speaker 5 (00:36:23):
+Perfecto.
+
+Speaker 1 (00:36:24):
+Lo voy a explicar con las que nos están confirmadas igual confirmadas. Imaginen que esta pena se generó y no le hemos visto. [00:36:30] Entonces tengo una línea, es más, este estuvo porque se genera así no, pam. Entonces ahí se genera la línea. Y después tengo uno, dos y el precio hace esto. Entonces tendría igual, se genera esta línea aquí se crea. Luego sería un strike dos strikes, pero bien, el precio pa, papá y me genera una nueva [00:37:00] estructura de esta es un nuevo pivote. Entonces, no solamente al hacer esto se eliminarían los strikes, sino que además, en este preciso memento en que rompa este y me genere las condiciones para llamarle un impulso. Esto haría que subiera de categoría. O sea que no solamente no la eliminaría, sino que además me tocaría seleccionarlo y ponerla sólida. Y a partir de ahí van cero strike, chico. Sí,
+
+Speaker 7 (00:37:25):
+Mmm. Ya ya ya ahí llevaría cero strike.
+
+Speaker 1 (00:37:28):
+Y los bigotes
+
+Speaker 5 (00:37:30):
+[00:37:30] Se cuentan, los extrae a partir del último pivote.
+
+Speaker 1 (00:37:33):
+Exactamente. Exactamente. Y si se genera un nuevo pivote en esta zona, se vuelven a borrar los strike. Okey, esta condición nos ayuda a no dejar más tiempo del necesario una línea de tendencia que yo no, que ya no va a estar respetando. La cosa es que hay que comprender que las zonas de trabajo, a pesar de que si haya reacciones en él, no necesariamente tienen que frenar al precio. Entonces le vamos a dar chance, pues a que tengan ciertas [00:38:00] strikes, o sea que sigan existiendo a pesar de que no hayan generado un nuevo impulso. Pero hasta cierto punto, porque vamos a notar que con el tiempo y con los recorridos del precio, la historia se diluye, okey, o sea, se recomponen las partes medias, los extremos, por lo general, como casi no se mueve el precio en estas zonas, suelen mantenerse más en los mapas.
+
+Speaker 1 (00:38:20):
+Pero fíjense tan fácil como decir strike o no es strike. Entonces vamos a notar que hay zonas mucho más importantes que otras. Y esta es una manera bien sencilla de depurarlas. [00:38:30] Entonces yo tengo una línea que fíjense, está súper importante porque va desde el inicio, pero desde el inicio se nota que ya no ha respetado mucho. Entonces, si yo no la elimino a tiempo, nosotros, en vez de favorecernos de esa línea, nos va a estorbar porque fíjense hablando de barcos, es como si nosotros tuviésemos que ver que nuestro precio es un barco. Y entonces cada línea de tendencia es como si fuera un puerto. Vale? Entonces, mientras nosotros, nosotros no tengamos ninguna información, fíjense lo que vamos a tener nosotros en la mente, nosotros [00:39:00] vamos a pensar que siempre que el precio llegue a un puerto y comienzo un recorrido en cualquiera de ambas direcciones, su objetivo potencial es al siguiente puerto tan, tan o sea, mientras no tengamos otra información, potencialmente yo voy a decir que, por ejemplo, si el precio llega a esta zona y rebota mientras yo no tenga alguna otra información de su estructura o algo así que ahorita no hemos platicado, yo lo que tendría que sospechar en automático es que el precio va a llegar al siguiente puerto.
+
+Speaker 1 (00:39:25):
+Vale? Por ejemplo, si aquí rompe yo donde tendría que sospechar que llega, si tuviera [00:39:30] esta línea activa a esta, pero como no está activa, yo tendría que apuntar a este lado. Y por eso es importante eliminar las líneas, porque si yo no le elimino, puede que mi rat sea poco favorable o seaa que yo diga, sabes qué es que no va a llegar? Y, o sea, imagínese por ahí que yo tuviera una operación que fuera por, vamos a poner un ejemplo, no por ahí. Sabes qué? Aquí está la entrada. Y aquí está el stop. Ah, entonces, si yo trazo de acá para acá, es una entrada, moví la línea y no, este es una entrada que no sería válida porque porque en el sistema de fortis, nosotros vamos a [00:40:00] tomar como un primer rat válido. No sé por qué no se selecciona. Ah, ah, déjenme muevo esta más fácil porque no se no se me selecciona acá.
+
+Speaker 1 (00:40:11):
+Imagínate que ahí fue la entrada nosotros para tener un ratio válido, es de que al menos tengamos la misma probabilidad de ganar lo que pusimos en riesgo. O sea que este número de acá, el cual es un ratio, luego les voy a explicar bien, cómo esta herramienta tiene que dar al menos un uno, o sea que si da uno o más, [00:40:30] lo voy a tomar como un ratio válido. Mientras que si da un rat de uno, perdón de menos de unos a o menos, le voy a llamar que es un rat negativo. O sea que voy a estar arriesgando más de lo que podría ganar. De hecho, en la realidad vemos que aquí yo estaría arriesgando un 27 percent real y solo podría ir por und de ganancia. Por lo tanto, en estas condiciones, esta operación no sería válida, okey, si es que existiera esta línea, [00:41:00] pero resulta que como no existe, sea porque ya tendría que haberla eliminado yo, en lugar de pu de apuntar mi potencial objetivo a esta línea lo tendría que apuntar a la siguiente zona, por lo que hay ya mi radio cambia allá. Tengo un rato de uno 66. Por lo tanto, en estas condiciones, la entrada sí sería válida. Se entiende esto?
+
+Speaker 8 (00:41:24):
+Sí, sí,
+
+Speaker 1 (00:41:25):
+Sí, todos, todos, sino nos vamos con calita eh, que aquí no hay prisa aquí. Lo [00:41:30] que me interesa es que se entienda. Perfecto. Bien, entonces por eso mismo, es bien importante que eliminemos líneas cuando estas ya no nos importen más, pero no porque no nos importen a nosotros, sino porque reglas en el mapa del precio nos digan que ya el precio no está respetando esta zona. Vale. Entonces, hasta este memento ahora sí que si. Sí, lo vamos. Esta tiene un strike. Esta tiene tres strikes, ya se eliminó esta. Vamos a ir con las demás. Entonces aquí está línea de acá, pa. Papá de hecho debería estar aquí, [00:42:00] no porque no está esa para el ejemplo, pero no está validada. Entonces aquí yo tengo un pivote pa dos pivotes en el segundo pivote, quedamos que en el preciso memento en que ya se le puede llamar un pivote en ese memento, se valida la línea. Vale, esta, cuántos strikes tienen
+
+Speaker 4 (00:42:23):
+Un?
+
+Speaker 1 (00:42:24):
+Vamos a ver por contexto. No vamos a ayudarnos en eso de acá. Claramente atraviesa un strike, [00:42:30] no? Luego esta de acá. Esto le podemos llamar que a travieso que reaccione
+
+Speaker 4 (00:42:36):
+Reacciona. Es más,
+
+Speaker 1 (00:42:37):
+Más, parece que fue rechazado. No? Entonces no le puedo llamar como tal un rompimiento. Esta de acá ya se ve distinta porque miren cuando yo lo veo, o sea, en estas velas de acá, si yo trazo el mapa del precio en las velas también para esto ayuda. Si quieren ser muy quisquillosos, voy a eliminar tanto esta. Fíjense si trazo el mapa del precio de estas velas más menos que daría algo así. Es como que sube, baja, sube, después, [00:43:00] baja, sube, después, sube, baja, o sea como que está oscilando ahí, ya vieron, o sea, más o menos. Ese es el camino del precio en esta zona. Porque sea que cuando yo lo veo con respecto a lo anterior, pues si yo lo digamos que lo limpio, pues parece que hizo más bien un rechazo. Vale, este rechazo algo distinto porque miren aquí eso, esto el precio, o sea, aquí ya se estuvo moviendo más dentro de del otro lado [00:43:30] de de o sea, esto ya no es una curva, no? O sea, si es una curva, pero la curva ya atravesó la otra zona. Vale, yo ya tomaría este como un strike. Vale? Pero si quiere ser mucho más, más, digamos menos estricto aún sería uno. Y esta claramente serían dos que yo en la práctica, para mí es uno un rechazo dos y tres, okey,
+
+Speaker 4 (00:43:57):
+Okey. Y y en ese rechazo, como [00:44:00] no hizo un impulso bajista, pues obviamente no se toma como válido
+
+Speaker 1 (00:44:06):
+Exactamente. O sea, a pesar de que he rechazado, no me hizo un impulso, tendría que haber subido y bajado y rotó este che. Y además, esto no vale porque estamos dentro de una caja, no?
+
+Speaker 4 (00:44:16):
+Claro.
+
+Speaker 1 (00:44:17):
+Entonces esto no pudo haber sido un impulso. Entonces, mmm, nada más. Bien, se empieza a limpiar nuestro mapa. Entonces aquí tengo un strike dos strikes tres. [00:44:30] Y como es una línea que no es válida, necesita solamente tres strikes para su eliminación. Por lo tanto, esta se quitaría del mapa, pero para la tarea no lo vamos a quitar, sino lo que vamos a hacer es ponerle en rojo.
+
+Speaker 5 (00:44:45):
+Okey?
+
+Speaker 1 (00:44:45):
+Vale, hasta acabamos bien.
+
+Speaker 5 (00:44:49):
+Sí, eh? Sí. Con respecto a las líneas, viste porque ahí estás como siendo muy específico de de justo arriba de la lita y vos habías hecho que son más Amazonas. O sea que [00:45:00] la línea, esa sería un poco más gruesa. Si vos dibujas la línea como más gruesa, podría entrar como que estaría ahí entenderse reaccionando. Digo, sí,
+
+Speaker 1 (00:45:12):
+Sí, sí, sí. Pero por eso vamos a hablar más del contexto. Fíjate que acá la pista va a estar en el camino de las velas. Cuando tengas dudas, fíjate cómo está el comportamiento. O sea, porque mira, fíjate estas dos zonas y ahí yo no como lo que lo platicaste. Vamos a ver que esta zona, esta reacción de las zonas no es igual que [00:45:30] esta, okey, para eso fue, se acuerda lo que vimos en la primera sesión del camino de la vela. Si ustedes lo hacen con práctica, van a ver qué más o menos aquí fue mi, lo voy a dibujar aquí al ladito es máximo, se va para arriba, mínimo se va para abajo. Rebota ahí otra vez, precio abajo, sube, va, sube, baja y fíjate, otras vuelve a rebotar, okey vam máximo, mínimo. Y otra vez, brinca hasta acá. Máximo, mínimo, mínimo, máximo. Se está haciendo algo así. El precio sea, mira, mira, está siendo. Si yo lo dibujo [00:46:00] aquí, más simplificado, como si hiciera esto pa. Y claramente acá se ve la intención de que, como que intentó traspasar esta, pero le dijeron a dónde brother y la rebotaron mientras que en la de acá lado como va el camino del precio baja mínimo, sube, baja otra vez. Aquí tengo otro rechazo. Esto no rompió como tal. Pues después cierra. Y ahora el rechazo ya está haciendo más hacia arriba. Mira, es más, miren esto que [00:46:30] estoy haciendo acá en chiquito.
+
+Speaker 1 (00:46:36):
+Dice esto para que lo viéramos aquí en corto. Fíjense cuando bajo de frame, miren cómo se ve el rompimiento aquí. De hecho se ve las velas de rechazo. Exactamente. Llega la zona y tenemos velas que nos indican cambio de dirección. De hecho, yo aquí hubiera abierto largos, vale? Pero cuando vuelve a romper, ahora mira dónde of frenan [00:47:00] las velas. O sea, ya no se ve que frenen sobre la línea chiqui chi, sino que ya se ve un intento más de estar por el otro lado de la línea. Esto lo van a ir cobrando con experie, o sea con un práctica ahorita. No se preocupen y miren tan fácil, yo lo voy a ver de esta manera. Es más, se los voy a poner así ahorita vamos a ser estrictos. Y saben cuál es lo que nos va a dar la pauta para que no tengamos dudas? Los movimientos así de sencillo. Entonces, qué vamos a hacer nosotros para determinar los strikes? Vamos a ver si el movimiento atravesó [00:47:30] o no la zona osea, pero los movimientos osea que va aquí, yo tengo todo este movimiento. Entonces, realmente aquí, cuántos strikes abrían?
+
+Speaker 1 (00:47:40):
+Uno, uno solo, solo tengo uno. Porque porque a pesar de que tengo mucho movimiento, todo esto está dentro del rango de la vela roja. Vale. Y eso todo está dentro del rango de la vela siguiente roja. O sea que aunque exist hiciera todo esto a fines prácticos, para mí es una sola bajada, okey? Pero ahora sí, ya los movimientos sube, baja. Y entonces ahora sí, miren, si somos estrictos aquí, yo tendría [00:48:00] una strike dos strikes tres strikes cuatro y cinco, no? Entonces, tomando en cuenta este de acá y esto sí, es correcto que lo hagan. O sea, yo de repente me gusta darle un poquito más dera a las líneas, pero si son estrictos, no va a pasar nada. En serio, osea, de hecho es bueno que lo hagan al inicio así estrictos, porque entonces ya no tienen que que ser tan artesanos de será o no será a ver tan tan mi movimiento rompe la línea o no. Y si la rompes un strike así de fácil a que va, entonces yo tengo aquí un movimiento. Es strike [00:48:30] strike, strike uno aquí el movimiento termina acá. No hay strike. Entonces un strike entonces más, este ya sería uno, dos y tres. Desde este memento en que el movimiento bajó esta línea, ya tendré que estar en rojo. Ya no existe. Va que va,
+
+Speaker 6 (00:48:48):
+Okey, okey,
+
+Speaker 1 (00:48:50):
+Per ver, per ver. Ahora fíjense de una vez, vamos a hablar el otro tipo de líneas. Pues estas son las líneas horizontales y estas no tienen vigencia de tiempo, eh? Solamente se eliminan las [00:49:00] líneas horizontales hasta que tengas nuevos strikes. Si no hay strikes, se elimina, okey, solamente lo vamos a depurar en el futuro cuando ya lo veamos en friends menores. Porque porque si tú tratas todas las líneas horizontales de un minuto, no vas a ver nada en tu mapa, no? O sea, todo va a estar atasca de líneas y eso no se trabaja así, pero luego lo vamos a ver, nos espanten. Ahora vámonos a lo siguiente. Las líneas inclinadas, cuántos pivotes creen ustedes que necesitemos para generar una línea inclinada?
+
+Speaker 1 (00:49:30):
+[00:49:30] Dos, dos, dos. Muy bien, exacto, dos máximos o dos mínimos. Y ahora fíjense, la regla va a ser esta para que nosotros tracemos líneas inclinadas. Se tienen que unir máximos con máximos y mínimos con mínimos que quiere decir esto que yo no puedo unir máximos con mínimos ni mínimos con máximos. Okey? Entonces es como si jugáramos esto, no el uno con el uno el dos con el dos. Entonces, para miga de cuenta que todos estos son mínimos [00:50:00] y los mínimos van a ser azules, por así decirlo, y los máximos van a ser rojos. Entonces tú solo puedes unir rojo con rojo con rojo con rojo y azul con azul con azul con azul. Sí que sí. Entonces, como sería esta línea en el orden de creación? Tengo un mínimo, tengo un máximo, no tengo todavía información suficiente para que yo genere una línea inclinada. Se genere un nuevo mínimo. Listo? Tengo dos mínimos. Entonces yo voy a unir con el rayo horizontal que quedamos, que era este rayo. Nada más se llama rayo. El rayo horizontal es el que es [00:50:30] horizontal. Este no es horizontal rayo. Entonces yo voy a unir mínimo con mínimo. Vale, yo ahora viene la pregunta importante. Yo sé que este va a ser morado porque es el color del frente donde estoy trabajando. Pero ahora mi duda es, lo voy a poner en continuo o disco continuo.
+
+Speaker 4 (00:50:52):
+Disco continuo
+
+Speaker 5 (00:50:54):
+Continua
+
+Speaker 1 (00:50:56):
+A ver qué dicen todos
+
+Speaker 5 (00:50:59):
+Continuo. Voy [00:51:00] a decir continuo por ir en contra. No, mamá
+
+Speaker 1 (00:51:05):
+Tiene que ver con esto un pivote en su creación o dos pivotes en su creación, vale? O sea que le tienen que ver. Entonces, para este punto, cuántos pivotes están involucrados en la creación de una line inclinada
+
+Speaker 5 (00:51:17):
+Dos, dos.
+
+Speaker 1 (00:51:20):
+Entonces es confirmada, no? Cha cha chan. Pues ahí les va todas las líneas inclinadas desde su origen. Ya tienen dos pivotes. Y [00:51:30] como tienen dos pivotes en automático, necesitan cuatro strikes para eliminarse. Okey,
+
+Speaker 4 (00:51:40):
+Okey, okey, sí.
+
+Speaker 1 (00:51:42):
+Entonces otra vez, ah. Y fíjense otra cosa muy importante. Los strikes eliminan la línea, pero no eliminan el pivote a karay. Qué quiere decir esto? Ahí va otra vez. Tengo un máximo y tengo un segundo máximo. Entonces yo trazo mi línea [00:52:00] que en automático, sé que es máximo con máximo. Vale, entonces vamos a empezar a contar a partir de este punto es que voy a contar los strikes. O sea, si por alguna razón yo tuviera que trazar una línea aquí y aquí sería mi segundo punto, yo no contaría estos strikes, sino contaría a partir del segundo pivote o del último pivote. Pues luego vamos a ver porque porque ni líneas inclinadas muchas veces nos va a tocar trazar la línea a pesar de que tengamos [00:52:30] puntos que lo cruzan en el inter. Pero lo vamos a ver en la, eh, los ejemplos. Entonces, bueno, a partir de este punto se cuenta los strikes. Cuántos strikes tiene este esta línea para esto? Vámonos con movimientos a ver el movimiento, terminaba hasta acá. Luego sube, baja, sube, baja. Y no. Entonces, cuántos strikes yo le podría poner esta línea?
+
+Speaker 4 (00:52:56):
+Uno,
+
+Speaker 1 (00:52:57):
+Dos, realmente uno, si soy muy estricto, le podría poner [00:53:00] tres cuando yo lo veo en el contexto. Digo esto lo rompe o más bien reaccionó la línea
+
+Speaker 4 (00:53:06):
+Reacciona,
+
+Speaker 1 (00:53:08):
+Reaccionó, no. Entonces tenemos un strike. Le hacen falta otros tres para eliminarse mientras tanto, ahí va. Vale, esta tiene uno. Y entonces ahora vamos con esta. Fíjense, esta línea ya se eliminó aquí adelante. Porque tengo uno, dos y tres strikes. Entonces yo en la práctica, tendría que esta línea se elimina, pero hace esto de eliminar esta línea. Hace que [00:53:30] se elimine esta otra? La respuesta es no, porque lo que se elimina es la línea, el pivote va a existir por siempre va que va,
+
+Speaker 4 (00:53:40):
+Okey,
+
+Speaker 1 (00:53:41):
+Para que a pesar que lo quite, esto no quita que este siga existiendo. Y por lo tanto, es el primer pivote de dos necesarios para atrasar esta línea de tendencia hecho. Sí, sí, sí. Perfecto. Entonces, a partir de ahí, vamos a jugar a esto mínimo con mínimo máximo con máximo. Vámonos primero con la de los mínimos. [00:54:00] Ya está. Primer mínimo lista, segundo mínimo. Yo realmente sé que no la necesito porque esta línea, o sea, esta zona del precio, reaccionó a la línea de tendencia. Sin embargo, si yo quiero ser muy estricto y trazar todo lo correcto sería que yo pusiera mi mínimo con mi siguiente mínimo. Vale? O sea que así quedaría esta línea, vale, otra vez, vámonos mínimo con el siguiente mínimo, sin importar cuánto tiempo pase. Si no es mínimo con [00:54:30] el siguiente pivote, no importa lo que se atraviesa, no importa nada aquí, mínimo y mínimo.
+
+Speaker 1 (00:54:36):
+Vale, otra vez mínimo. Y yo ya no tengo mínimos porque este mínimo todavía no está confirmado. Si el precio cae desde este punto, yo no tendría un pivote acá. Por lo tanto, no tendría nada con que atrasarlo. Así que si el precio en el futuro sube más allá de esta zona, yo tendría que hacer lo siguiente. Tengo que trazar una línea de tendencia aquí, pero también tengo que trazar una [00:55:00] línea de, bueno, esta más bien, yo la tomaría como reacción a esta zona, no? O bueno, si quieres, puedes trazar la línea. O sea, sería línea aquí. Y además yo trazaría estar de aquí al nuevo pivo, pero esto se traza hasta que existe el pivote, no antes. Por lo tanto, todavía no puedo trazar esa línea hecho así quedaría. Okey. Ahora, cuántos strikes tiene esta línea?
+
+Speaker 1 (00:55:27):
+Uno, uno, nada, nada más estar aquí. [00:55:30] Mm-hmm, pa, qué va entonces de memento? Así quedaría nuestro mapa. Vale, facilito. No se aparece mucha chamba. Pero la verdad es que no. Bueno, estos con los mínimos. Ahora vamos con los máximos. Les parece entonces máximo con máximo. Listo. Luego nuevamente, agarro máximo con el siguiente máximo que se está aquí tamm okey, por ahí. Ya tenemos un patrón que nos decía que venía una gran caída. Okey, bien, después [00:56:00] máximo con el siguiente máximo igual. Yo sé que este pivote realmente reaccionó. Reaccionó, perdón a la parte anterior. Sin embargo, si quiero ser muy estricto, lo cual no está mal, de hecho es correcto. Si quieres trabajar así, bien, bien, bien, bien, sería máximo con el siguiente máximo. Por lo tanto, esto va a ser una siguiente zona de trabajo y van a ver que cobran una importancia muy, muy grande cuando no tienes más información en el futuro. O sea, para cuando el precio venga y ropa por acá y continúe. Esta [00:56:30] línea te va a ayudar muchísimo. Atrasar objetivos de posibles movimientos al futuro. Si que si.
+
+Speaker 4 (00:56:38):
+Y como
+
+Speaker 1 (00:56:39):
+Mayor información más que esa, van a ver que cantado el precio va a reaccionar en esa línea. Ok,
+
+Speaker 4 (00:56:45):
+Okey, okey, la brujería,
+
+Speaker 1 (00:56:48):
+Vamos. Exacto. Parece brujería, pero realmente es el mapa, no? Pero ya saben, entre nosotros hacer brujería, porque sabemos que está justamente reaccionando a las zonas que estamos trazando como, bien, o sea, el inicio [00:57:00] parece complejo. No, pero si tú te pones a pensar en las reglas, es s sencillo. Entonces, ahorita, lo que me interesa es que perfeccionemos la aplicación de estas reglas para que miren, vamos a descubrir sobre todo en etapa dos, que ahí sí va a depender de la capacidad de cada uno, la detección de ciertos patrones, y es donde los sistemas se vuelven a medida. Pero estos mapas de tapa uno, si tendrían que verse, sino idénticos muy, muy similares entre todos nosotros. [00:57:30] Porque aquí lo que estamos trabajando es con estructuras y estas ya contamos que ahora sí, tenemos reglas específicas para saber cuando termina o no una estructura, verdad?
+
+Speaker 4 (00:57:43):
+Chiqui
+
+Speaker 1 (00:57:44):
+Entonces me interesa que hagamos mucho este ejercicio, pero pero pero pero ahora sí, como es jueves, si es fin de semana, esta va a ser la primera ocasión en la que vamos a tener dos tareas. Vale, entonces la tarea número uno, [00:58:00] le voy a eliminar esto.
+
+Speaker 4 (00:58:00):
+Ja, ja.
+
+Speaker 1 (00:58:02):
+No se vale ver en la repetición, eh?
+
+Speaker 4 (00:58:05):
+No tienen que terminar
+
+Speaker 1 (00:58:07):
+Bitcoin contra teter en semanal en vain. Va a ser el mapa. Vale. Y ustedes solitos ahorquen se diríamos acá en México. Qué otro par les gustaría hacer en semanas? No, no son tantísimos
+
+Speaker 4 (00:58:27):
+Este light con
+
+Speaker 1 (00:58:30):
+[00:58:30] Light coin
+
+Speaker 4 (00:58:32):
+Endale
+
+Speaker 1 (00:58:34):
+Se me hace bastante, bastante buena. Entonces va a ser igual light contra teter semanal enance. Pero ahora fíjense cómo les voy a pedir que tragan el ejercicio. Yo les pediría que en cuanto terminemos, se avien el de bitcoin. Vale, ya saben, no se eliminan las líneas. Simplemente se pintan de rojo. Lo que sí les voy a pedir es que así como vimos en anotaciones, dejen hasta la derecha. Cuántos [00:59:00] strikes llevan en cada línea hecho?
+
+Speaker 4 (00:59:03):
+Okey, okey,
+
+Speaker 1 (00:59:05):
+Hecho solo en rojo las eliminadas y el día de hoy, en cuanto puedan, manden en la de tareas, el de bitcoin y después sin ver el ejercicio anterior, o sea así, ver el de bitcoin es más sin ver la repetición de la grabación siquiera ahorita, bien, desde la grabación o mañana, o más bien ahorita, hagan la tarea y después vean la repetición, pero el día de mañana hasta mañana, o sea hoy, no sino hasta mañana, sin haber [00:59:30] visto la repetición y nada. Hagan el de light coin para ver realmente tanta información, captaron. Y si tienen dudas, apunten lass en ese memento para que reforcemos en esos temas. Les parece bien?
+
+Speaker 4 (00:59:43):
+Perfecto. Ah, nada está. Sí,
+
+Speaker 1 (00:59:46):
+Excelente. Antes de que nos despidamos hoy, tienen dudas hasta el memento de alguna regla de alguna ejecución. Qué platicamos el día de hoy? Un pequeño resumen. Primero que nada, les platiqué desde el inicio que tenemos. Vamos a tener dos tipos de líneas, [01:00:00] las líneas de etapa uno y las etapa dos, las etapa dos, como no las hemos mencionado para nada, ni se preocupen. O sea que ahorita estamos trabajando con la etapa uno. La etapa uno es la que queda hasta arriba de la jerarquía. Hablando de importancia en líneas de tendencia, vale, dentro de la etapa uno, tenemos dos líneas de tendencia, o sea, dos tipos de línea, las confirmadas y las por confirmar todas aquellas que solo tengan involucrados un pivote en su creación, van [01:00:30] a llamarse sin confirmar y van con línea discontinua, todas aquellas en las cuales tengas ya dos pivotes en su creación.
+
+Speaker 1 (01:00:37):
+O sea que hayan reaccionado sobre ella, van a pasar a ser continuas y van a pasar ser validadas. Por lo tanto, las horizontales podrían empezar directamente. Bueno, todas empiezan como discontinuas y después se pueden validar. Mientras que las inclinadas en automático, en cuanto se crean, ya están confirmadas porque ya tienen dos pivotes que las involucran. Vale? Bien. Todas [01:01:00] aquellas líneas en las cuales solo tenga un pivote involucrado necesitan tres strikes, o sea tres recorridas del movimiento, no de velas, sino del movimiento para que se eliminen. Mientras que todas aquellas líneas que ya estén confirmadas necesitan cuatro corridas de movimiento osea, sin que genere un nuevo pivote para eliminarse, sin importar los extraes. Obviamente que siga existiendo la línea. Si yo tengo un nuevo pivote que se genera sobre la línea, elimina todos los [01:01:30] extraes. Esto no sucede en líneas ya eliminadas. Osea, por ejemplo, la línea roja, si posterior es en algún momento de la historia segura a crear un pívot, no es que la valides, sino que tendrías que volver a atrasar la línea como si fuera la primera vez que existe, va que va siguiente importante para las líneas inclinadas.
+
+Speaker 1 (01:01:48):
+Es importantísimo que solo puedas unir máximos con máximos y mínimos con mínimos. No los vayas a cruzar. Muchas veces vas a ver que tú tienes un mínimo con mínimo y luego el precio la cruza y pasa a hacer una resistencia, [01:02:00] pero tú no trazas, o sea lo que está prohibid porque sino eso ya ya estás inventando cosas del mapa. Es de que tú cruces las líneas okey de tappa uno no pasa, o sea, yo tengo simplemente aquí máximo con máximo. Y por ejemplo, yo aquí tengo un mínimo. Yo no puedo hacer que agarre un máximo con un mínimo, vale? Ni aunque sea consecutivo de que, oye, este es el máximo y el siguiente mínimo, eso [01:02:30] no, eso no, no, no se hace eso no existe. Vale, tiene que ser máximo con máximos mínimos con mínimos. En pocas palabras, van a notar que el precio va formando como un gran túnel que se va a ir trabajando con las líneas de tendencia. Vale, entonces tú no, tú no cruzas el túnel. Sea tú no construyes el techo. Y luego del techo, lo unes al suelo? No, no, no. Siempre vas, digamos, ubicando el techo y el techo con el techo, el techo con el techo y el suelo con el suelo. Vale, es bien importante esto, chico? [01:03:00] Sí, depende el arteo exactamente. O sea, espero que esto se lo sepan los arquitectos o como en México, que no y se caen los metros este alguna duda que tengan hasta este memento de alguna regla?
+
+Speaker 5 (01:03:14):
+Una pregunta, eh, por favor. Cuando ya la línea, la niña alcanza los tres strike y la ponemos en rojo.
+
+Speaker 1 (01:03:21):
+Ajá. Eh?
+
+Speaker 5 (01:03:22):
+Después dejamos de contarle los extra, los extraes que tienen el futuro. Pues este dijiste quejemos marcado los strike,
+
+Speaker 1 (01:03:30):
+[01:03:30] Sino una vez que ya está roja, es como si ya lo hubiéramos eliminado. Pero como yo, la tarea, eh, si tú la eliminas, no voy, yo te voy a decir, y ahí te falta una línea? No? Porque porque yo sé que debería ir y no la veo. Entonces, la manera la que tú me vas a indicar que la viste, pero ya la eliminaste por y no la enrojo. Pero una vez que está roja latina que ignorar por completo chico. Sí, eso alguna otra duda?
+
+Speaker 9 (01:04:00):
+[01:04:00] Creo que no.
+
+Speaker 1 (01:04:01):
+Por ahora no es bien, voy a detener la grabación acá. Permítame un segundito.
+

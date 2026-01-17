@@ -1,0 +1,828 @@
+Speaker 1 (00:00:00):
+Listo. Pues ahora sí, vamos, a cuál se les hizo más interesante para que lo veamos ahí en bitcoin o en bitcoin cash 
+
+Speaker 2 (00:00:08):
+Que to que tiene como más fall. 
+
+Speaker 1 (00:00:12):
+Perfecto, vamos a hacer el mapa de ahí de todo completo. Vale, entonces fíjense, voy a ser así como que región esta de todo lo que hemos platicado hasta el memento y osea, como tocaría de de ver elre y demás, o sea, por ejemplo, ahí quedamos que el paso número uno es poner la gráfica de tal manera que quepa todo lo [00:00:30] ahora. Sí, que más historia que se pueda en una o dos pantallas, no? Por lo que aquí es innecesario que me vaya meses. No es muy poca la información de meses directamente podría empezar en semanas. Vale, desde semanas vamos a empezar a ubicar los primeros impulsos. Ejemplo baja, sube. No hay impulso baja. Se come toda el anterior. No hay nada, pa. Papá, aquí hay el primero. Entonces vamos a empezar con el mapa de este. Entonces, en orden, vamos a empezar con semanas. Pa, pa, [00:01:00] pa, sube aquí se frena. 
+
+Speaker 1 (00:01:02):
+Ahora sí, vamos a empezar a platicar justamente hoy de lo que es el contexto. Okey, primero que nada, les aclaro, nosotros vamos a tener que interpretar todo el mapa del precio justamente como un todo. Okey, osea, vamos a ocupar toda la información que podamos hacia atrás para determinar con mayor exactitud en donde es más posible que estemos parados. Okey? Por lo tanto, no es una buena idea eso que [00:01:30] yo de repente veo que lo han hecho en unos youtubers. Hay que medio famosos que lo hacen y se más una brutalidad de simplemente ponerse el última parte y decir, ah, mira, pues aquí no importa nada más más que aquí hay un triángulo no ose. Aquí hay un triángulo y lo demás que ha pasado en el pasado de esto, no importa, no porque tienes que ver cómo es que interactúa justamente con zonas de soporte, resistencia del mapa como tal para ver realmente si tiene la posibilidad de realizar un movimiento sin tanto ruido, por así decirlo. 
+
+Speaker 1 (00:02:00):
+[00:02:00] Entonces, qué pasa que nosotros tenemos que empezar justamente a ver cómo se comporta todo el mapa en algo que vamos a conocer como contexto, o sea, a qué va? Primero que nada, por qué tenemos que recurrir herramienta del contexto? Porque el comportamiento de cada activo de cada parque demos va a ser único, por lo que vamos a tener un sistema de creación de mapa, pero aún así van a ver que la dinámica de las ondas de la amplitud de la fortaleza de de los movimientos, pues es ahora [00:02:30] sí que personal de cada par ya lo han notado, no? Osea, por ejemplo, todos sabemos que bitcoin es que ahora sí que la crypto moneda líder no la primera. Y sin embargo, todas las demás crypto no se mueven exactamente como bitcoin. Hay muchas que se le parecen, pero vean que a pesar de que son muy similares, realmente su comportamiento es por completo único. 
+
+Speaker 1 (00:02:52):
+Entonces, a que para esto, como nosotros no sabemos cómo se va a comportar el momento, todavía vamos a tener que aplicar esto, que se llama el contexto que es justamente [00:03:00] hacer, digamos que adecuaciones en el mapa con base a la nueva información que nos vaya otorgando el precio. Por lo tanto, fíjense lo que vamos a hacer nosotros cuando apenas estemos platicando de lo que está por venir, o sea la última información que toda, o sea lo que apenas está formando para ese punto del mapa. Tenemos que ser muy estrictos, o sea, todas las reglas que hemos platicado hasta ahora tienen que ser a rajatabla de que tantito rompe el check. Tan tan lo rompió [00:03:30] tantito más una estructura listo es válida, vale, esto es al momento, digamos que final, o sea lo más nuevo, pero conforme la información, vaya quedando un poquito en el pasado, tenemos que ser algo más permisivos con las zonas, sobre todo con las zonas, por lo que quiero que entiendan esto con unos ejemplos. Imaginemos que yo tengo aquí mi acción del precio. Y entonces viene el precio, sube, va, sube pa, pa. Entonces aquí está mi último che. Vale, entonces cuando imaginamos [00:04:00] que eso es apenas la, la última parte del precio, no sea lo más reciente, por lo que en el memento, si el precio hace pa, pam, pam, y aquí supera tantito cuando apenas estoy en la parte estricta osa, porque es lo último del mapa para mí. Con esto basta para que yo diga listo, rompimiento del check y estructura del precio. Vale, hasta de acuerdo, todos bien, 
+
+Speaker 3 (00:04:23):
+Sí. 
+
+Speaker 1 (00:04:24):
+O sea tantito, sea con que rompa, listo, ya cumplió, porque estoy siendo muy, muy estricto y porque todavía no puedo aplicar [00:04:30] el contexto, ya que no sé un comportamiento más completo partir de este memento. Pero digamos que después pasa el tiempo y el precio continua haciendo esto. Entonces, qué pasa yo ya puedo actualizar mi contexto. O sea refiere a que puedo ver la estructura como un completo. Y a lo que voy es que no tengo que ver todo aislado, así como que mira aquí, rompió el check y ya me olvido del no, no pasa eso, sino que ya cuando tengo más información, tengo que digamos, por así decirlo, revalidar [00:05:00] las estructuras que haya completado. Por ejemplo, ya que había dicho, sabes que tengo un impulso luego aquí, como tenía que ser muy estricto porque exactamente el última parte, pues cumplió las reglas a rajatabla de de final de impulso y creación del otro. Pero posteriormente, cuando tengo más información, yo puedo actualizar mi contexto. Y ahora puedo hacer esta pregunta a ver en esta ruptura de check. Esta estructura realmente rompió o más bien fue a reaccionar a la zona 
+
+Speaker 3 (00:05:29):
+Rear. 
+
+Speaker 1 (00:05:30):
+[00:05:30] Entonces, en algún memento, yo había tenido, por ejemplo, mi mapa por acá no línea, termina mi mapa línea, termina este, perdón, el impulso línea, e iré así, okey, de momentos en cuanto yo te tuviera la ruptura, por ejemplo, el puerto rompa el precio y yo ahora sí que esté superando este máximo. Yo tendría que estar diciendo esto es línea y por lo tanto aquí tendría dos, dos pivotes, no? Y esta línea de tendencia, okey, [00:06:00] pero en lo que yo la dibujo, yo me tendría que preguntar, bueno, yo había trazado argumentos, acuerda lo que hemos platicado en los streaming y todo eso. Debemos tener argumentos claros del por qué hacer las cosas. Entonces, así como tenemos argumentos para las operaciones lo antes de las operaciones, incluso debemos tener argumentos de el porque las estructuras las estamos validando como tal. Entonces, el el contexto aquí se actualizaría, no el de que haber, yo había dicho que yo tengo un pivote aquí porque [00:06:30] tenía una ruptura de che, tenía una estructura de impulso y acá terminaba el asunto, vale? 
+
+Speaker 1 (00:06:36):
+Pero pero pero ya con esta información, yo me hago la pregunta, realmente rompió el check o más bien, fue a reaccionar a check? Entonces, por ejemplo, aquí que vimos que no fíjate que reaccionó. Entonces lo más correcto aquí sería, sabes que como esto realmente no era un final de impulso, sino fue un reesto de che. Entonces este pivote no existe como tal y tendríamos que rea ahora sí que revalidar [00:07:00] la estructura. Y como este pivote no existe. Por lo tanto, este no sería el final del movimiento, no, sino que este continuaría, por lo que tendríamos que restructurar nuestro mapa para dejarlo tal cual lo que sería correcto. Osea, por ejemplo, ahorita ya con estos movimientos, estas serían las líneas que deberíamos tener en el impulso, no, al menos en este frame no me debe preocupar lo que pasen movimientos menores porque a su vez va a cumplir las condiciones para tener o no las líneas hecho. 
+
+Speaker 4 (00:07:28):
+Qué pregunta, [00:07:30] por favor, eh? Si, si la ruptura del check se da con, eh, una vela completa que cierra, termina cerrando por debajo del check. O sea, viste no es un mechazo que que reacciona y vuelve para arriba. También se aplica lo mismo 
+
+Speaker 1 (00:07:47):
+Es que sí, más que nada del tipo de velar es como de la reacción, por ejemplo, vamos, vamos a ampliar esto del contexto. No es como que yo tengo esta línea de tendencia, vale, pa, pa. Entonces yo tengo que, o sea, apenas yo tengo [00:08:00] una línea. Y entonces yo voy a tener que trabajar con ella. Yo no sé lo que va a pasar a continuación, por lo que volvemos a aplicar lo que vamos de comentar en el memento en el que apenas estamos llegando. Yo tengo que ser súper estricto, vale? Por lo que si el precio llega por acá y tengo un cierre en el memento, yo estaría diciendo, esto es una ruptura. Tan tan estoy del otro lado. A mi no me importa, ya va a ser después cuando oye, fíjate que si el precio a partir de aquí, pues continúa la baja. Pues tu podrías decir bueno, esto rompió [00:08:30] o fue un rechazo? 
+
+Speaker 1 (00:08:31):
+No? Pues fue un rechazo y actualizase el contexto, pero en el momento tu tienes que ser estricto, vale, por qué? Porque bien, podría pasar que el precio rompa y a pesar de que esté peleando un rato aquí, eventualmente continuen, por lo cual ya cuando tienes un contexto más completo, ya puedes, digamos que confirmar, sabes que aquí yo no tengo duda alguna. Esto fue un rompimiento, no, osea, no fue un rechazo. Entonces, más que el tipo de vela es el tipo de comportamiento que tenemos a posterior, eh? Lo voy a poner un ejemplo un poquito más allá. Este no quiero que se complique, pero a ver si, si se entiende [00:09:00] o sea también, no todos los rompimientos son iguales. No, no es lo mismo que el precio venga. Y mega un faout en el que en la misma vela se regrese toda la mecha a que el precio llegue, tenga un cierre y después se cierre. 
+
+Speaker 1 (00:09:13):
+Vea claramente que hay un rechaza por parte de la línea, no? O sea esto como tal, a pesar de que estoy el contexto no está completo, me está empezando a hablar de que ya hay un rompimiento y hay una pelea ahora de lo que era una resistencia para empezar a comportarse como un soporte. Vale? [00:09:30] Pero mira, te lo voy a poner más sencillo de momento, lo que uno tiene que hacer ose cuando apenas están sucediendo las cosas es que seas muy estricto. Osea, esto es lo la maravilla del contexto que tampoco es de que tienes que sea un género interpretativo osea de interpretar el mapa, no de que tú interpretes bueno, ose se entiende, no de leer el mapa este, sino que basta con que en el momento osea, cuando el precio esto sea lo último, tu tienes que subirle. Ahora sí que imagina que es como este del volumen, no que le subías o le bajabas cuando [00:10:00] estás en lo más reciente, tu tienes que estar con el del volumen de lo estricto al máximo, la tienes que ser súper estricto conforme digamos que el precio va dejando atrás esa zona, le vas bajando a lo estricto hasta que pueda hacerte la pregunta, oye, parez que hay un rompimiento, pero por es más que nada. 
+
+Speaker 1 (00:10:16):
+No, no es tanto por el tipo de vela. Si no es por el comportamiento posterior o seaa porque yo tengo un rompimiento, sin importar que esa faout o lo demás. Y si posterior a esto, no importa que aquí ahora sí que se quede later. Si después continúa. Pues la intención te confirma [00:10:30] que eventualmente, o sea, sí o si quería ahora sí que subir el precio. Y esto es un rompimiento, un extra llámele como sea, en cambio aquí, puede ser que cierre por arriba. Puede ser que cierre abajo. Eso no importa, no importa. Pero si posterior a esto, yo veo que el precio me hace condiciones. Así pues esto más bien es un un rechazo, no, no un rompimiento se entiende la idea principal. 
+
+Speaker 3 (00:10:55):
+Sí, 
+
+Speaker 1 (00:10:55):
+O sea más que por el tipo de vela, es por el comportamiento posterior. Por eso le digo [00:11:00] que cuando apenas no tenemos información, tenemos que sers estrictos porque no sabemos qué es lo que va a venir, pero ya una vez que sucede, ya puedes decir, ah, bueno, yo dije que era un rompimiento. Y el precio continuo ah, pues sí, rompió, no, pues, que rompe, pero el precio fue rechazado. Ah, no. Pues entonces más bien fue, fue una reacción a la zona. Entonces esto lo vamos a ocupar muchísimo, sobre todo en el trabajo de fras, porque porque hay algo que voy a empezar a platicar que es ahora sí, como que la complejidad de los frames y hay una tendencia, no es una regla, pero para que se entienda cómo va [00:11:30] y dice lo siguiente, no a mayor frame, hay menor ruido, pero también hay menor operaciones, okey? 
+
+Speaker 1 (00:11:37):
+O sea, vuelvo a repetir, cuanto mayor es el frame, vas a ver que hay menor ruido en su estructura, pero también te va a dar menos operaciones por lo mismo, vale, a menor sea el frame va a haber más ruido en las estructuras, pero también vas a tener más de trade. Entonces, la cosa es no tenerle miedo, pero saber que cuando bajes de las estructuras, no van a estar tan limpias [00:12:00] como en un fray mayor. Por lo mismo, van a ver que siempre va a resultar mucho más sencillo hablar trades, por ejemplo, en swings que suenen largos porque es más de esperar porque aquí no hay tanta trampa falla. Pero si quieres tener una operativa más seguida, ose más constante, pues lo ideal es que operes en que tengan más ruido ose que te hagas enemigo de repente el ruido. Pero les voy a dar un tip bien fácil ose adelantándome, lo que vamos a ver en cuatro horas. 
+
+Speaker 1 (00:12:25):
+Y es lo siguiente, fíjense que es tan [00:12:30] fácil como que cuando tú detectas que hay mucho ruido y no tienes claro que es lo que hay que hacer chican esta regla, este tip no es una regla, perdón, es un tip, pero con esto se van a limpiar de errores siempre que se pueda, cuando hay una zona que no les quede claro porque hay mucho ruido en una estructura, suban de frame tan, tan. Y entonces en el frente más alto, detecten dónde están la caja e ignoren todo lo que pas en el precio hasta que salga de la caja tan, tan ahorita lo vamos a aplicar para que lo veamos. Vale, vamos rápido con el mapa del precio. [00:13:00] Quieren que atrás el mapa del precio o más o menos nada más con el maus, lo ven, o sea, su vida baja con el ma bajada aquí, pareciera que rompió un check, pero ya cuando lo veo en el contexto, esto es una ruptura, un rechazo. 
+
+Speaker 1 (00:13:12):
+Pues un rechazo, no. Entonces, fíjense, incluso cuando trazo el mapa ya posterior, es más rápido porque no tengo que ser tan estricto. Van a ver que aquí lo veo más como por las estructuras obvias. Y ya conforme llego al último al última parte aquí, sí, me voy a poner muy estricto ose que acá desde que oye, pero es que aquí rompió el che. Y si soy muy estricto, osea, chequee lo que hay [00:13:30] aquí, no? O sea el precio, si yo lo veo desde acá, es de que sube, baja, sube y luego el precio aquí rompe el che. Y si yo desde aquí hago el rastreo, sería pam pam, pa. O sea que siendo muy estricto en algún memento, yo tendría que haber contado con una línea aquí están de acuerdo? Sí. Porque yo tenía una ruptura del check y tengo una estructura de impulso, ok, cha cha cha, porque porque [00:14:00] está aporta y está se frena, pero ya en el contexto digo nada, o sea eso, ni siquiera me detengo a considerarlo porque como lo veo, mira, aquí está mi zona de che. 
+
+Speaker 1 (00:14:08):
+Se ve que lo intento romper, pero realmente fue un rebote osea que ya ni me detengo tanto, sino fue simplemente aquí. Hubiera habido una falla ose. Yo hubiera recompuesto mi mapa después. Entonces, para que pongo las líneas y las eliminó después, simplemente sigo pa. Papá, esto fue falla continuo, sub beba sube sub b sub hasta que estaba mi che. Y aquí ya veo que lo rompe. Y como se que lo rompe [00:14:30] y baja, retrocede y lo rompe en automático. Ya sé que cumple las condiciones de un impulso. Por lo tanto, aquí ya puedo trasar mi línea aquí. Yo no tengo nada porque no tiene un impulso principal. De nada sa que línea línea. Y ahora vamos a ver cómo vamos con el che por acá. Pa, pa, pa retrocede aquí. Lo rompe, sigue bajando, retrocede aquí, lo rompe, sigue bajando, retrocede aquí, lo rompe. Aquí está mi último che. 
+
+Speaker 1 (00:14:57):
+Y sé que el check se rompe por acá como se [00:15:00] rompe por acá. El punto más bajo es este. Yo voy a ver si desde aquí tengo una estructura de impulso. Sube baja, sube aquí, lo cumple. Pero fíjense que desde acá, en vez de trazar pivote pivote pivote, aquí va donde está el che, e igual si lo rompió en su momento, siendo muy estricto, tal vez hubiera a tocado una un pivota acá, pero ahorita, como ya pasa por el contexto, yo puedo preguntar, realmente lo rompió o rebotó? No? Pues rebotó. Entonces, para mí, esto simplemente pasa pa, pa, pa falla, continúa y de memento [00:15:30] aquí estaría mi check mientras no rompo esta zona. Ahorita estamos, digamos que en el impulso al cista. Ahora acá termina mi pivote. Y yo tengo que contar aquí. Uno, dos, tres strikes. Lo elimino antes de eliminarlo para si iba a poner mis marcas de los pivotes aquí y arriba, justo para que no se me olvide. Porque a pesar de que se va este, este, esta línea, el pivote no. Y yo tengo esta otra de aquí, [00:16:00] vale, pa, pa, este se elimina. Deberían haberlo puesto en rojo. Okey, pa, pa, sube, baja, sube. Y hasta ahí estaría mi precio arriba. No tengo nada, no tengo nada ahí. Yo tendría mi mapa en semanas. Lo tuvieron más o menos así 
+
+Speaker 3 (00:16:20):
+Semana. Sí, 
+
+Speaker 1 (00:16:23):
+Voy a revisar muchas, 
+
+Speaker 3 (00:16:25):
+Quizás un par de líneas más, 
+
+Speaker 1 (00:16:30):
+[00:16:30] Un par de líneas más a lo mejor si fueron estrictos con ese de acá y una de acá que hubieran tenido no, por lo tanto hubieran tenido otra por acá. O sea, siendo muy estrictos, si no hubieran quitado nada, hubiera quedado más o menos. Algo así. Esta eliminada un dos, tres. Y esta también. Uno, dos, tres. Okey, chicot [00:17:00] a ver, me estoy regresando a ver los muchachos. 
+
+Speaker 4 (00:17:04):
+Sí, sí, eh? Inclusive en esa línea que marcaste recién entre los pivotes, si viene, o sea, no iría porque una falla y dejate que después más adelante reacciona también sobre esa línea. Como si fuera teóricamente válida, no? O sea, el precio reacciona sobre esa misma línea. 
+
+Speaker 3 (00:17:23):
+Ok, 
+
+Speaker 1 (00:17:24):
+A ver, estoy yendo yo un día. Sí. Pero en este no importaba mucho. [00:17:30] Sí, porque reaccionas. Pero en este fra no tanto a ver pa pan, porque aquí tendríamos una aquí otra a ver en semanas en semanas, lo trazaron muy bien, nada más aquí se te fue una este joven davida pero estuvo muy, no hace falta el de los mínimos con mínimos. 
+
+Speaker 5 (00:17:53):
+Ah, así no la coloqué, por lo que, como mire el contesto, dije no, si. De pronto ya baja [00:18:00] uno, eh? Coloco la línea de tendencia si baja el precio. Pero si mira de los dos puntos pivotes, 
+
+Speaker 1 (00:18:06):
+Ah, okey perfectísimo porque la veo acá. Y de hecho veo bien, bien, bien. Muy bien, tu mapa. Ok, estoy revisando rápidamente semanas. Si esto fue en bitcoin, no, esa es otra. Esa es otra. Ok, vamos a seguir desde acá aquí. Tienen dudas. Preguntas? Amenazas ahorita este memento? 
+
+Speaker 5 (00:18:25):
+No. 
+
+Speaker 1 (00:18:27):
+Entonces fíjense, yo pude haber trazado todo mi [00:18:30] mapa desde desde unre menor, pero era, no era lo ideal. Voy a quitarlo aquí. Esta si lo voy a eliminar. Entonces quedamos que el siguiente paso ahora para bajar dere es ya que terminé mi papá, irme al último pívot. O sea que este de aquí va a ser nuestro punto de inicio. Vale. Pues vámonos a días desde días. Acá está el inicio. Y ahora tengo que empezar a atrasar mi mapa desde ahí. Okey, entonces comencemos. Sube, [00:19:00] baja, sube igual sega aquí fue a romper. Pero como ya lo estoy viendo por contexto, sé que igual aquí rechaza o o rompe. Pues fue un rechazo. Realmente no al check pa pa es más, todavía podría ser más estricto porque fíjense camino del precio en días. Miren, les vue, les vuelvo a repetir. Ustedes pueden ser estrictos siempre, siempre, siempre. 
+
+Speaker 1 (00:19:22):
+De hecho, cada vez que tengan duda eso lo mejor que pueden ser ser estrictos, lo peor que va a pasar ahí es que van a acabar trazando [00:19:30] líneas de un fray menor, lo cual quedamos que no es malo, sino que más bien te va a dejar, digamos que del lado muy conservador, vale, pero no es malo ya en un mapa. Digamos que más cómodo, digamos con más práctica. Pues tu puedes rápidamente ver cuál es el contexto, ver realmente cuando el precio hizo no una cosa. Y eso te permite gatilla antes en otros frames. Nada más. O sea, no se espanten tampoco esto con la práctica, van a poder definir más rápido donde o no poner una línea, o sea, porque, por ejemplo, yo vi ahorita esa estructura no [00:20:00] y de memento con esto, yo que tenía que haber trabajado siendo muy estricto. Pues línea acá no es más, vamos a ser súper estrictos ahorita les parecen, 
+
+Speaker 5 (00:20:09):
+Sí 
+
+Speaker 1 (00:20:09):
+Que tocaba línea acá. Luego tocaba línea acá. Por lo tanto, hubiéramos puesto línea aquí. Okey, bien. Pero ahora vamos a empezar a platicar del contexto de este mentado contexto. Eso vamos a checar algunas cosas. Vamos a hablar de las velas, okey, sobre todo [00:20:30] de las velas. Así cual, qué información le vamos a empezar a prestar atención o no cuando apenas están sucediendo las cosas, nosotros tenemos que ser muy estrictos. Volvemos a repetir, pero ya conforme vuelvo a repetir, va a pasar un poquito más de tiempo. Tenemos que bajar un montón al dial de lo estricto. Y esto también aplica para los rangos de las velas cense en un primer momento cuando yo tengo este rango de la vela. Pues miren todo lo que aporta la hora. Así que este, la vela verde, la gran vela verde. Y fíjense realmente cuánto [00:21:00] aporta la siguiente vela. Okey, esta verde de acá sí, lo alcanzan a ver si es la gran vela verde. 
+
+Speaker 1 (00:21:10):
+Y yo cuando apenas estaba pasando las cosas del precio, yo tenía que ser súper estricto, por lo cual yo que hacía con esto no? Pues aquí claramente esto suma. Por lo tanto, el movimiento llega hasta acá. Y esta vela roja después frena el movimiento y sigue bajando, no osea que si, o si hay que hubiera acabado mi caja, están de acuerdo? No porque era muy [00:21:30] estricto esto cuando apenas estaban pasando las cosas. O sea, si el mapa apenas lo hubiéramos visto así, esto es lo que me correspondía hacer. Sabes que esto cumple a raja tabla las reglas y por lo tanto aquí yo tengo un freno de caja, pero ahorita que ya no es lo más reciente, sino que ya va más para atrás. O sea que ya esta información está mucho más atrás. Entonces yo digo, a ver realmente esto aportó mucha información al rango. 
+
+Speaker 1 (00:21:54):
+Es prácticamente mínima, no? Entonces, que pasa que yo voy a empezar [00:22:00] a tomar más que nada la información obvia de los rangos. Y cuando un rango aporte prácticamente a nada en lugar de ser tan estricto, ahora voy a ser más permisivo, por lo cual sabes que esto es tan poco, tan casi nada que realmente para mí esto parece más una reacción al rango de la vela que un rompimiento. Si esto lo hablamos a nivel fractal, o sea así, yo bajo a cuatro horas, es como si yo dijera eso de la del rompimiento, no de que rompe tantito y se regresa. Entonces lo mismo pasa para los rangos. Esto parece que más que romperlo, como que va a reaccionar y baja. [00:22:30] Entonces, para mí de una manera más práctica, es como si simplemente digo, sabes qué? El rango es todo este, okey, o sea, porque simplemente subió un poquito más, o sea, solo lo alargó tantito más. Entonces, con ese nuevo rango de que realmente veo que no aporta información, sino que nada más fue como que un rechazo lo anterior, en lugar de tomar el retroceso al rompimiento de este rango ahora para que sea más obvio, mi mapa tendría que esperar un retroceso. Pero al rango anterior, no sé si me explico, 
+
+Speaker 6 (00:22:59):
+Mmm, 
+
+Speaker 1 (00:23:00):
+[00:23:00] Lo voy a poner en en otro mailla. O sea, lo voy a poner perme lo voy a poner de otra manera, explicado a ver si se entiende más. Vale, en un primer momento, pues estaba, digamos que rango de vela llega hasta acá y el precio retrocede. Entonces, cuando viene el siguiente rango, pues yo esperaría para hacerle caso que tengo una caja que vaya más allá del máximo anterior, no? O sea, este es mi nuevo máximo hablando de velas de rangos osea, aquí tengo un rango, y aquí viene el siguiente rango ahí. No tengo problema alguno, pero que pasa cuando veo que un rango me hace esto y después [00:23:30] en lugar de continuar, pues el precio baja, pues yo, al ya no ser tan estricto sino más permisivo, yo me pregunto lo mismo, sabes que esto realmente fue una ruptura de rango o más bien, fue un intento, pero acabó siendo un retrato del rango para más bien reducir. 
+
+Speaker 1 (00:23:47):
+Entonces es tal cual no sea en lugar de que para mí haya roto, solo fue at testearlo. Y entonces, si yo considero este un retroceso del rango, cuando realmente la información que aportó el rango fue prácticamente nula, [00:24:00] podría estar siendo muy estricto. Y con esto, voy a acabar viendo más que nada, estructuras importantes, pero para unrein más pequeño, vale, en lugar de trabajar con algo más obvio, más claro en este frame, tomando en cuenta que si yo veo en una estructura in, ahora sí que más pequeña en unre menor, lo voy a ver más claro. Entonces aquí voy a intentar trabajar lo obvio, lo que realmente pertenece a este frame, por lo que si yo no tengo rupturas claras o demás, sino cosas que más bien parece que son reacciones, más que nada, las voy [00:24:30] a integrar mejor al rango. Y en lugar de que ahora yo espere a que el rango retrocede, este último que no me vio nada, yo más bien, esperaría que se retrocediera todo el rango anterior para tomarlo como un fin de caja. 
+
+Speaker 1 (00:24:41):
+Miren, vamos a regresar tantito al al gráfico para acá una falla más o es que recurren a fin de cuentas, si es esto, es como una falla de de rompimiento porque nosotros no lo vemos. Pero a nivel fractal se acuerda cuando platicamos de las velas que por la estructura sin querer acababa [00:25:00] cumplidos en los rangos porque tú, cuando tienes, por ejemplo, dos rangos alcistas, qué quieres decir? Es como si tú tienes vela verde baja, después sube y baja y frena. Si tú después tienes otro rango que sube, qué es lo que va a pasar con esas velas? Muy probablemente que igual abra baja, suba y frene, no, por lo que aunque nosotros no lo veamos simplemente por la estructura que ya tienen de deen high low club, las velas y en la sucesión de rangos, lo más probable que tengamos esta estructura de precios que a fin de cuentas [00:25:30] es nuestro impulso, se dan cuenta, no es más pa que que declara, le vamos a dibujar acá. 
+
+Speaker 1 (00:25:38):
+Vamos a empezar con la vela verde, pero no la voy a dibujar sobre ella. Si no la voy a dibujar al lado para que sea obvia. Entonces abre mínimo máximo y cierra. Vale, entonces nosotros, cuando vemos cualquier otro rango, pensamos que hace la misma estructura, abre que acá mínimo máximo [00:26:00] y cierra. Pero fue, fíjese justamente que que les digo, si el rango hubiera roto claramente por arriba, tú no tienes duda de que la estructura se sigue cumpliendo, verdad? Pero en el caso de esta vela, fíjese dónde cierra el máximo, cierra ligeramente arriba, vale, por lo que posteriormente cuando viene el siguiente cierre, cierra por acá y ahora abre la siguiente, abre y llega por aquí, la roja, y vuelvo a cerrar. [00:26:30] Entonces, cuando yo ve esa estructura, digo, ah, no, pues si soy súper, súper, súper estricto, pues aquí si se cumple la estructura de impulso, no chiqui chi, claro. Pero ya cuando la veo con información completa, tú dices, oye, qué tan confiable es tu estructura de impulso aquí hasta acá que voar el mapa del precio hasta esta vela verde? Es esto lo que tenemos? Entonces, si yo llegas, si ves este movimiento, te así no. Si. Claramente [00:27:00] aquí, aquí, sí. Sí, fue un impulso. Y aquí es el final del mismo, 
+
+Speaker 3 (00:27:05):
+No, más bien, sería como una reacción, no 
+
+Speaker 1 (00:27:08):
+Exactamente. No parece que más que romper claramente el máximo anterior fue a reaccionar a él y después no lo logró. Y fue rechazado. Sí que sí. Pues en un primer momento, yo digo no, si esto, o sea, tengo que hacerlo así porque yo no sé lo que va a pasar. Yo no sé que eso se va a frenar aquí, sino para mí, podría ser que rompe. Y a partir de ahí se va. Yo no sé qué tanto. No, pero ya es con información la posterior. O sea, ya cuando tengo [00:27:30] el mapa formado y yo puede decir, oye, pues se me hace que esto no cumplió realmente la estructura, no, sino que más bien se quedó intentando. Pero pu falló y posterior a esto, si el precio continúa a alza ahora sí, si yo veo esta estructura aquí, tú me dirías a ver el impulso termina acá o más bien continua. Y apenas terminaré aquí como cre. O sea, en pocas palabras, 
+
+Speaker 3 (00:27:55):
+Terminaría arriba, no, 
+
+Speaker 1 (00:27:55):
+Sino que es más práctico que le veo como que impulso de acá para acá, luego impulso [00:28:00] e impulso, o ya cuando tengo esta información, digo no, esto intentó romper, pero realmente la pelea se durante todo este tiempo y lo logró, pero realmente hasta este punto no, o sea, hasta acá cuando realmente cumple la estructura. Entonces, en lugar de verlo como un impulso, impulso, impulso que no está mal, porque vuelvo a repetir, si yo soy muy estricto, voy a acabar viendo en unre menor donde claramente este intento ya no va a quedar tan corto, no sino que ya se va a ver más amplio, por lo que muy probablemente ahí, sí, cumpla la estructura. [00:28:30] Pero en este frame me es mucho más práctico en lugar de tener tres impulsos acá, tener uno solo que continúa, no 
+
+Speaker 3 (00:28:38):
+Chiqui ch. Sí, sí, ya 
+
+Speaker 1 (00:28:40):
+Okey, más menos, más menos me van siguiendo el hilo. 
+
+Speaker 3 (00:28:45):
+Sí, sí, así forma la la clásico no de sube baja de vuelve a subir 
+
+Speaker 1 (00:28:50):
+Efectivo, como ven, realmente son las mismas reglas. Lo que hemos platicado de inicio. Lo básico, la cosa es que ahora, como ya tenemos más información, ya podemos interpretar mejor [00:29:00] el mapa. Y entonces, qué nos iba a nosotros más? Seamos super precisos y super estrictos a costa de un mapa que no sea tan funcional o mejor. Tenemos netamente lo que necesitamos en este mapa para operar lo más claro posible. No fíjense nosotros lo que tenemos que hacer es tratar de limpiar tanto como podamos el mapa respetando las estructuras. Entonces, si esto del contexto les vue repetir, no es necesario por completo, es opcional. O sea, porque ustedes podrían decidir, sabes que a mí me vale, yo voy a ser súper estricto. Y San San se acabó [00:29:30] y está bien. Lo único que les digo es de que, por ejemplo, si yo tengo esta línea por ser tan estricto en días, entonces, en teoría, yo solo la puedo, solo puedo operarla en días y cuatro horas y no más. 
+
+Speaker 1 (00:29:42):
+Mientras que ya por contexto, si me doy cuenta, oye, realmente esto no rompió no? O sea, esto realmente aquí, no frenó, sino frenó hasta acá, okey, freno hasta acá retrocede y tal o sea, ya cuando ese tipo de limpiezas, qué pasa que estas líneas también las vas a acabar teniendo, pero no las vas a tener en [00:30:00] días. Las vas a tener en cuatro horas. Por lo tanto, que va a pasar que en lugar de poderlas operar netamente o nada más en días y cuatro horas, voy a poder bajar un fray más. Voy a poder ahora sí que gatilla incluso hasta una hora. Chica chi. 
+
+Speaker 1 (00:30:14):
+Okey, pues, qué les parece aquí? Vamos a hacer la comparativa. Voy a hacer lo primero, el mapa, todo muy estricto. Y ya luego hacemos las adecuaciones de cómo habríamos cambiado nuestra manera de pensar conforme ya tuviéramos la información va que va. Entonces [00:30:30] de momentos mandamos a atrasar el camino del mapa, no? O sea el precio, perdón, el mapa del precio para que digamos cómo va. Entonces, por ejemplo, aquí siendo muy estricto, sube, baja, sube, baja, sube. Luego aquí. Sé que va a romper. Entonces baja, sube, baja, sube, ta, ta, ta, ta, ta, pa, pa y pa. Okey, después, aquí, sé que va a romper el che. Pues como rompe el che, igual, sube, baja. Tan, tan, [00:31:00] tan, tan, tan, tan, tan sigue subiendo, baja aquí. No hay nada que me haga dudar. Sube, baja, siendo muy estrictos. A ver, esta fue el high, eh? En 136. Esta fue en 100, siendo muy estrictos. También quedaría aquí. Okey, seguimos [00:31:30] bajar sub b, esto continuo hasta acá. Sé que rompe el check. Tu ve siendo muy estrictas. Acá tengo este este 
+
+Speaker 1 (00:31:48):
+Acá muy estrictos. Este sube. Este es high aquí tengo un high en 140 aquí tengo high en 100. No lo logró. [00:32:00] Entonces esto que sería, si no tengo una estructura en automático, sea que es una falla, falla, falla. Entonces no me importa realmente todo este movimiento porque aquí está aquí, se frena mi caja. Vale? Y aquí está el che, como aquí está el che. Yo necesito que rompa el check aquí lo rompió y que tengo una estructura de impulso. Pero qué pasa que aquí, como sube todo esto? Necesito por fuerza, que es esto baje. Y a mí no me importa nada menos que rompe este máximo. [00:32:30] Y como sé que no lo cumplió, sino que se rompe acá en automático. Sé que esto es una falla. O sea que todo esto va de acá hasta donde falla, donde se confirma la falla justo cuando rompe el que era el mínimo por confirmar original. Entonces rompe, falla, vamos. 
+
+Speaker 1 (00:32:50):
+Okey, déjenme hago chiquito, esto precio otra vez. Comienza pam. Pam. [00:33:00] Pam, toda está dentro del ruido. Sigue, sigue, sigue, sigue, sigue, suma, suma, suma. Ah, aquí no sé si esto me importe, porque aquí está hasta acá. Mi dicho de memento, aquí está mi check. Ya no tengo nada nuevo. Y como no rompe por arriba ni rompe por debajo. Aquí se acabó mi movimiento del precio. Es interesante. Sí que sí. Sí, vuelvo a repetirse [00:33:30] acá. Miren, sube, retrocede aquí. Sube. No ha retrocedido. Porque esto está dentro del rango. Suma, suma, suma, suma, suma, suma, suma, suma, suma, suma. Entonces mi caja de memento está aquí. El movimiento aquí finalice el movimiento. Y como yo, no tengo un check roto ni nada a mí no me importa lo que está haciendo el precio en este memento, porque mi caja está así. Okey, [00:34:00] sí, se entendió por qué? 
+
+Speaker 3 (00:34:07):
+Sí. Pero por ejemplo, ellos has aplicado como el contexto, no porque si lo tra hasta el cual esa caída, 
+
+Speaker 1 (00:34:15):
+Pero a ver, vamos a ver incluso esta caída así. Pero a ver, acá esta 
+
+Speaker 3 (00:34:19):
+El mapa romp el che. 
+
+Speaker 1 (00:34:21):
+Sí, porque mi papá, papá aquí había rato de che, pero no me hizo un impulso. Eventualmente rompe este mínimo falla. Entonces aquí queda mi check aquí. Ya sé que se rompe mi che aquí, [00:34:30] aquí, aquí, aquí, aquí. Entonces, como se rompe el check, yo tengo que empezar al punto más bajo que es acá. Voy a quitar tan esta línea y vamos a ver cómo van los rangos. Entonces el rango empieza, expresaremos de aquí sin importarnos, lo que empieza anteriormente. Vale, entonces sube esta rompe por abajo, baja, sube. Esto no rompe por ningún lado. Sigue subiendo, subiendo, subiendo, subiendo, subiendo, subiendo, sube, sube. Esto está por dentro, [00:35:00] no importa, sube, sube, sube, sube, sube, sube, sube. Este es el último rango que aporta que es el verde. Sea acá. Aquí está, digamos que la caja del rango se frena porque tengo esta ruptura en contra, pero ahora tengo máximo por romper. Y aquí está hasta bajo mi checkpoint. Entonces mi caja comienza desde el check hasta acá. Entonces, mientras no rompa el check o este es máximo, a mí no me importa lo que pase en el centro, 
+
+Speaker 3 (00:35:30):
+[00:35:30] Okey? Y ahí aplicaría lo que lo que decías antes, por ejemplo, ya sea en el anterior, este largo o ahorita que que ya no se trazan más, sería ya en en días. Ya no haces nada. Ya te brincas a cuatro horas, no 
+
+Speaker 1 (00:35:45):
+Exactamente. Pero ahora vamos primero con las líneas. Vale? Porque esto es siendo súper estricto porque ahorita quedamos que lo vamos a hacer dos maneras. Entonces, fíjense en este contexto, yo tengo, vamos a detectar los pivotes no pivote porque se rompe el che [00:36:00] pivote porque se rompe el check acá. Entonces tengo pa, pa, pa, pa, check, porque se rompe aquí, se rompe el che de este. Entonces yo tendría línea acá 
+
+Speaker 3 (00:36:13):
+Después 
+
+Speaker 1 (00:36:13):
+Tendría línea acá, okey, después este se con, sería uno reacción. Y aquí con este yo lo confirmaría. 
+
+Speaker 3 (00:36:27):
+Ajá. 
+
+Speaker 1 (00:36:29):
+Fíjese [00:36:30] como voy a cambiar el mapa cuando sabe uno estricto, eh? Van a ver uno o dos nos elimina, sino que acá más bien, como rompe che y demás aquí, yo tendría otra línea. Esta está sin confirmar a su vez. Yo tendría que unir máximo con máximo. Pa, pa, pa, papá, aquí tengo otra línea. Créeme que aquí me estoy dando cuenta que este la tracé de otro lado de otra manera porque está [00:37:00] y estas son de tapa uno igual que está, si es importante esto para que se vayan acostumbrando, eh? Porque con esto nos vamos informando de qué tipo de de líneas tenemos trabajando. Pues aquí me equivoqué. Este no se traza porque esto no acabó siendo un pivote, sino que fue una falla. Pam, esto más yo lo re. Estructuraría que fuera realmente como si hubiera pasado algo [00:37:30] que te regreses así no sea realmente es como si el precio para mí hubiera hecho esto una audiense es como si hubiera hecho esto para mí, cuando hay una falla pa, pam, pam, 
+
+Speaker 3 (00:37:47):
+Claro, 
+
+Speaker 1 (00:37:49):
+Acá y tendría por último, esto no fue un mínimo, sino que este fue el mínimo. Yo tendría hasta ahí hasta este memento. [00:38:00] Este mapa, vale, eso es lo que debía tener en día. 
+
+Speaker 7 (00:38:04):
+Se faltó los dos, el pivotes, la línea que acabas de trazar el mínimo, el primer mínimo con el anterior mí, 
+
+Speaker 1 (00:38:13):
+A ver mínimo con mínimo mínimo con ah espérate, es que me estoy brincando. Exacto. Me faltó un mínimo más que pero es bad acá porque sería mínimo con este mínimo. Ah, pero mínimo con mínimo y ya [00:38:30] ahora máximo, máximo, con máximo, máximo, con máximo, máximo y máximo. Ese es el mapa que deberíamos tener en días siendo estrictos, va que va, okey, okey, ahora vamos a limpiar un poco por el contexto. Vale, entonces para eso nos vamos a ir hasta primera parte. Y vamos a ver, 
+
+Speaker 7 (00:38:55):
+Acá hay en aj, hay en el bigote [00:39:00] el el que está digamos en orden el segundo después el primero de días, aj el de arriba. Ese ya no tiene después del se, la de la confirmación. No tiene cuatro cruces. Ya 
+
+Speaker 1 (00:39:17):
+Vamos a ver uno, dos, tres, cuatro, bye, bye. Pero a ver, espérame, es aquí. Se confirman a partir de aquí. Los tenemos que contar. Di claro. Uno, dos, tres, [00:39:30] cuatro. Aquí se eliminaría. Ahora esto de acá, vamos a ver, tenemos reacción. O sea, porque ya que lo veo, a pesar que el mechazo llegó hasta acá, fíjese que parece más una reacción, no? O sea, no intentó, no logró. O sea que realmente aquí tengo un strike, una reacción, dos strike, o sea, uno, dos a también lo pueden ver por el camino del precio. Miren cómo va el camino del precio aquí. Realmente va bajando, bajando, bajando. Llega hasta acá, es tu [00:40:00] frena. Y esto continúa, okey, si lo hubiera así, súper estricto. Entonces, realmente con este camino del precio, cuántos strikes veo? Uno, 
+
+Speaker 7 (00:40:09):
+Uno 
+
+Speaker 1 (00:40:09):
+Reacción y el otro 
+
+Speaker 1 (00:40:13):
+Vale. Entonces esta apenas lleva tres con hora. Sí, que sería un no, no quedamos aquí, reacciona. De hecho aquí se volvería a validar. Sería uno, dos. O sea nada que que lo frene. Este mapa está correcto, eh? O sea así, tal cual lo ven así está correcto. Así lo podrían trabajar. [00:40:30] Pero ahora vamos a ver si lo podemos limpiar un poquito más. Vale, para esto vamos a hacernos algunas preguntas. Por ejemplo, acá este era un check. O sea, vamos a hablar ahora de de un nuevo mapa. Voy a quitar todo el mapa y vamos a ver este rango. Quieren que esté que lo of frene hasta acá, o más bien que lo of frene hasta acá 
+
+Speaker 1 (00:40:53):
+Tienda. La hablamos de, exacto, no sa que a cajas vean realmente cuánto aporta el nuevo. Realmente es una reacción [00:41:00] a lo mismo anterior. No es hasta este que aporta. O sea que viendo así el precio, realmente yo tenía que ver que el precio frena hasta acá y acá. Frena acá, sube. Vale, a partir de aquí, aquí, si no hay duda de que lo rompió o no, osea, rompe y tengo una estructura de che o aquí, si no hay duda. Miren, aquí está mi che, pa, pa. Okey. Ahora aquí está el che. Déjenme lo voy a poner amarillo. Okey, chan cha chan [00:41:30] aquí si tocaría la línea, si todo eso. Pero ahora fíjense en esta de acá, sobre todo en esta, en esta, en esta, vamos a ver cómo va el precio. Sube, retrocede, sube, sube, sube. Hasta acá. Estamos bien. No che. Ahora está bien que ya recorrido el checa hasta este punto. 
+
+Speaker 1 (00:41:50):
+No vean esta línea. Realmente. Cuánto aporta es casi nada. O sea que realmente que pasa cuando hueso es de que es como si yo lo sumase al rango. Bien, le voy a poner aquí. [00:42:00] Es como está esta línea de que voy a quitar lo de que se pone hasta la derecha. Y es el, ese es el rango de una vela, no? Entonces, si yo tengo un rango nuevo que aporta más, hay, no tengo mayor duda. O sea, este es mi último por confirmar. O sea, este es el último que voy a tomar en cuenta para que se frene la caja. Pero si yo tengo un comportamiento de rango que es apenas así, así, así, así de chiquito que digo, realmente no aporto nada, sino fue una reacción al rango. Qué es lo que hago en mi mente? Los fusiono es como si todos estos pasaran a hacer uno [00:42:30] solo, okey, o sea ahora para que rompa este, o sea para que frene el rango, tendría que seguirse frenando por debajo del anterior. Me explico ahí. 
+
+Speaker 8 (00:42:40):
+Sí, 
+
+Speaker 1 (00:42:40):
+Okey. O sea, cuando aporta tan, tan, tan, tan poquito, vamos a poner este caso. Miren, me voy a acercar aquí, aquí, aquí, aquí, aquí quien me voy hacer. Okey, este es el rango de la verde, okey? Fíjense por aquí si se hubiera frenado la verde, okey? Porque [00:43:00] venía este rango sube por acá. Okey, este ya lo rompe este por acá. Listo? Okey, ahí está, aquí se frene por el anterior. Pero luego fíjense cómo bien está verde. Y oh, qué cara ahí. Quiero mover esta verde. Nada más verde. Realmente aportó información. Vean aquí tenemos en el, hay 100 aquí tengo 107. [00:43:30] O sea, kiki es éticamente estricto porque se pasó por 0.1. Y es un máximo anterior. Vale. Yo por hacer esto en automático. Yo podría decir esto que onda pus que este es mi check? No? Sí que sí. Este de aquí, vale, 
+
+Speaker 1 (00:43:53):
+Pero como simplificando más exacto. Pero cuando ya veo después la información en contexto, entonces, qué creen que hubiera estado? Bien? [00:44:00] Es más, se les voy a poner un poquito más, más, más así. Súper estricto. Si hubiera sido súper súper estricto. Así con esto que acabamos de platicar movimientos se frena aquí después como este lo rompió máximo, que rompe máximo por romper punto más alejado de acá sube y luego se voy a repetir como se vuelve a frenar luego, luego entonces máximo por romper máximo, lo rompe. El punto más alejado es este. Yo tengo esa estructura siendo muy estricto en este memento muy estricto. Ahora la pregunta es, una vez que con apenas estaba sucediendo que yo veía la gráfica. [00:44:30] Así es, esto era lo correcto? No? Porque oye, rompe. Y aunque está por 0.1, aquí está mi che. Vale? Pero una vez que suceden las cosas y que te das cuenta desde esta bajada noticia, te esperas más baja. Pero ya ahora yo me preguntaría, realmente lo rompió. O más bien, fue a reaccionar al máximo anterior 
+
+Speaker 3 (00:44:49):
+Gracia, reaccionar 
+
+Speaker 1 (00:44:52):
+En el máximo anterior. Por lo tanto, si esto es una reacción y no hubiera completado este, dónde estaría mi che 
+
+Speaker 3 (00:44:59):
+Creciendo [00:45:00] el anterior 
+
+Speaker 1 (00:45:01):
+Acá? No, claro. Porque yo todavía no tendría una estructura confirmada aquí. Vale, sí, se entiendes todo. 
+
+Speaker 3 (00:45:13):
+Sí. 
+
+Speaker 1 (00:45:14):
+O en un primer memento punto, superó tan tan che acá, pero después, o sea, hasta aquí, este punto listo, superó, viene la siguiente. Se me hace que no lo superó, verdad? Entonces, en lugar de verlo así, sería como que apenas se frenó la caja. Y tú apenas estás viendo a ver si va a superar [00:45:30] qué es lo que hace eventualmente supera, pero el che, entonces no lo pones aquí. Lo pones aquí? Sí, 
+
+Speaker 3 (00:45:39):
+Sí, sí, sí. O 
+
+Speaker 1 (00:45:41):
+Sea, eso es cuando rompe. Entonces se los digo porque muchas veces por hacer eso te van a desaparecer más líneas. Entonces cense igual en su momento aquí. Entonces yo digo que rompió el che. No? Porque el precio viene, hay que está mi che. Y entonces yo soy estricto. Hay que otra vez viene pa baja y pa, okey. Y en su memento, esto estaba perfecto. [00:46:00] Pero ya cuando lo veo por contexto, tomando en cuenta que estaba el rango ahí, qué onda o desapareciera que ahí tengo? O sea que que mi pregunta es que creen que sea más práctico para este mapa que yo tenga. Fíjense, fíjense, fíjense uno, dos, tres, cuatro, cinco impulsos que vuelvo a repetir. No estaría mal, no estaría mal. O qué pasa si por contexto, digo a ver esto realmente rompió el che o más bien, luego, luego se ve que le intentó romper, pero se regresó y se comió todo. 
+
+Speaker 3 (00:46:30):
+[00:46:30] Qué regreso? 
+
+Speaker 1 (00:46:31):
+Pues mi mi pregunta es ya para este punto en el mapa i, imagina que no tuvieras las líneas. Qué te es más práctico? Por ejemplo, este impulso de acá aquí? Si no hay mucha duda, no porque mira, fue pa y lo rompe, aunque después eventualmente cono. Entonces, que es donde los voy a poner una propuesta de mapa por contexto más relajad que pasa si yo empiezo a ver las cosas de esta manera, sabes que aquí tengo un impulso aquí. El precio intentó romperlo, pero no continuó. Entonces que pareciera [00:47:00] aquí quiso el precio más bien que fue a retear y continuó hasta acá. No fue a retear y continuó hasta acá, por lo que realmente este impulso termina hasta este punto sea realmente qué acabaríamos teniendo aquí una tendencia, nada más. Y ya luego otra por aquí, no? 
+
+Speaker 3 (00:47:21):
+Ajá. Es a los hasta ya claro. 
+
+Speaker 1 (00:47:24):
+Y entonces, cómo afectaríais a nuestro mapa? Dígame dgame dime, 
+
+Speaker 4 (00:47:30):
+[00:47:30] No estarías como tratando de simplificar todo, pero sería como verlo en un tren short 
+
+Speaker 1 (00:47:38):
+Exact es que, mira, si yo nos mu un free mayor, estos movimientos no se ven tan limpios porque en un free mayor, como son de siete velas, mira que ahí no tienes como que mucho mu son, aunque no lo vea. Si sí, sí, tiene una relación, pero si es mejor que lo trabajas en un fray menor, porque a fin de cuentas es como si yo viera los checks de este. Mire, vamos a olvidarnos tantito de estas líneas, vamos a quitarlas y vamos [00:48:00] a ver cuál sería el camino del precio por este. O sea también para que vean, esto fue lo que vimos en la primera sesión del camino de de las velas y de los rangos. Vamos a atrasar el camino aquí con nuestro mapa. Pero en semanas, miren, pam, pam, pam, pam, pam, okey. Luego sería pam pam. Pam, estamos de acuerdo, 
+
+Speaker 9 (00:48:23):
+Chica. 
+
+Speaker 3 (00:48:24):
+Sí, sí. 
+
+Speaker 1 (00:48:25):
+Ahora cuando yo bajó esto semanas a días, perdón, [00:48:30] vean cómo se eventos. Decía a mi ma. Pues tal cual, con lo que hemos de platicar, no? 
+
+Speaker 3 (00:48:35):
+Sí, 
+
+Speaker 1 (00:48:36):
+Que qué es más práctico que lo vemos? O sea, con todas estas estructuras, sí, si es también, o sea, y vuelo repetir, hay que ser estrictos con apenas están creando, porque gracias que seamos estrictos, vamos a poder tener nuestro mapa más completo. Pero qué pasa que también debemos empezar aprender que las líneas de tendencia no son una línea como tal o sea, no es como esto de que, oye, se pasó por 0.1, ya rompió el che. Realmente son zonas [00:49:00] y como son zonas, van a tener como que permisos de ir a rebotar o no en ciertas zonas. Entonces, a lo que voy cuando nosotros ya tengamos más información, es como el que yo diga, sabes que esto fue, yo dije que este era el final de un impulso porque el precio diga por acá de aquí, me hace una estructura y rompe en su memento. 
+
+Speaker 1 (00:49:18):
+Yo tengo que ser estricto porque este al ser ligeramente más alto que este, hace que este se fina como un check. Y luego viene y rompe esto. Y en su memento, yo, este es el contexto que tengo. Yo [00:49:30] no tengo más información. Yo solo sé que aquí freno. El rango aquí se retrocede aquí, lo rompe. Aquí está mi check aquí está rompiendo mi check. Y después ya viene el precio, me hace la estructura. Por lo tanto, yo tendría en este memento un pivote aquí. Tendría otro pivote acá. Y estoy viendo dónde va a terminar este no, pero después ya tengo más información. Y digamos que el precio hace esto, vale. Entonces ya cuando tengo un contexto más completo, más amplio, yo puedo decir, ah, bueno, claramente aquí [00:50:00] tengo pivote, pivote pivote y por lo tanto línea o más bien, pareciera que el precio nada más intentó romper. No lo logró, intentó romper, no lo logró. Y entonces ya con información más basta que mes más práctico ver uno, dos, tres impulsos o más bien que fue, sube, frena y continuó un solo impulso 
+
+Speaker 1 (00:50:27):
+Ya con la información completa. Es más obvio o [00:50:30] no que realmente está haciendo la segunda. O sea, apenas es una estructura válida. No son tres. Sin embargo, estas tres, si existen, sólo que al no ser tan novias en este frame, es mejor que yo simplifique en este frame. O sea, es más práctico, vuelvo a repetir. No es de que lo tenga que hacer por fuerza, pero yo se los comento para que no hagan análisis, sea mucho más fácil. Vale, en este momento que sean estrictos, a mí me encanta. Y de hecho es lo favorable. De hecho, fue lo que les dije que era el objetivo del ejercicios se acordar no mapas perfecto, sino reglas bien aplicadas. Esto [00:51:00] que le estoy explicando justamente ya para hacerlo más fácil. Pero de momento, así como lo hicieron de súper raja tabla, todas las líneas, eso es lo correcto. 
+
+Speaker 1 (00:51:07):
+Ok, ahora esto que le estamos platicando del contexto sirve para que cuando ya tengas mapas hechos, tu te fijes más de, cabe realmente donde comenzó, donde terminó mi impulso osea por la estructura, entonces tu limpias y después tengas mapas más simples, menos complejos, pero no incompletos. Porque esto que aquí no es claro, seguramente cuando yo baje a unre menor aquí, si me vas a dar estructuras [00:51:30] que sin problema me van a validar donde están los y los fines. Entonces, a lo que voy cuando yo soy, cuando yo me empiezo a familiarizar con esto del contexto, lo que va a pasar no es otra cosa, sino que voy a poder ser más agresivo en mis operaciones. Por eso les digo, no está mal que sean súper estrictos porque conocemos así, así de que tantito se pasa tantito, no? Y con eso trazamos nuestras líneas son super correctas. 
+
+Speaker 1 (00:51:53):
+Lo único que va a pasar como habíamos platicado es que vas a acabar siendo sin querer más conservador, porque al [00:52:00] tener estas líneas tan estrictas en friends mayores, vas a esperar a que se den los gatillos en friends mayores para que se disparen, lo cual no es malo porque vas a tener entradas con menos ruido donde tal vez te va a perjudicar, es de que vas a tener menos entradas porque entonces cuando tú tienes entradas con menos ruido, por lo general los ratios también se castigan. Y entonces, como quedamos que nosotros necesitamos al menos un rat de uno a uno para tener una operación válida, puede pasar que este frame por esperar ser tan tan estricto [00:52:30] que no está mal volver a repetir, tengas operaciones que no sean válidas porque ya sabes que ya para cuando me dio el gatillo en un día, el ratio ya no me daba el uno uno. 
+
+Speaker 1 (00:52:39):
+Mientras que si empezamos a trabajar con el contexto, a lo mejor como esta línea acaba siendo por así decirlo, mejor localizada en otro frente al término de ese frente, como yo no tengo que esperar el gatillo en día, sino en cuatro horas para cuando me da el gatillo en cuatro horas, si me bas el rat para que tenga una operación válida. Pero esa es la única diferencia. Si se comprende esto, si no lo vamos a explicar hasta [00:53:00] como sea necesario, no voy a poner dibujar así es necesario, eh? Perita y lo que sea, pero necesito que comprendan el cuál es la dinámica de la relación entre los frames. O sea pa que se entienda, yo podría empezar a gatilla con micro estructuras comprendidas por movimiento del precio en semanas mismas. No, yo podría decir, en cuanto hay un cambio de estructura mínimo, yo podía gatilla desde acá, pero para que me espero que el sean semanas cuando va a tardar más en cerrar la vela de semanas, cuando yo me puedo una vela [00:53:30] diaria que va a terminar bueno, que va a durar la séptima parte de una vela de semanas. 
+
+Speaker 1 (00:53:35):
+Entonces, para cuando termin esa vela y me del gatillo, yo puedo tener ratios mucho más amplios. Y aparte se ven mucho mejor las rupturas. No es como, por ejemplo, esta estructura que acabamos de platicar acá, pa, papá, que me voy a borrar esto, fíjense como acá, o sea, si soy estricto, es mucho más obvia para que tracemos estas líneas, vale? O sea, estas que acabamos de platicar, o sea, las de las que acabamos de trazar, perdón, las azules la [00:54:00] la hacían, okey? Y fíjense como esas estructuras sí que existen en semanas, pero aquí no son tan claras, okey? O sea, con el camino del precio, las puedes también detectar. Pero cuando tú bajas a días, es infinitamente más fácil de detectar exactamente dónde rompe las estructuras y o no. 
+
+Speaker 3 (00:54:20):
+Sí, mucho más información. 
+
+Speaker 1 (00:54:23):
+Exacto. Entonces, si nosotros, o sea, empezamos de inicio a ser súper estrictos, vamos a operar correctamente. Pero ya, por ejemplo, si yo hubiera visto todo [00:54:30] este mapa tal cual estamos ahorita atrasando, estas son las líneas, pero para mí hubiera sido más práctico hacerlo de la siguiente manera. Fíjense, pa, pa. Entonces, viendo nada más cajas y estructuras, porque aquí a primera vista, díganme si no es mucho más fácil haber hecho esto, cheque, cheque, así como va el precio. Sabes qué, pa aquí ahí? Un impulso, impulso, impulso y e impulso. Digan si no parecen novias [00:55:00] por las estructuras del precio ahorita como van, o sea, por qué? Porque miren, si yo soy muy estricto aquí, se rompe. Y aquí hay un impulso realmente, pero cuando tú lo comparas con el tamaño de las cajas totales, o sea, fíjate que pareciera que el mapa es mucho más obvio comportándose así no como que aquí acabó un impulso, acabó un impulso, acabó un impulso y acabó un impulso y por lo tanto, cuántas líneas tendría. Entonces, con base en esto en este mapa, pasaría estar así nada [00:55:30] más a ver si nada más. Ah, ésta como acabaría aquí y acá no, entonces no tendría esta, ésta de acá 
+
+Speaker 1 (00:55:38):
+No existiría porque esta estaría aquí. Ésta de acá, si existiría, se queda así, tal cual o o se cuatro. Y esta si va y entonces como esta se acaba, esta sí va y estacada aquí también va. Pero inclusive yo que hubiera hecho esto en vez de poner dos pa pam. [00:56:00] Y entonces esta tampoco que estaría entonces nuestro mapa pas dría a verse así. Sí que sí. Y yo ahorita estaría en espera porque la caja seguiría estando de acá hasta acá. Si no más o menos. Claro, 
+
+Speaker 3 (00:56:21):
+Si es que ya 
+
+Speaker 1 (00:56:23):
+Sí. Ahora vamos a poner pausa. Esto es hablando de contexto, pero esto ya, digamos, hablando del contexto, ya con más práctica y demás, [00:56:30] se los quería comentar porque vamos a ocupar este recurso sobre todo en momentos donde el precio se ponga difícil como en cuatro horas, okey? O sea, es algo que vamos a empezar a implementar porque sabes, si soy muy estricto aquí, tengo miles de líneas. Si no se puede trabajar, entonces hago más bien uso del contexto. Veo realmente como está el comportamiento. Y con eso voy a limpiar muchísimo mi mapa. Y entonces voy a establecer una zona más amplia. Y mientras no salga de esa zona, no, pero qué es lo que seguramente va a pasar en cuatro horas? Esos apenas lo vimos hoy, [00:57:00] pero de memento, las tareas así como las tenían. Esto es lo correcto porque ahorita yo, lo que les dije es que quiero la excelente aplicación de las reglas, lo que ahorita les acabo de explicar. Es más que nada para ahorita que bajemos de frame ver cómo lo vamos a a implementar justo en momentos donde haya mucho ruido. Sí que sí. 
+
+Speaker 3 (00:57:20):
+Okey, va. Sí. Entonces, 
+
+Speaker 1 (00:57:22):
+Hasta c estaría nuestro mapa tal cuál? Como ustedes lo hicieron? Esto sería, digamos que estrictamente lo correcto. Vale, qué? Cómo [00:57:30] ven? Coincide con muchas zonas, sólo que podrías, digamos que tú trabajarla más fácilmente. Si, si estuviera más limpio. Pero es correcto. Pues vamos a seguir. Cuál es nuestro último pivote? Entonces este de aquí, verdad? 
+
+Speaker 9 (00:57:42):
+Sí, 
+
+Speaker 1 (00:57:43):
+Como es el último pivote desde ahí vamos a bajar a cuatro horas y cha chacha vamos a seguir. Bueno, primero que nada, yo creo que si es válido aquí, yo les preguntaría cómo lo tomamos ruptura o reacción ese de aquí? 
+
+Speaker 3 (00:57:59):
+Oh, como [00:58:00] mm-hmm 
+
+Speaker 1 (00:58:02):
+Reacción. No. Entonces, para mí, en vez de tener dos líneas, sí, dejo esta. Sí, la dejo, pero me es más fácil tener esta zona así. Vale, entonces aquí tenemos cuántos? Uno, dos, porque aquí reaccionó, pero acá arriba, no. Entonces tenemos uno, dos, tres, esta se va esta qué otra se va? Tenemos entonces uno, dos, esta no se va uno no se va. Ahora tenemos esta que tiene uno, [00:58:30] dos. No se va las nis que tiene. Está arriba. Uno, dos. No se va. Okey. Hasta ahí estamos completos. Entonces nuestro último pivote es este aquí se confirmo. Eso es un pivote. Recuerden que oye, pero la línea va hasta acá. No, no, no, aquí está el pivote. Entonces, desde aquí, vamos a empezar con cuatro horas. Entonces, en cuatro horas, empezamos a hacer lo mismo. Entonces sube, baja, sube que ahí mismo. El check sube, baja, [00:59:00] sube, vamos a ver, sube, baja, sube esto. Nada lo frena aquí. Aquí es donde les voy a hacer la pregunta. Miren, sé quese, por ejemplo, en este caso, si apenas estuvieran pasando las cosas, yo tendría que ser estricto aquí porque miren, aquí está el rango de la vela verde. No? 
+
+Speaker 1 (00:59:20):
+Ahí. Mm-hmm. Yo lo comparo con la roja. Ahí está la roja. Entonces imagínese que está verde. Hubiera hecho la mechazo el mechazo hasta acá abajo. Vale. [00:59:30] O sea, por debajo de la roja. Entonces yo, como tendría que haber visto el movimiento en el memento, si era muy estricto, era como que el precio sube acá. Y entonces la vela verde, si hubiera frenado aquí adentro, pero abajo de la roja, hubiera quedado aquí. El check no sub sí, que sí. Se se entiende. De acuerdo. 
+
+Speaker 3 (00:59:49):
+Sí. 
+
+Speaker 1 (00:59:50):
+O sea, es como si, imagine, pues, pa, que sea esto. Ay, no, esa no es, ah, dónde está el de mi línea? Vamos a poner lo más gráfico. Pa, que pa, qué [01:00:00] se entienda? Honta línea de tendencia. Es como si tuviera esta la mecha ahí. Vale. Pues como la mecha cerró ahí y el rango de la roja va de acá para acá antes igual, no. Pues a por todo, verdad aportó. Y entonces está verde, lo frena. O sea que aquí pam, pam, y aquí estaría mi che, vale, si esto apenas estuviera sucediendo, vale. Pero ya conforme pasa más tiempo, por ejemplo, ahorita que ya vemos la vela, ahora [01:00:30] yo los voy a preguntar, qué creen que sea mejor si estuviera pasado que lo hubiera tomado realmente? Como que ahí fue el check o más bien, aportó tan poquito que el mejor lo práctico es fusionarlos. Y entonces al fusionarlos, es como si esto fuera una extensión de esta misma al ser tan poquito. Pero esto es para que yo tome un retroceso más claro. Tendría que ver un ro, un un rango por debajo de esta que no me está aportando esta. Vale, chica chi. 
+
+Speaker 3 (01:00:58):
+Mm-hmm. 
+
+Speaker 1 (01:00:59):
+Entonces, [01:01:00] viéndolo así, yo no te diría ningún checa ahí. Solo estaría sumando poquito más al rango. Pero sí, se entiende la diferencia. O sea, una cosa, si yo estoy diciendo súper estricto ni modo carnal, como decimos acá en México, no acá, pa aportó. Y si esta que aportó es rota en contra, se frena ahí la caja punto, si es la información más reciente. Pero si ya paso más tiempo, como es este caso que estamos viendo acá? Pues yo digo, oye, realmente esto aporta, pues prac, sí, pero prácticamente [01:01:30] nada no. O sea, este sigue siendo como que mi rango dominante, por qué? Porque si yo hago esto, es como, miren camino del precio, abre. Estoy dibujando desde esta verde. Vale, esta verde acá. Ah, esa no es abre, baja, sube y cierra. Esa es que adentro no me importan porque son ruido. Pero la roja, fíjense, ahí es donde hubiera estado, abre máximo, pam y listo. Notas como si después viene [01:02:00] el precio aquí, cierra acá arriba, luego abre la verde. Y es como si hubiera bajado esta y luego subido. Yo hubiera dicho pues ahí hay frenó mi caja claramente. O sea, sí, siendo muy estricto. Sí lo hizo. Pero si posterior a esto, veo que el precio continúa. Entonces realmente digo oye, sí, sí, sí, aquí acabó un impulso. Y aquí hizo otro y después continuó. 
+
+Speaker 3 (01:02:21):
+O sea, si 
+
+Speaker 1 (01:02:21):
+Estuviéramos hablando de impulsos, ustedes, qué serían? Qué creen que sea más práctico? 
+
+Speaker 3 (01:02:27):
+Sobre todo? Bien, así pues, sí, [01:02:30] no, porque, 
+
+Speaker 4 (01:02:34):
+Pero la mi pregunta es, eh, entiendo la simplificación. O sea, extender la caja y que al final no tengas el che ahí, que siga el movimiento hacia arriba. Mm-hmm. Como todo uno, pero al mismo simos, por ejemplo, estaría superando en en cuatro horas, ponerle con la con la técnica, la estrategia, esa básica que dijiste ni bien rompe la caja. Vos ya entra por debajo el check, [01:03:00] esto por debajo del check. Si vos mi casa así, esa operación no quedaría válida porque no estarías tomando esa ruptura. Y ese che 
+
+Speaker 1 (01:03:09):
+No. Sí, por te digo que ahí vue a repetir es que por eso estos digamos para formación del mapa, pero no, osea, tú no trabajas con contexto en el mero momento, ok? O sea, tú, cuando apenas están sucediendo las cosas, tu no tienes que aplicar esto de que oye, a lo mejor no rompe no de que aquí tengo baja y aquí so esto y tú digas es que a lo mejor [01:03:30] no rompe y se retrocede de eso ya para después. Eso ya con el contexto, cuando tienes más información para formular tu mapa tú en el momento, cuando 
+
+Speaker 4 (01:03:37):
+Las cosas 
+
+Speaker 1 (01:03:37):
+Tienes que ser súper estricto esfuerzo, les decía que a pesar de que rompa tantito tantito tantito en este momento, tu no tienes más información. Entonces tu tienes que trabajar con la información que tienes. Y si en ese momento ya se cumplió la estructura, tan tan se acabó entrada esto tolos por arriba y listo ya esa posterior ya cuando haces nuevamente tu mapa. Y de hecho esto es una razón por la cual a nosotros nos gusta, eh, [01:04:00] volver a hacer el mapa. O sea, pues les decía que cada mes lo eliminen, porque cuando lo volvemos a crear, o sea, cuando lo volvemos a ver de cero ya las últimas cosas que habíamos hecho con un con con una estructura muy estricta y para ese memento la volvemos a ver ya con un contexto completo. Y ya podemos decir, ah, no, esto no fue una ruptura de check, no, sino fue un reo y se van limpiando nuestros mapas, 
+
+Speaker 3 (01:04:24):
+Chica. Sí, sí, sería básicamente, sería que la simplificación se hace cuando ya es [01:04:30] historial cuando ya ya ya el movimiento pasó 
+
+Speaker 1 (01:04:32):
+Exactamente. Sí, osea que digamos que si yo divido mi mapa en zonas, es como que a ver este es, vamos a verlo en semana hasta que se entienda mejor. Es como si yo pensase a ver dónde tengo que aplicar lo del lo estricto, dónde no, aquí tendría que ser súper estricto porque es lo más reciente del mapa. Todo esto y de acá para el pasado, ya puedo aplicar contexto. 
+
+Speaker 3 (01:04:55):
+Claro. Sí, sí, ya son opera, ser prácticamente ser, [01:05:00] estoy del último pivote. 
+
+Speaker 1 (01:05:02):
+Exactamente más, menos. Exacto. O sea, digamos que del último pivote para adelante tiene es más, yo te diría que del último pivote confirmado. O sea, si no. Pues, si tal cual, no, porque si que acabe el pivote yo desde acá tengo que ver cómo va. Digamos que con un contexto más estricto, o sea, desde aquí en adelante y de acá del último pivota, si atrás ya puedo limpiar mi mapa de tal manera que con eso voy [01:05:30] a simplificar muchísimo. Y zonas que digamos que no me quedan tan claras en este mapa, se van a ir de tal manera que tenga mucho más probabilidad de reacción en las zonas que sí son importantes porque hago esto porque en el memento recuerdan que las estructuras se van validando primero en friends menores porque obviamente, en lo que cierra una vela de semanas acá, velas de una hora, por ejemplo, ya pasaron un montón. 
+
+Speaker 1 (01:05:54):
+Y para ese memento ya se me validaron un montón de estructuras, por lo que si yo soy muy estricto, puedo [01:06:00] acabar trabajando en FR, eh? Digamos que vuelvo a repetir estructuras que son válidas, pero en un fre en el que no son ideales. Okey, entonces yo prefiero mejor limpiar mi mapa para ese punto y tenerlas donde si son obvia que toquen porque sino no qué va a acabar pasando? Vuelvo a repetir, no está mal, pero vas a tener líneas de más y estas líneas, lo que van a hacer es que de repente van a estorbar tus ratios. Recuerden que nosotros tenemos una dinámica, que es que sospechamos [01:06:30] que cuando el precio rebote en una línea, potencialmente podría llegar hasta el otro lado de la línea, vale? Y así es como medimos el rate potencial de una operación. Pero qué pasa si nosotros por no depurar? 
+
+Speaker 1 (01:06:42):
+Acabamos teniendo montón de líneas en el interno. Entonces, por ejemplo, una operación que claramente era válida por tener líneas que a lo mejor si va a reaccionar el precio, pero no lo van a forzar realmente a frenar porque no son tan importantes en este frame acaben dándonos un ratio negativo y por lo tanto, no entremos en operaciones [01:07:00] que de otra manera hubieran sido muy buenas. Sí que sí o no, o más o menos. Miren ante la duda, siempre recuerdan esto ante la duda, las reglas ose. Si yo tengo duda de que oye, le tengo que o no hacer caso al contexto acá, si tienes duda, porque no sea o sea tú por la estructura, no veas que es obvio, o sea, lo quiso después. El precio es mejor que las elimines. Digo que que seas estricto, perdón, estricto, estricto, estricto, vale. Y acá ca, ca caca, osea, ya cuando si las tienes, claro, elimina las porque, por ejemplo, aquí ya lo vimos. No sea líneas que son obvias. Pues [01:07:30] tenemos ahora sí que si somos super estrictos, pivote, pivote, pivote, pivote, pivote, pivote, no. Bueno, este no acabó haciendo falla aquí pivote. Vale. Pero ya cuando lo vemos en movimientos realmente que pareciera que aquí tengo un montón de impulsos o más bien, tengo nada más pivote, pivote, pivote, pivote. O sea, pareciera que estos de acá acá van siendo muy pequeños impulsos dentro de una estructura más grande, no? 
+
+Speaker 3 (01:08:00):
+[01:08:00] Sí, sí, sí. El exceso de información también nos va a crear ruido. 
+
+Speaker 1 (01:08:05):
+Eso mero somero. Pero vuelvo a repetir a este punto del ejercicio. Prefiero ahorita eso, porque ahorita lo que necesito es que apliquen perfectamente las reglas. Ahora sí, seguimos, seguimos, seguimos, seguimos. Voy procurando pasarme tanto más. Pero pa que veamos sobre por todo la parte de del conflicto, no? Entonces, por ejemplo, aquí voy a aplicar un poquito malo del contexto para que sea, digamos que voy a tomar los movimientos obvios [01:08:30] ejemplo yo de movimientos obvios. Veo que por acá hubo una subida bajada aquí. No lo freno, sino hasta acá, pam, 
+
+Speaker 9 (01:08:39):
+Pam, 
+
+Speaker 1 (01:08:40):
+Acá sé que hizo la bajada, pero igual por contexto, me es más obvio verlo. Todo es más, ni siquiera por ahí que la aquí que da 
+
+Speaker 1 (01:08:51):
+Bajada. Y esta subida a pesar de aquí, rompió fíjense que yo, cuando el contexto vio que no lo logró, ya vieron, o sea, como que intentó romper, pero se rechazó. [01:09:00] Pues, para mí, más obvio verlo así igual. Miren esta misma parte. Le estoy viendo por contexto porque chequen si soy súper, súper, súper estricto. Pues yo diría que este así como que se frenó tantito, no la aportó. Okey. Entonces, desde aquí, podría frenar mi caja de una manera anticipada ahorita. De todas maneras se va a frenar porque acaba rompiendo hasta acá. Pero miren lo que quiero que se entiendes esto justamente. Vean si yo no por el rango, esta vela llega hasta acá. [01:09:30] Esta vela roja lo frena. Pues no, verdad? Porque el rango sigue estando más arriba que pues está verde, suma, pero bien poquito. Por lo tanto, sumaría la caja y esta así. Luego luego se frena aquí. Entonces, en esta verde, yo voy a frenado la caja, okey? Pero ahorita, ya que le estoy viendo por contexto, realmente qué digo a ver este rango aportado hasta acá o más bien, aportó tantito y yo para que la frena tiene que romper mejor, más claro. Hasta acá abajo. Pues aquí no. Entonces, para este punto, [01:10:00] digamos, es más fácil para mí visualmente decir bueno, aquí ya se frenó la caja. Listo aquí ya sé que si no hay mayor duda de que va a romper, incluso el check lo rompe. Yo les diría ahorita el check ya está roto 
+
+Speaker 9 (01:10:10):
+Hasta 
+
+Speaker 1 (01:10:11):
+Este punto. Sí. O sea que desde que lo rompa acá, tendría que buscar otra vez estructuras. Entonces, vamos a ver cuántas líneas tenía que haber trazado en este memento o hasta ahorita ninguna, no, esas es hasta que rompe este check donde lo rompe, lo [01:10:30] rompe aquí. Entonces de aquí cuáles entonces, el punto más alto de mi impulso. Acá vamos de nuevo con el ejercicio. Entonces, precio comienza trabajando, va bajando, bajando, bajando, aquí, pam, igual. Miren aquí por contexto. Me es más rápido hacerlo hasta acá porque soy estricto. Fíjense lo que veo acá, pa, pa, pa y retrocede. No, pero cuando lo veos igual, sabes que aquí lo más obvio, [01:11:00] lo más claro. Lo más limpio. Aunque quiero que sean estrictos ahorita, eh? Pero bueno, chan chan 
+
+Speaker 9 (01:11:05):
+Chan 
+
+Speaker 1 (01:11:06):
+Chan aquí lo rompe. Le rompe hasta acá o saqué directamente tra. Fíjense por contexto. Ven que tan rápido puedo ir trazando el mapa? 
+
+Speaker 1 (01:11:22):
+Por qué vas trabajando con las cajas más obvias? Okey, pero yo quiero, quiero haga estricto, vale, estricto, estricto, estricto. Entonces, vamos [01:11:30] a ser estricto ahorita esto del contexto, lo vamos a ocupar, sobre todo cuando tengamos zonas donde oye, es que fíjate que rompe para arriba y luego luego rompe para abajo y otra vez rompe para arriba. Tú sabes qué contexto, porque tú estuves la caja más obvia en un movimiento mayor. Y mientras no salga de esa caja, te olvidas. Es más. Yo creo que ya hasta sé donde aquí estoy empezando a ver dónde tuvieron el problemilla, creo yogo bajando, bajando, bajando, bajando, pam, pam, pam, okey. Luego sube. [01:12:00] Okey, esto es una falla. Esta se concreta desde aquí. Pues aquí quedaría mi che otra vez. Frena la caja. Todo lo que pasa en el inter de esto es ruido. No me importa, no me importa. Pues nada que hacer rompe aquí la caja. Pues, cuál es el punto más alejado entre estos dos? Este justamente anos por acá otra vez, ahí se frena aquí la rompe. Cuál es el punto más alejado? Es que por eso me gusta del punto más alejado. Siento que es más fácil de [01:12:30] romper. Digo de cumplir porque igual aquí se frena. Aquí está el che aquí, donde tiene que romper aquí, lo rompe entre el mínimo por romper y el mínimo donde lo rompe. Cuál es el punto más alejado? Este entonces el movimiento va de aquí, 
+
+Speaker 1 (01:12:47):
+Por acá. Y dónde lo rompe aquí seguimos mínimo por romper. Aquí se frena. La caja no se ha frenado, porque ese es el rango de la vela verde. Ya vieron de la vela roja. Okey. Sí. [01:13:00] Entonces aquí un retroceso. No se retroceda hasta acá. Aquí se frena la caja. Aquí está el check mínimo por romper mínimo roto punto más alejado. Este donde lo rompe aquí, aquí. La caja no se ha frenado, eh? Sigue por acá. Sigue por acá. Rango de la vela roja. Llega hasta acá. Aquí se frena mi mi caja. Dónde está mi check acá mínimo por romper aquí 
+
+Speaker 1 (01:13:30):
+[01:13:30] Ha roto alguno de los dos. Aquí está el check. Aquí se rompe el check. Ya en el memento. Tengo que ser estricto. Entonces, como sigue estricto, ya se rompe el check. Tengo que detectar si tengo un impulso. Pues vamos a ver mismo aquí se mueve dónde se frena la caja aquí, pa, pa, pa, siendo estrictos aquí se frena la caja. Pero otra vez, miren si es por contexto, miren aquí, me voy a acercar para que ve cómo me facilita eso el contexto, las decisiones porque vean aquí mi máximo desta me da en [01:14:00] 192 cerrados. Esta me da 100, o sea que si soy muy estricto, hay yo tendría un check, verdad? Porque sería esta al ser más alta, abajo, frena y luego sube. Pero ahora, por contexto, les pregunto realmente esto rompió el rango o más bien, fue a a sumarse con este rango 
+
+Speaker 3 (01:14:24):
+Para sumarse al final. 
+
+Speaker 1 (01:14:26):
+Entonces, si yo tengo aquí mi rango, pa, pa, y luego lo comparo [01:14:30] con el otro, pues realmente aporto mínimo, no? Entonces, para ahora sí que para una estructura válida, este hubiera sido un lugar donde se enfrene la caja. 
+
+Speaker 3 (01:14:42):
+Sí, no te le le falta, 
+
+Speaker 1 (01:14:45):
+No se hubiera roto, verdad? Es hasta esta donde va el rango y este lo frena, pero yo no tengo un impulso roto. O sea, es la diferencia porque soy muy estricto. Miren lo que hubiera pasado aquí era su vida bajada porque aquí [01:15:00] se hubiera frenado. De hecho, este no hubiera quedado aquí. Hubiera quedado aquí, no máximo, retrocede y sube. Rompe el check desde que se rompe el che. Bueno, aquí hubiera tenido una falla. Pero imaginen por un memento, solo imaginen que esta mech hubiera llegado por acá ahí donde es el puntito. Pues hubiera hecho esto. Entonces, qué pasa si hubiera hecho eso yo por ser estrictos, tendría que haber dicho baja, sube y baja. Ya tendría uno y dos pivotes que acabarán siendo [01:15:30] a fin de cuentas algo innecesario. Vale, que vuelvo a repetir. Si tienes duda, es mejor que seas estricto, pero ya viendo esto de que realmente aporta y no lo sube. Entonces, más bien, esto, no tengo un check, sino que el movimiento va por acá. Es continuo, no continuo. Porque al yo tomar esto más como una añadidura de la anterior, no tengo un retroceso que lo frene aquí, sino es hasta que sube y retrocede que yo tengo un máximo por romper un máximo donde lo rompe. Y entonces el punto, vamos a lo mismo. Seguimos con el ejercicio, [01:16:00] sería precio 
+
+Speaker 3 (01:16:02):
+Pa, pa 
+
+Speaker 1 (01:16:04):
+Máximo, donde lo rompe aquí, lo rompe pa, okey, igual, fíjense las estructuras. Yo hubiera hecho lo siguiente porque vean la diferencia entre estos dos. El punto más alejado es este no? Y hubiera quedado este acá luego máximo por romper máximo donde lo rompe aquí. Esto es si apenas si estuviera pasando ya con información, yo hubiera hecho la pregunta a ver este máximo realmente lo rompió. Fue a rechazar [01:16:30] el máximo y, o sea, fue, fue un rechazo más que una ruptura de esta mecha de aquí. 
+
+Speaker 3 (01:16:36):
+Sí. Y casi que aplicaría lo que dices, no que le aporta, pero ya viéndolo en en en mayor es poquito. 
+
+Speaker 1 (01:16:45):
+Exacto. Entonces, ya más adelante. Y no incluso podría optar porque sabes que realmente no lo rompió acá, sino lo rompió acá. Entonces, mi check, en lugar de haber quedado por un memento aquí y luego acá, yo digo no, este es el máximo por romper máximo donde lo rompe el punto más alejado es acá. O sea que realmente este cheque de [01:17:00] acá no hubiera quedado, 
+
+Speaker 1 (01:17:03):
+Vale. Y por lo tanto, yo aquí no hubiera tenido un impulso porque hubiera quedado dentro de la zona de reesto vale, te entiende ya no, no, sí, sí. Pero ahorita estamos siendo muy estrictos. Entonces, ahorita sí, lo vamos a atrasar. Vale, entonces, de hecho hubiera quedado aquí. Como que sube, baja, sube, falla entre estos dos aquí sube, baja, sube aquí. Se que rompe el check. Por lo [01:17:30] tanto, me toca hacer otra vez el trabajo desde aquí. Vamos a empezar con un nuevo impulso. Entonces baja, sube, ta, ta, ta, ta, ta, ta, ta, ta, ta, ta, ta, ta, sube, sube, pam. Aquí acaba el siguiente. Vámonos al siguiente, que es pa, pa, pa, pa, sube, baja. Sube [01:18:00] igual, siendo muy estrictos aquí hubiera quedado mi check, verdad? Porque a ver máximo de este queda en 201 200. A ver, vamos a ver 200 200 ab mal. Perdón, 200. Y aquí es 200 ahno aquí se hubiera quedado aquí. Hay problema. Vale, máximo por romper aquí. Cuál es el punto más alejado? Este 
+
+Speaker 1 (01:18:28):
+Sigue subiendo, subiendo, subiendo, subiendo. [01:18:30] Aquí se frena aquí. Lo rompe. Punto más alejado. Este pa aquí está mi che. Che roto otra vez punto más alejado. Ahora sí que donde termina va bajando. Este es el mínimo por romper mínimo donde lo rompe punto más alejado este otra vez. Mire lo mismo acá acá. Si hubiera sido por muy, muy, muy estricto, dónde hubiera quedado el che aquí? No. Porque mire, sumo tan poquito que esta verde hubiera quedado acá, acá y acá. Vale, sí. Y ahorita [01:19:00] lo vamos a dejar así porque somos muy estrictos, pero ya cuando lo habíamos hizo por contexto, hubiéramos visto realmente el movimiento así no. Entonces, en lugar de tener un check aquí, lo hubiéramos tenido acá, pero ahorita estrictos hecho. Pues aquí rompe che y continúa otra vez, pa donde lo rompe acá punto más alejado aquí. Punto más alejado acá. Punto más alejado. Acá igual siendo estrictos [01:19:30] aquí quedaría ya en contexto. Hubiera sido hasta acá, verdad? Que bueno, sí, aquí no por no hubo mucha diferencia. Pam. Pam, pam rompe el check y ahorita estricto, estrictos, o sea, para que lo hagan tal cual, como hubiera los ejercicios. Entonces bah sube mínimo que da todo contenido. No pasa nada, nada, nada, nada mínimo por romper mínimo donde lo rompe el punto más alejado es aquí. Pan mínimo por romper aquí. Rompió [01:20:00] un check. 
+
+Speaker 1 (01:20:01):
+Vale. Siendo estrictos al romper el check, yo tendría que ver mínimo y otra vez mínimo, siendo muy estrictos, incluso que hubiera tenido un montón de aquí es donde les dio lata, verdad? 
+
+Speaker 3 (01:20:17):
+Sí, 
+
+Speaker 1 (01:20:19):
+Sí, porque siendo muy estrictos, miren lo que pasa. Y ahorita van a ver cómo con el contexto se facilita porque miren igual, miren, papa. Entonces este suba baja, sube [01:20:30] aquí, acaba bajar, tantito, sube, rompe, falla después cuando termina y otra vez, sigue subiendo, sube, sube, sube, sube, frena, sube, frena, sub hasta acá. Y baja a ver, visto de esta manera. Chan chan chan está cañón? No, porque aquí rompe el cheque. Y entonces por a [01:21:00] aquí voy a tu manera, este tantito acá arriba. Bueno, pero fíjense qué fácil es. A ver, visto así tendría yo pivota aquí, pivote acá pivote acá, no 
+
+Speaker 3 (01:21:11):
+A, 
+
+Speaker 1 (01:21:13):
+Pero ahora por contexto, fíes antes de hacer todo esto, porque ya tenía el mapa, este check lo rompió o lo reesto 
+
+Speaker 3 (01:21:25):
+Imp. Parece que lo retest. 
+
+Speaker 1 (01:21:27):
+Lo reesto? No, pero inclusive fíjense, voy a quitar [01:21:30] tantito este. Y ahora vamos a aplicar eso que les dije lo de suma o no suma a esta parte para ver cómo se hubiera comportado. Vale, entonces viene la estructura. Vamos a hablar. Fíjense del rango de esta verde por el rango de la roja. El rango de la roja suma. Pero si, pero suma lo suficiente como para haberlo independientemente de ese mismo, o creen que hubiera sido mejor sumarlo al a la anterior. Ahí acaba la verde. 
+
+Speaker 3 (01:21:59):
+Mmm. [01:22:00] Sí, se suma. Yo creo, no. Pues 
+
+Speaker 1 (01:22:03):
+No se suma. Y en dado casos y suma, entonces esta verde frenó la caja. 
+
+Speaker 3 (01:22:10):
+No? 
+
+Speaker 1 (01:22:12):
+Pues más bien se iría así. El rango no rango, rango, rango para que se entienda, vamos a ir creciendo la caja de los rangos. Rango, rango, rango. Viene caja roja, su mal rango. Y otra vez aquí siendo muy estrictos. La verde frenu rango, no. 
+
+Speaker 3 (01:22:30):
+[01:22:30] Ah, ah, sí, por poquito. 
+
+Speaker 1 (01:22:35):
+Ahora mi pregunta es ya viéndolo en el memento, vuelvo a repetir si apenas si estuviera pasando, lo lo rompió y tan tan listo cumplió. Pero ahora en el contexto, yo te pregunto frenó o testeó 
+
+Speaker 3 (01:22:48):
+Testeo, 
+
+Speaker 1 (01:22:49):
+O sea, vean, vean el rango de la roja. Se ve que haya roto el rango de la roja o más bien se estuvo frenando ahí mismo. 
+
+Speaker 3 (01:22:57):
+No, ahí mismo se frenó a un poquito más abajo. 
+
+Speaker 1 (01:22:59):
+Queda [01:23:00] por ahí, no sea pero realmente ni se ve como que rompe no, sino que queda contenida. Entonces, y yo lo veo como tal ya cuando tengo información del precio, vuelvo a repetir esto, ya lo puedes hacer cuando ya tienes el mapa antes, no porque antes que tal si, si rompía y se iba tu tienes que estar preparado para reaccionar en el momento. Pero ahorita, aquí tienes información. Pues sabes que como que aquí no rompió más. Bien, entonces no tengo una razón para decir que se frenó mi caja, verdad? Sino que esto continúa sumando hasta que llegamos a la verde aquí roja igual la roja, la freno ahí o [01:23:30] la sumo a la verde. Esa es la verde. 
+
+Speaker 3 (01:23:35):
+Sumas a la verde. 
+
+Speaker 1 (01:23:37):
+Y entonces esta verde frena a la caja. 
+
+Speaker 3 (01:23:41):
+Ah, sí. No 
+
+Speaker 1 (01:23:44):
+Es hasta acá donde dices no. Pues aquí si no hay duda, no, porque si nada más la voy sumando. Y digamos que incluso yo sumo la roja. La última aquí, si no hay duda que la roja frena la caja, no? 
+
+Speaker 3 (01:23:54):
+Sí, claro. 
+
+Speaker 1 (01:23:55):
+Pero fíjense como pata de que teníamos un mapa del precio que se veía [01:24:00] así porque sí, lo teníamos tan de acuerdo. 
+
+Speaker 3 (01:24:11):
+Sí, 
+
+Speaker 1 (01:24:13):
+Te voy a poner aquí arribita tantito. Sí, eso y vos lo repeti eso está bien, eh? Esto está bien. Pero a fines prácticos más fácil ver esto rompió no rompió, sino más bien, esto queda. Añadió tan poquito que realmente yo sigo con este rango válido. Pa pa suma aquí [01:24:30] igual rompió, reaccionó, no. Pues se quedó ahí mismo. Realmente no frenado es hasta acá donde lo frena. Entonces siguen aquí máximo por romper máximo donde lo rompe punto más alejado acá y aquí quedaría así nuestro mapa del precio mucho más fácil. No? 
+
+Speaker 3 (01:24:47):
+Mm, sí, sí. La lectura más fácil a la larga 
+
+Speaker 2 (01:24:51):
+Es ahí esto me aplicar la la la regla de la caja. Porque si tú encierras esa, esa vela en la caja, esa [01:25:00] caja se come todas esas cajitas anteriores 
+
+Speaker 1 (01:25:05):
+Andal dicho lobo, decir perfecto. Porque a fin de cuenta, lo que platicamos, esto es fractal, no? Entonces, si mi cajita es como que a ver aquí va todo mi rango de la caja pa pa y esta suma pa, pa, pa, pero suma tan poquito que tú la caja no ha roto el check, por así decirlo, no el check de la vela. Entonces, realmente cuando ves esto, no es como que información muy vital para el mapa del precio aquí viene y suma. Y esta digamos que pasa a hacer la nueva caja, pero como [01:25:30] les he dicho, las zonas, o sea de las cajas, son zonas, no líneas. Entonces, bueno, cuando soy súper estricto que apenas está pasando para mí con que rompa un centavo, listo, ya la rompió. Pero ya cuando lo veo el contexto, yo puedo preguntarme, a ver si estas son mis zonas. Realmente esta zona fue rota o fue reaccionada más bien parece ser reaccionada no sea que yo más bien vería como que en vez de romperla, yo la ampliaría. Y sabes como, veo que está rebotando ahí, mejor la voy ajustar y hasta que salga de ahí, no me importa, vale, 
+
+Speaker 1 (01:26:00):
+[01:26:00] Ya sale de ahí. Listo. Esto es mi nuevo rango. Cuál el rango este y otra vez cuando apenas va pasando ya listo, la roja rompió. Pero ya que tengo más información, digo realmente como que aportó al rango, no? Entonces esto queda dentro del rango, la verde queda dentro del rango. Entonces, ya viendo así con la cajita que realmente están, están reaccionando la misma zona. Vean, esta es la zona de la verde. Entonces estas dos rompieron el rango o más bien están intentando y se quedaron ahí toradas 
+
+Speaker 3 (01:26:29):
+Quedaron ahí 
+
+Speaker 1 (01:26:30):
+[01:26:30] Somero. De hecho, hasta si yo bajase de frame hasta pudo ver cómo está el el intento, pero no, no le están logrando ya. Bien. 
+
+Speaker 3 (01:26:43):
+Sí, casi como que se rechaza. 
+
+Speaker 1 (01:26:46):
+Ajá. Entonces, ay, ya ya quite todo el resto. Bueno, entonces, entonces, entonces, si yo lo veo así, más limpio, vuelvo a repetir, esto es ya cuando tengo el mapa del precio completo antes de eso, no puedo, vale, pero ya cuando lo tengo, si puedo [01:27:00] hacer estas preguntas que no puedo cuando apenas están sucediendo las cosas. Pues sabes que realmente este retroceso basta hasta acá, osea, en lugar de verlo como hay, hemos platicado de inicio. Es más fácil para mí diciendo, pues sabes que este movimiento continúa, retrocede, continúa, retrocede, continúa, retrocede hasta acá. Ya con eso es mucho más fácil trabajar en el mapa, no? Entonces ahora sí, vamos a ver pa. Papá, siendo muy estrictos aquí tiene una ruptura [01:27:30] de che. Okey. Entonces, en su preciso memento, eso, yo, lo que como una ruptura y yo tendría que haber trazado sí. O si este mapa, okey, o sea, esta línea aquí viva tan tan. Pero ahora que yo ya tengo más información, yo les voy a preguntar, este check realmente se rompió o más bien, fue un rechazo, 
+
+Speaker 3 (01:27:49):
+Rechazo. 
+
+Speaker 1 (01:27:50):
+Es este check el que estamos hablando? Sí. Entonces sí, sí, sí. Ya viéndolo haciendo en el mapa completo. Ni siquiera tendría que haber hecho esto 
+
+Speaker 9 (01:27:55):
+Sino 
+
+Speaker 1 (01:27:57):
+Simplemente era como que una corrección en la que sé que va a acabar haciendo una [01:28:00] falla. Pues como falla, me es más práctico directamente decir que el precio hizo esto 
+
+Speaker 9 (01:28:08):
+Chiqui 
+
+Speaker 1 (01:28:09):
+Sí, 
+
+Speaker 3 (01:28:11):
+Claro, claro. 
+
+Speaker 1 (01:28:13):
+Y ya con eso es mucho más fácil de simplificar, inclusive esta yo lo pude haber tomado como una falla, pero digamos que por la mecha que rompió tanto, vamos a ver cómo iba el precio. No? Entonces, como este es el mínimo, vamos a ver cómo iba nuestra estructura desde aquí con mínimos. Digo, con con los impulsos, esto empieza [01:28:30] el impulso. Como que aquí empezase aquí, frena aquí es el punto más alto. Y miren igual en su memento. Ahí tenía un pivote, no otra vez va bajando. Pam, pam, pam, pam, pam, ahí sería, según yo me impulso. No? Y eso estaría correcto. Si yo quisiera trazar todo esto ahorita no pivote pivote, pero después yo me podría hacer la pregunta. Realmente ese fue una estructura [01:29:00] o más bien, intentó ir a romper esto y fue rechazado. 
+
+Speaker 3 (01:29:05):
+Fue rechazado. 
+
+Speaker 1 (01:29:07):
+Entonces, cuando yo lo vea así, realmente veo que la intención del precio queda más de este estilo, no? Sí, sí, me explicó. O sea, como que el movimiento realmente solo está haciendo esto. Y entonces, en lugar tener que estar peleando por todo esto más bien, me importa lo que sucede hasta acá. [01:29:30] Sí que sí. 
+
+Speaker 3 (01:29:34):
+Sí. Y y ahí, por ejemplo, no, no se podría ver como que todas esas del medio que eran englobadas en la en la roja en la del mechazo 
+
+Speaker 1 (01:29:42):
+Exacto, también. O sea, además, o sea, yo lo digo, porque si hubiera tomado así súper estricto, yo hubiera dicho que un check y me hubiera tocado ver todas estos movimientos que de hecho vuelvo a repetir nuestra mal. O sea, hoy hoy hoy, lo que quiero que vean es de que su ejercicio estuvo bien más bien sin querer, creo [01:30:00] que lo explica al revés. Ay. Porque expliqué la solución antes de revisarlo completo. Entonces vamos a ver lo completo. Les parece o cómo andamos? O sea, es que esta es la solución. O sea, porque fíjense que justamente platicando de contexto ya ven que así no está tan difícil trazar nuestro mapa porque entonces, a ver cómo iría a nuestro mapa hasta ahí. Ah, pues listo, miren aquí, toca entonces, pivote aquí sería uno que de hecho ni tenía que atravesarlo porque ya tengo mi línea de de días, pero vamos a ponerlo, o sea, nada como referencia a ver cuatro horas. Entonces este pivote ya cahu acá. [01:30:30] Sí, listo, línea de tendencia de cuatro horas 
+
+Speaker 9 (01:30:35):
+Que 
+
+Speaker 1 (01:30:36):
+Te pegues. Ahí está. Cuatro horas otra vez, rompe este check. Pues para mí no lo ha roto hasta acá. Realmente no, pero continúa como continúa. Listo? Sí, lo va a romper. Entonces, como continúa, aquí está mi siguiente pivote. Ah, por qué? Porque dónde está el último che de este impulso? 
+
+Speaker 9 (01:30:55):
+Por 
+
+Speaker 1 (01:30:56):
+Qué no te peg el [01:31:00] check? Bueno siéndolo aquí. Pues aquí vamos a tomarlo. Como que aquí. Sí. Sí, lo rompió. Sí, lo rompió. Entonces check. Pero entonces fíjese como yo me soy eliminando todas las anteriores o cuando cuando lo limpiamos, o sea, no, no hay nada que dude aquí. Ahora es donde estaría buenas las patatas. Tengo de dos. Si yo soy muy estricto, fíjese cuántas líneas me van a salir aquí. Va a salir una, yo tendría que unir estas dos. Luego me saldría otra. Tendría que unir estas dos. Después me saldría [01:31:30] otra acá. Tendría que ir estas dos me saldría otra acá ya tendría que eliminar para este punto esta. Pero tendré que ir estas dos 
+
+Speaker 1 (01:31:41):
+Otra vez. Ésta de aquí, etcétera. No. Pero ahora que tengo el mapa así y por contexto, le voy a hacer una pregunta a ver esto solo se hace por contexto. Cuando estamos siendo estrictos esto que acabo de hacer todas las líneas es lo correcto. Vale, eso es lo correcto. Y así es como por eso no [01:32:00] se espante de que me un montón de líneas. Está bien, así era. Ese era el ejercicio. Ok, muy bien, se detectaron las reglas. Pero ya en la práctica que a ver, viendo el tamaño del impulso anterior es más, es como si hiciéramos una correlación de comportamiento. Yo estoy viendo cómo se comporta en cuatro horas y ve el tamaño de la caja. Ve las cajas de acá. Entonces más comparen las cajas. Vale? Vean cajas. Realmente hubiera terminado por acá. La siguiente caja hubiera quedado por acá. 
+
+Speaker 1 (01:32:27):
+Okey, siguiente caja por acá. Y de repente hubiera tenido [01:32:30] un montón de micro cajitas. Entonces, qué creen que sea más? Digamos que acorde al contexto anterior del comportamiento del precio. Voy a simplificarlo para esto con otra línea. Fíjese aquí, pa línea. O sea, estás de hecho, queda tal cual, sino si no más. Vienes de que a ver, yo aquí tengo todo un, hablamos de impulsos. Vale, tengo un primer impulso hasta acá. Situación de impulsos, impulso. Ahora, qué creen que se ajuste más a esta estructura que acabo [01:33:00] de enseñarles? Este es el impulso, digamos que de guía yra opción uno, dos, tres, cuatro, cinco, seis, siete, hasta ahorita u opción dos, por lo que estoy viendo cómo se comporta, porque para mí esto quedó en la zona de check. Hubiera sido ah, zona de check. Yo lo hubiera recor. Ahora sí que corregido porque, oye esto, si yo les hago la pregunta, este check realmente [01:33:30] se ve roto, roto, roto o según reacciona la zona del check 
+
+Speaker 3 (01:33:34):
+Ya sí. De lejos se ve cómo reacción 
+
+Speaker 1 (01:33:37):
+Como reacción ya de lejos justamente. Pues ya tengo más contexto en tu memento. Yo tracé, yo peré y yo tal cual, como si hubiera hecho todo perfecto. Vale, es lo que quiero que se comprenda, es esto que les platico del contexto es cuando ya tenemos más información. Entonces, qué es más práctico? Pues entonces aquí realmente no frenó, sino que esto fue una reacción y continuó. Entonces pa pa aquí donde estaría mi último che aquí [01:34:00] sube, o sea, en vez de acá, no, bueno, papa aquí hubiera frenado el che. Entonces aquí hubiera tenido si un primer che roto, porque aquí si rompe la estructura y se va, entonces hubiera tenido uno hasta acá, pam, dos, tres. Y a partir de ahí, vieron que ya se limpio un montón del mapa. 
+
+Speaker 3 (01:34:24):
+Sí. O sea, ah, sí, 
+
+Speaker 1 (01:34:26):
+Esta quedaría con el contexto ahora. [01:34:30] Okey. Entonces, cuántas líneas tendríamos con base en eso? Esta pasaría de estar aquí. Esta pasaría a estar acá. Ahora, si las uniría, 
+
+Speaker 9 (01:34:47):
+Ah, 
+
+Speaker 1 (01:34:48):
+Uno, dos, tres extra que strike. Reacción, reacción, reacción. De hecho, hasta pudiéramos haber operado bien en esas. Esta tengo uno o dos aquí también se elimina esta se va eso [01:35:00] de acá arriba? Quedar daría, 
+
+Speaker 3 (01:35:02):
+Ah, 
+
+Speaker 1 (01:35:03):
+Tengo otra zona actualizada de acá para acá. Otras puntos tres acá acabaríamos con otro otro pivote que que hecho terminaría aquí este. Yo les preguntaría que creen que sea mejor dejarlo ahí o subir este y validarlo 
+
+Speaker 3 (01:35:25):
+Ida 
+
+Speaker 1 (01:35:27):
+Mejor, no. O sea, validado [01:35:30] igual pan, pan, pan otra vez reaccionó la nada o bajo este. Y lo mismo no se valida. Pues miren ya con tants correcciones, ven como el mapa empieza ya a encajar mejor? 
+
+Speaker 3 (01:35:46):
+Sí, 
+
+Speaker 1 (01:35:47):
+Can chacha vuelvo a repetir, esto es lo que vamos a empezar a trabajar con el contexto, pero la tarea que hicieron fue correcta porque recuerden que hasta ese [01:36:00] memento la pauta era aplicar perfectamente las reglas, porque eso sí se los vue a repetir esto del contexto te va a ayudar a tener tu mapa súper limpiecito y va a atrasarlo más rápido. O sea, va a ser mucho más sencillo al trazo. Pero también esto es más de práctica, pero siempre, siempre, siempre que tengan que poner, digamos que en la balanza, a qué le hago caso? Al contexto o a las reglas, las reglas van a ganar. O sea, sobre todo, o sea el contexto, lo hacemos para facilitarnos el mapa para no tener tantos trazos innecesarios. Vale? [01:36:30] Pero si tenemos una zona en la cual no nos quede claro y que sabes que oye, es como, está de acá, no? 
+
+Speaker 1 (01:36:35):
+O sea, yo, yo veo que dónde estaba que como que había roto un check, pero realmente no lo rompió, no? O sea de que este check, por ejemplo, no, o sea estos de acá de que realmente parece que lo rompe. Pero pero ya en el contexto, veo que no lo rompió, sino que lo intent intentó y fue rechazado. Vale, ahí la tengo fácil. O sea, porque tengo zonas claras, pero si tú no la tienes clara de que, oye, no espérate, es que aquí está línea. Así llegó como por acá. Entonces [01:37:00] rompió o no? Ay, sí, olvídate reglas. O sea, esto se da más que nada para que el contexto te ayuda cuando tú ves claramente que ya la el comportamiento del precio fue uno. Vale, por eso es que solo se puede aplicar con la información ya en el pasado, no en el presente. Vale, por lo que vuelvo a repetir cuando estamos aquí en la última parte del mapa aquí, te olvidas del contexto aquí es reglas a raja tabla, o sea, se pasa tantito listo? 
+
+Speaker 1 (01:37:26):
+Rompió check, listo? Por qué? Porque tenemos que ir haciendo el mapa en tiempo real. [01:37:30] Y con ese mapa, nosotros vamos a ir dando las directrices de en qué frame podríamos o no Arlo. Vale, ya conforme va pasando esta información ahora sí, yo puedo revalidar mi mapa y decir oye, en el en un primer mapa, como ustedes lo tuvieron así no todo esto. Y esto era correcto. Oye, fíjate que yo tengo como que demasiadas líneas no hay falla. Volvemos a repetir porque sin querer estas líneas, si iban a tocar solo que en lugar de que trabajen mejor en este frame, adivinen donde van a trabajar mejor? Pues se nos de una hora, [01:38:00] verdad? 
+
+Speaker 1 (01:38:02):
+Claro. Porque fíe cuando yo me baj una hora ahí, si no hay dudas, o sea, vean cómo está el comportamiento. Voy a, voy a borrarlo tantito. Pero vean como aquí. Sí, no, no puedes decir aquí, por ejemplo, en estas zonas se acud que había sido distinto. Es más a ver aquí. Lo teníamos, ahí está. No fíjense como lo habíamos visto por contexto en cuatro horas. Pero fíjense que cuando lo trabajamos en una hora ahí, si es otro cantar por completo ahí, si no hay duda, miren aquí, si sube, baja [01:38:30] y sube, sube hasta acá. De hecho, aquí no hay problema ahí. Qué pasó? No, no, no, quiero que se cierre este aquí. Sube hasta acá. Esto no se ha frenado. Se frena hasta acá. O sea que en movimiento va de hecho hasta acá hasta en una hora, queda hasta más limpio. Se vio más fácil aquí. 
+
+Speaker 1 (01:38:47):
+Rompe hasta acá e igual. Miren, si soy muy estricto aquí, pudo haber acabado un pa pa pa, un impulso. Vale. Pero ya se ve mucho más fácil de trabajar acá que en cuatro [01:39:00] horas. Okey. Entonces, sin querer, qué pasa si yo soy muy estricto en cuatro horas, voy a acabar trabajando con líneas de tendencia que son mejores trabajar en una hora y miren en una hora, yo sí, pude haber aprovechado estas líneas mucho mejor, porque si yo hubiera sido muy estricto, y tengo esto por acá, yo tengo aquí una reacción y la provecho, pam, pam, oye que aquí tengo otro impulso y tengo otra reacción. Entonces, esta misma reacción, si yo le he habido hubiera tenido trazada igual, miren, papa. Y al nde eso la se pueden trabajar. Sí que sí. Entonces, por eso les digo que no teman en ser estrictos. Lo único [01:39:30] que va a pasar es que en un primer memento, cuando somos estrictos, son estructuras que son más válidas en FR menores y te ayudan. 
+
+Speaker 1 (01:39:36):
+Pero qué pasa que vas a tener tantas líneas que te van a estorbar? Y yo mismo, si desde este punto junto en líneas de una hora, no tienen idea, o sea, se me van a hacer un montón de líneas, un montón. En cambio, si primero las defecto en cuatro horas, lo limpio. Y luego desde ahí desde el último pivote, hago mi mapa. Ya va a ser mucho más fácil de trabajar. Sí que sí, por lo que ya para despedirnos. Déjenme, vamos a terminar el mapa. Como debería quedar en cuatro horas. Les parece, [01:40:00] se, digamos que ya limpio y todo ese, todo ese asunto. Entonces acá comentamos chan, cha chan, mapa, precio. Voy a quitar estas líneas porque si uno lo veo, miren aquí. Es tan fácil como que rompe chan cha chan aquí tengo fallas aquí se frena el impulso y hasta que rompe el che es de que yo puedo decir que aquí está la niche del impulso. 
+
+Speaker 1 (01:40:20):
+Igual limpio, sube, baja, sube. Entonces. Bueno, como aquí tengo un final de de impulso, habíamos dicho que esta la vamos a validar. La vuelvo, ajustar incluso para [01:40:30] que quede mejor la línea aquí. Ya no mínimos más bajos. Ya vieron. Entonces, máximo, mínimo, máximo, mínimo, máximo. Aquí se rompe el che aquí vuelvo a validar la línea. Vuelvo a trabajar. O sea, esta misma es otro pivote. Incluso yo podría corregirla bajándole un poquito más. No, listo otra vez, baja, sube, baja otro pivote. Porque aquí se rompe el cheque. Yo otra agradeció, hago el camino, sube, baja, sube, baja, sube, baja, sube. [01:41:00] Uno, dos, tres, cuatro, est extra para este punto. Hasta este punto ya subir, eliminado esta línea. Okey. Aquí este che. Sé que rompe che otra vez. Baja, sube, baja. Aquí tengo un impulso. Se me movió. Este está sin invalidar. Yo tengo sin invalidar. Dije no de tapados. El último che donde quedó aquí? No, perdón, el último pivote. Entonces, máximo con [01:41:30] máximo. Nos vamos a cuatro horas de acá, pa, papá 
+
+Speaker 1 (01:41:38):
+Mínimo. Si. Acá máximo. Pa, papá otra vez donde trabajar aquí se rompe el check nuevamente por acá otra vez. Sube, baja, sube, baja, sube. Siendo muy estrictos para mí. Quedaría aquí el último che. Pero como ya es la última parte del precio aquí, si tengo que ser muy estricto porque aquí yo no sé lo que va a pasar. Por lo tanto, [01:42:00] fijense el camino del precio que soy tomando sube, baja, sube, baja aquí, lo rompe. Pero miren esto. Sí, para mí no son rompimiento, sino hasta acá. Y como yo ya no sé qué va a pasar, tengo que tener muy estricto. Mi último che, por lo cual tomo esta ruptura aquí ya en la última parte, conforme me acerco al final y per estricto. Vale, muy, muy, muy estricto, por lo cual ahí, si ya rompió mi che, tengo que ver si aquí tengo yo una estructura de precio. 
+
+Speaker 1 (01:42:25):
+Voy a ver baja, baja, baja, baja, baja, aquí. Esto está dentro de este rango. No ha hecho nada aquí. Mi caja [01:42:30] apenas está frenando, pero no tengo una estructura de impulso. Por lo tanto, aquí yo no puedo toda todavía no puedo validar un impulso, ya que si el precio a partir de este punto, bueno, mi precio se va moviendo así. Ta ta, baja, baja, baja, baja, baja, baja, baja, baja, baja y apenas se está frenando a partir de este memento. Si el precio vuelve a bajar, listo tras oline línea, de hecho hasta se volver, volvería a validar, tengo todo tal cual un impulso sólo tras una línea más horizontal. Pero si el precio en lugar de baja sube, [01:43:00] qué tendríamos entonces ahí? 
+
+Speaker 3 (01:43:05):
+O un impulso? Pero sería también limpiarlo, no? 
+
+Speaker 1 (01:43:09):
+Exacto. Porque te que diría, ah, bueno, como ya pasó más precio ahora ya podría regresar y hacerme esta pregunta a ver esto realmente frenó el rango o no? Pues no, tú realmente esto, la estructura para mí pasaría a verse así nuevamente. 
+
+Speaker 3 (01:43:23):
+Sí, claro, 
+
+Speaker 1 (01:43:26):
+Tan tan sí que sí. Esta es la primera cerca de acerca [01:43:30] el primer acercamiento este a lo que es este, el contexto que tal estuvo muy, muy, muy infeliz. Lo vamos a seguir platicando. Quiero, de hecho que vean la grabación de esta me interesa que la chequen. La chequen ahorita. Me recuerdan de ponerles las asignaciones porque se está subiendo en tiempo real siempre en youtube. Se que terminando, ya lo pudieran ver de inmediato. Vale, pues para que lo revisen para que lo revisen. Pero le repito, ahorita en este momento, me interesa muchísimo que hagan las reglas, por lo que para la tarea, vamos a hacer lo siguiente, vamos a asignar a [01:44:00] un par este par. Lo vamos a hacer igual hasta cuatro horas, pero pero pero aquí sí, voy a dar la opción ya de que apliquemos el contexto. Pero recuerden, la máxima, el contexto solo sirve para información en el pasado. 
+
+Speaker 1 (01:44:13):
+O sea, cuando apenas están sucediendo las cosas. Yo tengo que estar con el ahora sí, que del volumen hasta el máximo, la parte de lo estricto. Porque qué? Porque yo me tengo que preparar porque vale, o sea, ahí les va, porque tengo que decirles esto. Les voy a adelantar un poquito para que se vayan emocionados de por qué sirve hacer tanta lata. [01:44:30] Pero miren, hay una manera super fácil, super fácil de optimizar los trades. Y esta manera es algo que se llama convergencia de información. Y una vez atentos ya ya de los que ya saben de convergencia desde ahorita, pongan montón de atención para que repasemos eso. Bien, esta convergencia de información es cuando tenemos más de una fuente de información que nos dan los mismos datos o el mismo resultado estadístico. Entonces, cuando nosotros tenemos trades que tienen dos o más convergencias, tienen una probabilidad [01:45:00] de éxito mucho mayor. 
+
+Speaker 1 (01:45:02):
+Y la manera más fácil, la primera de convergencia que nosotros le llamamos es cuando operamos en la misma dirección que friends mayores, a qué voy? Fíjense esta idea que les voy a decir más para que la analicen y cense. Fíjense, fíjense, ya les expliqué la primera técnica de holding o se acuerda no? O sea, la técnica en la que sube en cuanto fuera y cuando supera nosotros empezamos a abrir máximo. Vale, qué pasa si yo tengo una primer técnica? Sí, pero [01:45:30] con un filtro de convergencia, cómo es esto? Ah, fíjate ahí. Les una idea que pasa si yo decido aplicar esta técnica de compras o ventas escalonadas con este sistema tal cual de máximo confirmados en un frente de días, pero con filtro de que solo voy a operar en la misma dirección de la tendencia de unre mayor. Ah, chis, cómo es eso? Ah, pues imaginemos entonces que yo tengo que hacer primero. 
+
+Speaker 1 (01:45:54):
+Yo voy a detectar cuál es la dinámica. Primero que tengo, por ejemplo, en semanas. Oye, resulta que estoy en semanas [01:46:00] acá. Vale, entonces fíjate qué voy a hacer para un primer sistema de entradas? Yo voy a fijarme. Cuál es la estructura de impulso válido en semanas más? Voy a poner esta papa. Eso es lo que tengo en semanas. Esto es una estructura al sistema en semanas, por lo que en días solo voy a operar cuando tenga estructuras que se validen hacia arriba, no hacia abajo, por lo que qué voy a hacer cuando yo bajo esto ahora? Así que por dentro, el mapa del precio en días va a estar viéndose algo así. No? Entonces, de repente viene alguna corrección o yo que [01:46:30] sé pa, papá. Entonces, qué hago ahí? Solamente me salgo de la operación. No entro, okey, por qué? Porque por convergencia, mi primer filtro está en que solo voy a operar a favor de la estructura de un fray mayor. 
+
+Speaker 1 (01:46:43):
+O sea, estoy gastando en días. Solo voy a hacerlo cuando en semanas, si esto se pone bajista en semanas, empieza a buscar cortos en días. Pero si no, mi primer filtro es que solo puedo operar días largo. Al igual que en semanas, ok semanas está en largo impulso. Entonces yo no voy a hacer nada ahí. No me importa, [01:47:00] haga lo que haga, pero en el preciso momento en que tenga, por ejemplo, la ruptura del che, pam y pam, listo, aquí tengo una convergencia porque la estructura dominante es alcista y en cuanto se con se confirma, se valida una primera estructura en dirección de la estructura principal. Este va a ser mi primer filtro. Y voy a empezar a entrar a favor de esa tendencia valeto solamente voy a entrar cuando el precio haga el pa entrada, pam entrada, pam entrada, [01:47:30] salimos, pero no entro en corto. Vale. Y esa créanme empieza a hacer, va, hagan, si quieren, después de su tarea, después de la tarea, hagan los ejercicios para ver cómo les va. Y van a ver que cuando ustedes empiezan a tener filtros en esa dirección, empieza también a hacer menos catastrófico a largo plazo. Sí que sí se entendía esta o o no me los confundí, 
+
+Speaker 3 (01:47:57):
+No? Sí, sí, sí, sí, como, como ir más a la segura, 
+
+Speaker 1 (01:48:00):
+[01:48:00] Exactamente. O sea, es como, por ejemplo, a ver si ahorita yo estoy viendo el de bitcoin cash. Cuál es la estructura ahorita dominante en bitcoin? Cash 
+
+Speaker 3 (01:48:11):
+Parece ser la al alsa después de ese último grandote. 
+
+Speaker 1 (01:48:17):
+Pues, qué crees que no bajista es bajista todavía? Ah, okey. O sea, ahorita todavía tendrías que estar salida. O sea, tendrías que haber salido, okey? Porque miren la estructura en [01:48:30] esta va de que baja, 
+
+Speaker 3 (01:48:33):
+Sube, pero desde 
+
+Speaker 1 (01:48:34):
+Sube baja, sube, baja durante todo este periodo. Estabas en cortos hasta que salió por acá. Vamos, rompe. Pero ya por eso puedes abrir largos en días. No porque la estructura no se ha validado. Cuándo podría empezar a buscar largos en días con este primer filtro en el preciso memento en que el precio rompe este máximo una vez que rompe este máximo? Ahora sí, porque tengo la ruptura del check [01:49:00] y tengo porque de momentos esto podría acabar en qué en falla, okey? O sea, si el precio en lugar de continuar baja por acá, qué tendría que hacer yo con mi mapa? Simplemente 
+
+Speaker 3 (01:49:14):
+Estructurarlo, limpiarlo, capturarlo. 
+
+Speaker 1 (01:49:17):
+Y eso sería una falla. Okey? En cambio, si rompe el precio por arriba, yo ya podría bajar de frame. Y cada vez que tenga una validación de estructura y entrar a favor de la tendencia cha chacha [01:49:30] de una manera más agresiva. Pero esta ya ya les diría que todavía no lo hagan. En cuanto rompe los checks, puedes empezar a buscar superestructura en días. Pero la verdad es que es mejor cuando tienes estructuras validadas en ambos, porque díjole como te lo digo tanto los algoritmos como los trader en cuanto ven estructuras validadas es lo que van a estar persiguiendo. Sí que sí 
+
+Speaker 7 (01:49:51):
+Vi. Okey, okey, 
+
+Speaker 1 (01:49:53):
+Dígame dme 
+
+Speaker 7 (01:49:56):
+Ahí el el cheque. Ese que tenés seleccionado justo [01:50:00] ahora ya los rompió y confirma la estructura cuando, porque ya tengo un impulso, digamos, 
+
+Speaker 1 (01:50:08):
+Ay, espérate, tienes toda la rat razón porque este mínimo, miren aquí fabr acaba de decir algo bien, cierto? Es que no lo vi por todas las flechas. Perdón, pero sí, mira porque va mínimo, máximo, mínimo. Y entonces aquí rompe el che aquí es mi mínimo y otra vez máximo, mínimo máximo [01:50:30] aquí. Todavía no cumplía. De hecho, aquí después lo voy a ver como una reestructuración. Pero desde acá tienes toda la razón fabric. Esto quedar daría dicho así desde aquí podías haber buscado largos en días. Ah, muy bien, entonces quisiera válido. Entonces días, cómo nos hubiera ahí un día? Vamos a ver desde aquí que rompe el che. Ahora cada es que tuvieras una estructura válida tends que entrar en días aquí. Dónde estaba la ruptura acá y que lo pudimos haber buscado. [01:51:00] Entonces habrías tenido aún así ninguna entrada porque hay estructuras de de días 
+
+Speaker 9 (01:51:09):
+Porque 
+
+Speaker 1 (01:51:10):
+Mira, aquí está la ruptura, pero no, no tienes un, no tienes, eh, una estructura de impulso desde aquí. O sea, no tienes un papa. 
+
+Speaker 7 (01:51:19):
+Y en el caso de las de la parte actual, digamos porque acá ya los vae 
+
+Speaker 1 (01:51:25):
+Buscar. Fíjate, les voy a dar una mala idea. No lo hagan, pero no lo hagan. Pero a ver [01:51:30] lo que sí tengo, es un impulso, no en días. Okey, 
+
+Speaker 7 (01:51:36):
+Sí. 
+
+Speaker 1 (01:51:37):
+Qué pasa si trajo con una doble convergencia? Cuál es la estructura ahorita? Si ya vimos a partir de este memento, que en semanas tengo una estructura al cista, o sea, porque ya rompió este punto y ya me hizo máximo, mínimo máximo, ya estoy en largo, eh? Digamos estructura alcista en semanas, no para este punto, voy a validarla de días la de días desde [01:52:00] acá de que sé que tengo un pivote. Pues también estoy en largo. No? 
+
+Speaker 7 (01:52:05):
+Claro. Ah, sí que no. 
+
+Speaker 1 (01:52:07):
+Ajá. Entonces, qué pasa? Vale, días no me dio, pero aquí voy a aplicar la misma dinámica 
+
+Speaker 9 (01:52:13):
+De 
+
+Speaker 1 (01:52:13):
+Horas. Entonces, si ya estoy en largo en semanas y también estoy largo en días, todavía no lo hagan sin querer, si me acaban de adelantar un montón con esto. Pero bueno, y estoy largo en semanas, también estoy en largo en días. También podría [01:52:30] entonces hacer largos en cuatro horas. Y pues ya si con esto ya lo dedujeron, entonces, si estuviera largo en cuatro horas, también podría buscar largos en quere 
+
+Speaker 7 (01:52:41):
+En una hora, en una hora, una 
+
+Speaker 1 (01:52:43):
+Hora en una hora y así, hasta donde llegues. Vale, lo que no se vale es de que yo, por ejemplo, esté largo en semanas corto en días. Y entonces con esta dinámica diga ah, bueno, ya en cuatro horas estoy en largo. No, porque no está, no, no, no te puede saltear [01:53:00] a qué va. 
+
+Speaker 3 (01:53:03):
+Okey, okey. 
+
+Speaker 1 (01:53:05):
+Pero bueno, esto ya era para otro por otro día ya. Así que lo adelante deita de cuatro horas. Y por 
+
+Speaker 7 (01:53:10):
+Ejemplo, y por ejemplo, hay en el memento actual del precio. Lo cierto, si, bien en en día todavía no, no decides qué hacer en dentro de esa caja, eh? Pero si está en cuatro horas, no estaríamos estando en largos. 
+
+Speaker 1 (01:53:28):
+Vamos a ver. Entonces en días [01:53:30] estamos ahorita toda bien largos, no? O sea, porque es una estructura alcista. Entonces, con este filtro, tu puedes estar buscando largos. Pero también la maravilla es que gracias a esto, puedes empezar a determinar dónde están tus checks y demás. O sea, por ejemplo, ahorita en días, tú no tienes problema porque tu che está hasta acá abajo, vale, en cuatro horas, tú podidos buscar largos, pero tu puedes buscar largos y a su vez empezar a protegerlos con tu estructura de precios. Entonces, por ejemplo, así, si yo quisiera hacer estructuras, digamos que muy, muy digamos que pro [01:54:00] tendencia y con cuidado podría empezar a buscar largos y cada vez que hacer largos, empezar a proteger la estructura del precio con los checks de tal manera que el memento en que rompa esos checks yo no ha, o sea, o no habrá operaciones o ya no les voy a decir más información porque los voy a, eh, confundir ahorita, porque también estos memento y oportunidad cuando trabajas en mercados laterales, cuando trabajas en laterales, o sea, porque tienes un rango claro, por ejemplo, aquí el de cuatro horas, ustedes me diría que no está lateral. 
+
+Speaker 1 (01:54:25):
+Pues para nada no. O sea claro que no está okey 
+
+Speaker 3 (01:54:29):
+Que no [01:54:30] ha hecho el mercados 
+
+Speaker 1 (01:54:30):
+Laterales puede disparar en ambas direcciones. 
+
+Speaker 9 (01:54:35):
+Mmm, 
+
+Speaker 3 (01:54:36):
+Ya ya. Claro. 
+
+Speaker 1 (01:54:39):
+Vale. Pero eso ahorita déjele en están by si no 
+
+Speaker 1 (01:54:43):
+Vamos a que se pongan la cuerda solito. Ustedes, qué par les gustaría analizar? Igual va a ser misma dinámica ahorita me interesa más. O sea, si ya pueden empezar a detectar mejoras por contexto, está bien. Pero vuelvo a repetir, es más para mí importante [01:55:00] la ejecución de las reglas, por lo que si tienen en alguna zona en la que no sea claro, prefiero que haya líneas de más a que se pasen ahora sí que las reglas por de largo no. Entonces más es bien importante que recuerden que siempre las reglas m. Okey, okey, okey. El arco 
+
+Speaker 7 (01:55:16):
+De 
+
+Speaker 1 (01:55:18):
+Eso mero que les gusta para para la tara 
+
+Speaker 3 (01:55:25):
+Pudiera sere otra vez. Ya ya habíamos hecho una semana ceci 
+
+Speaker 1 (01:55:30):
+[01:55:30] Éter. 
+
+Speaker 3 (01:55:31):
+Ajá, 
+
+Speaker 1 (01:55:33):
+Usted, todo están de acuerdo, éter. Sí. Ser semana días. Y nuevamente, cuatro horas. Voy a ponerles aquí una nota. Te vale corregir. O sea, se vale simplificar por contexto por contexto, pero sigue siendo más importante las reglas y ningún norte. [01:56:00] Las reglas sancha okas perfect en un poquito marcadito para que se vea nice el para o poner en negrillo con esto, déjenme le voy a dar final a la grabación. Y.
+

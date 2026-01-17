@@ -1,0 +1,657 @@
+Speaker 1 (00:00:00):
+Vamos a empezar la transmisión para que también queden el youtube de las cosas. Y esta es una grabación de celebración por sobrevivir un incendio, 
+
+Speaker 2 (00:00:15):
+Eh? 
+
+Speaker 1 (00:00:15):
+La niña le gusta inyectar y emoción a nuestras vidas. 
+
+Speaker 2 (00:00:20):
+Dice 
+
+Speaker 1 (00:00:20):
+Que estaba purificando la casa. Escucharon 
+
+Speaker 2 (00:00:25):
+Que iba a purificar de más como [00:00:30] muchachos? Sí, cara, 
+
+Speaker 1 (00:00:34):
+No que intenso. 
+
+Speaker 2 (00:00:36):
+No? 
+
+Speaker 1 (00:00:37):
+Pues vamos a seguir esta parte como les comentaba. Seguimos en la fase de lo que es tradings avanzados, por lo que aquí quiero platicar ya el sistema un poquito más complejo, eh? Pudiera ver el video de las divergencias. 
+
+Speaker 2 (00:00:51):
+Sí, todos 
+
+Speaker 1 (00:00:54):
+Me falto 
+
+Speaker 2 (00:00:55):
+A mí. Me faltó. Me falto a mí. 
+
+Speaker 1 (00:00:58):
+Sí, te lo dejo de tarea porque [00:01:00] miren lo que quiero empezar a platicar ahora son más que nada el paso ose. Cómo sería la evolución en su sistema de trailing? Habíamos platicado a la vez pasada que en un sistema inicial tendríamos que ver el gráfico así, pura acción del precio. No nos importa nada más puras estructuras. Y por cierto, aquí me voy a detener un poquito porque esta es la más importante porque gracias a las estructuras es que nosotros vamos a poder tener un marco primero de control para saber cuándo disparar o no. Por ejemplo, ahorita [00:01:30] quisieron el bac en lo que le están empezando en la primera fase. Están disparando completamente a todo lo que se mueva, vale? O sea, es válido en etapa uno, eta chala la chala. Pero habíamos platicado que vamos a comenzar con ciertos filtros para esto. Tenemos que hacer una comparativa de los back testing. Por ejemplo, sabes que voy a hacer el back de un frame de una hora, por ejemplo, cuatro horas el que ustedes deciden para poder hacer un back y definir si vamos a integrar o no algo que va a ser más complejo, [00:02:00] el sistema. Tenemos que hacer el, si. Ahora sí que el análisis 
+
+Speaker 2 (00:02:04):
+En 
+
+Speaker 1 (00:02:04):
+El mismo lapso, pero al mismo, o sea, ahí les va, vamos a hacer, por ejemplo, de a, entonces yo agarro del 1 de enero al 31 de diciembre. Y entonces yo voy a detectar todas las operaciones que yo vea válidas. Pero voy a agregar las columnas que van a hacer de control para saber si vamos integrar este indicador o no. Por ejemplo, hablemos de las divergencias. Valen les mos platicado de que voy a manejar entradas que, por ejemplo, cada vez que sean [00:02:30] entradas de patrones de reversión, voy a ver si tengo una divergencia que va a favor de mi operación o en contra, si se entiende esto, no? O sea, por ejemplo, si yo voy a entrar acá, por ejemplo, que ahorita tuviera aquí un patrón de pinzas por etapa uno, vale, entonces yo tendría que poner en la fa en la columna de divergencia uno o no, o sea a favor o en contra, qué tendría que poner en este memento? 
+
+Speaker 2 (00:02:53):
+Mm-hmm. Ahí si se pone la divergencia. 
+
+Speaker 1 (00:02:58):
+Sí, 
+
+Speaker 1 (00:02:59):
+Si no [00:03:00] tenemos aquí claramente que tenemos una divergencia, por lo que esta entrada tendríamos que apuntarla como sin entrada y todos los demás campos no pinzas, eh? Bueno, al cierre porque te cerrado pinzas y tendríamos que poner, tengo divergencia a favor o no? Y tú nada más pones sí o no o un uno o no. O sea, puede ser un uno para si tengo divergencia o lo dejas vacío para no tengo divergencia a favor de tal manera que ya cuando termines el estudio de todo el año, tú puedas comparar y digas saber cuántas operaciones tuve por [00:03:30] pinzas. Okey, no, pues fíjate que tuve 40. Vale, de 40. Qué efectividad tuve? No. Pues, tanta perfecto. Bien, ahora voy a hacer la comparativa. Cuántas operaciones tuve que se dieran con la divergencia? No? Pues que 32, o sea, para ver cuánto reduce el número y de esas cuanto se ganaron. 
+
+Speaker 1 (00:03:48):
+Y entonces tu puedas comparar realmente si va mejorar tu efectividad. Y si a cambio de esa efectividad está sacrificando muchas operaciones. Entonces, como les he comentado aquí, lo ideal [00:04:00] no es tampoco irse por todo. Ahora sí que con eso con la que gano más dinero, más bien, o sea más operaciones, sino más bien, tienes que hacer el balance sobre qué es lo que te es más cómodo a ti, porque tú dirás, pues, la respuesta lógica vi siempre va a ser la que me dé más dinero. Y la respuesta, yo creo que no va así, sino va a ser lo que te es un balance entre tu esfuerzo y el rendimiento que tengas. Porque, por ejemplo, qué tal si tu tienes una cuenta que al final del año hubiera sacado un 100% como, por cierto, muy [00:04:30] excelente, la excelente ejecución. Esa, por cierto favory los que ya me mandaron este back hasta habría prob presumirla por acá no. 
+
+Speaker 1 (00:04:38):
+Pero bueno, la cosa es de que, oye, fíjate que yo tuve un percent de efectividad en un año, no este, pero si yo la agregaba, por ejemplo, los divergencias, este tapa, perdón, este Elliot y demás, resulta que sí ganaba más dinero, pero resulta que me mantenía o más ponle que a cambio de tener no sé, eh, [00:05:00] horas computadoras, ponle que se dupliquen. Es un ejemplo. No nos dijeron que sea así, pero resulta que en tu resultado se duplica tu tiempo de estar prestando la atención y a cambio, si el resultado no lo paga, la verdad es que no, para mí no sería lógico trabajarlo, no, pero bueno, vamos a notar que realmente conforme nosotros agreguemos cosas al sistema, la verdad es que nos vamos a mantener menos tiempo en el mercado porque entre más estricto se vuelven las condiciones para que tú lo Pérez es conforme pues vas a tener menos operaciones o sea directamente, [00:05:30] no. 
+
+Speaker 1 (00:05:30):
+Entonces tienes que cuidar eso, que de repente digas oye, fíjate que yo al inyectarle al sistema, eh, divergencias no. Pues no manche mi efectividad. Brinca del 70 al percent no, pero tengo la tercera parte de operaciones. En ese caso, tampoco te conviene porque vale ose, bueno, no te conviene entre comillas, porque a lo mejor lo que tú decides es donde tienes que hacer el balance, no, que es lo que yo quiero. Casi no voy a estar en el mercado porque no tengo tiempo en ese caso, tu tienes que optar por métodos que te den la más alta [00:06:00] efectividad. Porque como vas a estar menos veces expuesto al mercado, tu tienes que buscar que la probabilidad de éxito en esas ocasiones sea mucho mayor. Vale? En cambio, si tú buscas estar mucho más activo en el mercado, tú necesitas un balance en el cual sabes que por un 20%, pero sacrificando el 60% de operaciones. Pues no me salen las cuentas. No? Si me explico ahí. 
+
+Speaker 2 (00:06:22):
+Sí, sí, sí, sí. 
+
+Speaker 1 (00:06:24):
+Entonces no solo hay que complicar las cosas de gratis. Tiene que haber, así como en un [00:06:30] trade, y tiene que haber un fundamento de acción. Lo mismo, vamos a hacer cuando vamos a complicar el sistema. Entonces quiero rápidamente, ahora sí, cuál sería la evolución? Habíamos platicado que sería así? Primera acción del precio de aquí. Recuerden que hay cosas brutales fundamentales que pueden estar controlando. Por ejemplo, ayer bitcoin, bitcoin está haciendo una subida que para mí a nivel de divergencia y de todo esto, no me marca nada sana. Okey? Porque veo muy acelerada esta parte. Veo divergencia sobre divergencia sobre divergencia, sin embargo, pues como [00:07:00] les comentaba en el streaming, o sea, no me encanta. Pero si lo controlásemos por cajas, tuvimos una entrada muy buena el día de ayer alguien la detecta más o menos por acá? 
+
+Speaker 2 (00:07:10):
+Sí, el rebote, 
+
+Speaker 1 (00:07:13):
+Sí. O sea, y sobre todo, hablando de cajas, porque si hablamos de cajas, pues digamos que aquí va una de acá hasta acá, retrocede entrada stop los por debajo. Por eso platicamos que les to opera acá y mira mientras son peras o son manzanas de que está muy agotado, tú estás dentro de la operación. Entonces este es un método que a mí me gusta [00:07:30] mucho para situaciones más de holding en lugar detra día. Ok, porque en holding tu no tienes que estar ni tanto de que que es fundamental que si es bueno que si es malo, sino que tú puedes superar siempre, digamos que a los cambios de estructura, se acuerdan que en un primer memento les platica que sea un primer gatillo buenísimo para esto, voy a recordarles que tenemos dos tipos de gatillos, los gatillos que son por zona, o sea por reacción del precio y los gatillos por estructuras se acuerdan. 
+
+Speaker 1 (00:07:58):
+Entonces, un gatillo por estructura [00:08:00] se da justamente cuando cambia la estructura. Osea, por ejemplo, que que decir esto que nosotros nos mantendríamos en largo o en corto hasta que teníamos un cambio de la dirección del impulso. Por ejemplo, acá hay impulso, se mantiene al cista. O sea, no ha habido un cambio, realmente sólo han habido cajas, cajas, cajas, dicho, se lo podría hasta ca, cajas aquí, cajas, cajas, falla. Pues aquí pudiste. Te pudo haber botado, pero no entrabas en corto. Por qué no entrabas en corto? Porque a pesar de que rompía [00:08:30] la zona de control, tu no tenías un cambio de estructura. Si que sí. 
+
+Speaker 1 (00:08:36):
+Entonces, en cuanto el precio volvía a validar y se ponía como falla, podías dicho volver a ingresar a la posición o seaa porque simplemente fue, estos son, digamos que tus puntos de control, osea, los checks siempre van a hacer los stops, no? O sea, puntos de control, me bota, no entro en corto para entrar en corto. Tendría que haber un cambio de estructura el cual tuvo que haber hecho un retroceso y un rompimiento inmediatamente. Al hacer esto, yo podría haber entrado en corto, vale? Pero como no lo hizo, sino [00:09:00] en el memento en el que se consolida, la falla es donde volvemos a incorporar la posición con stops donde quedaría la nueva caja chico chi nuevamente, va subiendo. Pam, pam está tu punto de ingreso. O sea, si estás haciendo entradas piramidales, este es el punto de ingreso, o si no estabas en el mercado, este es otro punto de ingreso. 
+
+Speaker 1 (00:09:20):
+Y ahora tu stop los queda por acá. Y cada vez que el precio vuelva a hacer una caja, tu tendrías que estar o haciendo entrada piramidal o recorriendo stops y [00:09:30] en el memento hasta que cambie la estructura. Osea, no basta el stop, sino tiene que haber un cambio de estructura, es donde estaríamos ejecutando en sentido contrario. Ahora esto te sirve como un gatillo que es por estructura, pero también lo puedes ocupar como un filtro para esto. Tendrías que hacer otro, es más, se los comento así, porque esto va a ser en medida en lo que se sienta in cómodos, porque uno podría ser un back tomando en cuenta todos estos datos. Eso sí, de repente va a ser muy tedioso, no porque podrías ser un back de todo un año en el cual, por ejemplo, tu ves en cada entrada, [00:10:00] si hay divergencia, no hay divergencia. 
+
+Speaker 1 (00:10:01):
+Si vas a favor de la estructura o en contra de la estructura, o sea que tengas un gatillo tendencial o contrat tendencial, qué es esto de tendencia? Lo contrat tendencial. Por ejemplo, si yo ahorita tuviera la entrada por rechazo por acá que para mí no se dio el reingreso. Si lo vieron, no, o sea, pa, pa, yo estaba esperando el pool y no me consolidó el pool. Esa es la maravi y la ventaja del sistema, porque yo estaba esperando que el precio se era pam pam desde aquí ya tuvo el regreso. Te esperaba yo que subiera. Y pum, si bajaba, [00:10:30] qué tipo de entrada hubiera sido esa? Quién la recuerda climax trampa o falla? 
+
+Speaker 3 (00:10:35):
+Eh, trampa 
+
+Speaker 1 (00:10:38):
+Falla. Cuál es la diferencia entre la trampa y la falla? Está fácil trampa la tram patrón? Sí, porque la trampa te engaña con un primer rechazo. Osea, llega la zona, te rechaza, después te ejecuta la trampa y después regresa. Mientras que la falla directamente, rompe. Osea, que es como este caso que no hace el rechazo, sino que rompe, [00:11:00] regresa, pero no estamos full para operar mismo que aquí no se dio. Vale, aquí antes. Bien, tuvimos un pool de continuación, no? 
+
+Speaker 3 (00:11:10):
+Sí. 
+
+Speaker 1 (00:11:12):
+Entonces esa es la cosa. O sea, a mí no me gusta, pero como lo comentaba el lunes, no. Ah, pues ayer fue el lunes. No sé por qué es. Me siento como si fuera miércoles. Bueno, este que que pues si no te gusta, pero es válido puesto, toca darle okey para esto también tenemos la ventaja de que en los backs vemos y los números dan, si tu [00:11:30] back te dice que el pullback no te daba buenos números, tú no debes tener miedo de sacarla, o sea de simplemente dejarla correr. O sea, sabes que adiós. No la voy a meter porque en mi estadística me está diciendo que no es una buena. No es una buena probabilidad. Vale? Pero digamos que este pull nada tiene que ver con las cajas. Una caja es independiente que el pull ose puede darse un pull justo en la caja. Si. Pero hablando de estructuras, recuerdan que las cajas son independientes, vale, por lo que si tú sigues controlando [00:12:00] con cajas, pues en este momento la tendencia sigue siendo al cista porque les platico esto porque podríamos agregar otra columna para el bac justamente que mida si estamos operado a favor o en contra de la estructura. Por ejemplo, si ahorita estoy operado aquí, pa, pa, pa, pa y todo va super cool. Entonces, si yo aquí tengo un patrón de reversión, estoy operando tendencial contrat tendencial 
+
+Speaker 3 (00:12:23):
+Contra tendencial contra tendencia. 
+
+Speaker 1 (00:12:26):
+Exactamente. Entonces eso lo podríamos operar. Tipo de operación contrat tendencial. [00:12:30] Ahora que el precio justamente, por ejemplo, aquí vamos, papa igual sube, pero aquí baja y en etapa dos, tuviéramos, pues, o sea que aquí se nos forma un canal o algo así, de hecho no, no, no lo vamos a sospechar, sino aquí. Vamos a atrasar el posible canal pa, pa 
+
+Speaker 1 (00:12:47):
+Y pa. Vale, si se va, esto sería mi mi potencial de de objetivo. Vale, entonces vamos a, ay, no, no, pero tú no te borres este. Vamos a imaginar ahora que el precio, pues [00:13:00] llega por acá justamente, ay, herramienta equivocada a la media del canal y por etapa dos, yo decido que entremos y tenemos un patrón de rechazo acá ahí, como le estaremos comprando por etapa dos. Es diferente la etapa dos. Recuerden, verdad? Recuerden que en etapa uno, nosotros solo operamos los patrones. Ahora sí que en las puntas acuerdan, o sea, por ejemplo, para estas líneas, lo que no se vale es que hagamos esto, o sea que rompa, venga acá y me haga un patrón de reversión porque eso es de a a el patrón de reversión se [00:13:30] busca en las puntas de los movimientos y que sí, 
+
+Speaker 3 (00:13:32):
+Sí, 
+
+Speaker 1 (00:13:33):
+Pero a nivel fractal, digamos que en etapa dos, tú puedes operar para arriba para abajo sin importarte la estructura, si se acuerda, no? 
+
+Speaker 3 (00:13:41):
+Sí. 
+
+Speaker 1 (00:13:43):
+Entonces aquí estaríamos operado tendencial o contrat tendencial. 
+
+Speaker 3 (00:13:49):
+Tendencial 
+
+Speaker 1 (00:13:51):
+Tendencial es un ejemplo también. Por ejemplo, si ya vieron los de bicon nachis, es muy similar. No te imaginamos que el precio empieza igual a que reducir, pero resulta que [00:14:00] yo pinto misivo desde el 0.1 desde el 0.1 hasta el 0.2. Todos los de aquí conocen el método de di conchi. 
+
+Speaker 3 (00:14:12):
+Sí, sí, se lo conozco. Sí, 
+
+Speaker 1 (00:14:16):
+Todos, todos, todos, todos. Ah, bueno, sino para ponerles acceso a que a que lo conozcan. Pero bueno, entonces, si acá se da el método y justamente tuviéramos entrada, por ejemplo, aquí en esta, qué tipo de entrada sería tendencial o contrat tendencial 
+
+Speaker 3 (00:14:30):
+[00:14:30] Tendencial 
+
+Speaker 1 (00:14:31):
+Tendencia tendencial porque eventualmente buscamos incorporarnos a la tendencia. Por lo general, cuando tú haces eso, vas a ver que el precio suele tener muy buenos resultados cuando lo hace tendencial. Sin embargo, contrat tendencial suelen darse más rápido los resultados. Osea, es chistoso porque cuando tú vas tendencial, tarda un poquito más el precio en desarrollar su camino, pero acaba haciéndolo con más fuerza, mientras que contrat tendencial son más cortos, los take profits, pero el precio se mueve mucho más [00:15:00] rápido. Vale, sobre todo cuando son en cortos. Okey. Pero bueno, les digo en cortos entre comillas, porque recuerden que realmente el corto de uno es el largo de otro. O sea, si yo, pero un corto en bitcoin es como si ab abrir largo cent téter sí que sí. Entonces, de repente no, no es de que todas las que ellas son iguales, no, no, no. O sea, más que nada, son contra tendencial. 
+
+Speaker 1 (00:15:22):
+Es donde suele darse más rápido los movimientos. Aunque con menores ratios, cuando son tendencial, suelen darse más lentos, pero [00:15:30] suelen desarrollar más camino. Si que, si. Bien, entonces tú puedes poner ese filtro, sabes que yo estoy entrando por etapa uno y etapa dos y seleccionar cómo es tan fácil. Simplemente si el resultado de mi operación va acorde a la dirección del impulso, es tendencial. Si no es contrat tendencial, o sea, pocas palabras aquí, la estructura es alcista, verdad? Por lo que cualquier gatillo que apunte a alza sería tendencial. Mientras que cualquier gatillo que apunte a la baja sería contrat tendencial [00:16:00] tal tal entonces tú, cuando operas justamente decía tu pondrías poner, eh, en una columna a ver este que estoy tomando es tendencial o contrat tendencial. Y también compararlo al final del estudio para saber si te conviene o no tomar en cuenta la tendencia como un filtro para abrir operaciones. 
+
+Speaker 1 (00:16:16):
+En qué caso? Si los tomaría en cuenta, por ejemplo, sabes que fíjate que resulta que yo tengo 100 operaciones al año. Y esa tuve un 70 o 69 100 operando. Vamos a poner el percent operando [00:16:30] sin hacerle caso la tendencia. Y de repente cuando luego caso la tendencia baja un 80 percent, o sea 80, perdón, 80 operaciones, pero sub un 85 de efectividad, en ese caso, los números sí respaldarían que yo le haga caso a la estructura de tendencia. Y entonces tú lo agregas a tu manual de tal manera que entonces diga, sabes que bitcoin en días, cuando tengo un patrón de reversión, tengo que prestar atención a la tendencia o no. O sea, si no, pues, para que lo apunta, no. Pero si le tienes que hacer caso, parte de tus reglas [00:17:00] en el grimo es de, por ejemplo, eh, gatillo en pinzas válido o no válido? 
+
+Speaker 1 (00:17:04):
+No? Pues sí, sí, es válido. O sea por la efectividad. Recuerden que si tiene menos del percent, no lo vamos a tomar como un operador. Un operador activo vale, sino nada más. Seguimos el registro, pero no lo operamos solo aquellos que tengan el o más es donde sí lo vamos a estar este operado. Vale, no, pues que si es valido porque tiene percent más. Pero además, yo tengo aquí una anotación que el take profit uno es al, pero antes de entrar a la operación aquí, me está diciendo que [00:17:30] tiene que ser tendencial o contra tendencial. Si no lo dice, pues no le prestas la atención. Pero si si lo dice, tendrías que validarlo. Sabes que fíjate que este operador es contrat tendencial. Entonces tú estás viendo cuál la tendencia al cista. Ah, bueno, pues si lo voy a tomar en cuenta, en cambio, osea, por ejemplo, por los números, te podría decir, sabes que si te conviene operarlo tendencial, pero no contrat tendencial, podría pasar no que cuando tú tienes una estructura cista se dé muy bien este patrón cuando vaya en contra. 
+
+Speaker 1 (00:17:57):
+Pero cuando tu tienes una estructura cista y este patrón [00:18:00] concuerdes, digamos en resultado con que siga la dirección del precio actual, ose sea del de la estructura, perdón del impulso, no te de muy buenos resultados. Entonces van anotar que no solamente es el gatillo donde se de sino con ciertos filtros, va a cambiar el comportamiento. No sé si de hecho ya lo habrán notado ahorita que lo están trabajando, que de repente los gatillos cambian la efectividad, dependiendo si se dan en una etapa uno o en una etapa dos, alguien no lo ha notado, algo así, sí [00:18:30] o otro, ya no han hecho el filtro para hacer el filtro. Tienen que poner, por ejemplo, eh, primer filtro gatillo, voy a trabajar con puras fake out. Vale. Y en fake out, eh, tendríamos que poner etapa uno y etapa dos nonosotros tú pones, eh, fake out con etapa una y etapa dos en total son tantas operaciones no? 
+
+Speaker 1 (00:18:48):
+Osea, tomando en cuenta las dos, luego a ver en etapa uno, cuántas son y qué efectividad tiene. Y luego cambias el filtro a que solo te muestre es que tu puedes combinar filtros, puedes poner que esté activo el del faout y [00:19:00] además el de la etapa. Entonces tu puedes poner a ver, quiero ver todos los fa, outs y tomas todo el número parejo y su efectividad. Y luego tomas fake out y además activas el de la etapa uno. Entonces solo quiero ver los que se hayan dado en etapa uno. Y quiero de los resultados. Entonces tú puedes ver si en verdad cambia o no que lo operas en una u otra etapa. Chica chi. Sí, hasta acá dudas preg es que to interesante e importante porque esto a lo mejor no lo van a hacer en un primer memento cuando [00:19:30] traen en real. Pero si es algo a lo que me gustaría que estén preparados cuando ya quieran evolucionar el trading, algo más complejo chiqui sí, mire, les voy a platicar un caso, eh, por ejemplo, de operativa entre michi, yo les voy a platicar, los voy a platicar, pero no quiero que lo operen porque vuelvo a repetir o seaa. 
+
+Speaker 1 (00:19:48):
+No quiero que lo operen sin un back porque como les he dicho, y lo voy a repetir, cada sistema es independiente, o sea, cada uno va a tener una efectividad con cosas que de detect, por lo que es importante que [00:20:00] así el otro te diga, es que los fa out son la mejor herramienta del mundo. Y con esto la vas a romper? No, no, por eso lo apliques a ciegas, sino que lo pongas a prueba primero. Vale? Pero les voy a platicar un gatillo que para nosotros es brutal. O sea que nos encanta, es justamente ondas cinco de cinco, okey? O sea, detectamos una estructura clara. Es un primer, digamos, fíjese, le voy a platicar un poquito como lo platicamos nosotros. Primero que nada, requisito tener un conteo de ondas, claro. O sea, si no puedo contar [00:20:30] claramente un o sea, si se da interpretación de que a lo mejor es o no es, ese no me sirve. 
+
+Speaker 1 (00:20:35):
+Tiene que verse claramente la interpretación de ondas. Osea ejemplo, por ejemplo, acá está bien clarito para nosotros este no un dos, tres, cuatro, cinco, aquí, aquí no hay duda, no, osea, ahí se ve, se ve clarísimo alum si. Sí. Vale. Nuestro primer requisito. Segundo requisito que en cinco buscamos un sub conteo de cinco o seaa, por ejemplo. Acá vamos, voy, vamos a regresar un poquito a la historia [00:21:00] para que me pueda ir a uno más. Chiquito, papá, cuatro horas. Pues yo espero un subo de cinco. Vale. Entonces, tomando en cuenta que esta última parte es el último de cinco que de hecho hasta aquí estoy, irá d, una entrada en largo, pero eso no tiene nada que ver por aquí. Tengo un dos, tres, cuatro, cinco. Yo sé que acá el precio me tuvo que haber desarrollado un camino de cinco. Vale? Pues para nosotros, yo sí lo veo. 
+
+Speaker 1 (00:21:25):
+Clarín es uno dos. Luego hizo una subestructura [00:21:30] un tres, cuatro y cinco en a veces lo hizo. Vale, por lo que a partir de acá nosotros tendríamos una estructura clara que cinco de cinco esperamos una ruptura. Y a la entrada del mismo, esperamos diferentes gatillos aquí. Si tenemos dos métodos que nos encantan en cinco de cinco sobre todo, o sea, el primero que tenemos para que se entienda, voy es dibujar aquí gráficamente. Tengo un, voy, voy a alejar un poquito para que tenga espacio para dibujarlo. Es cuando tengo un dos, [00:22:00] tres, cuatro, cinco claras. Y luego aquí en cinco, yo espero, or sí que para mí dos cosas ideales. El primero es cuando te hace cinco cantatas, osea que se ven super claras. O sea, además, esta, por ejemplo, sin práctica. Yo sé que a lo mejor no la ven tan clara por esto, no? 
+
+Speaker 1 (00:22:17):
+Entonces, cuando no pasa esto, no te preocupes, osea, tú sabes que estás en cinco. Entonces la primera condición es que tú tengas clarísimo este final de cinco. Vale? La segunda es cuando no tenemos una clara en cinco, cuando tenemos algo que se [00:22:30] le conoce como pauta final para esta pauta final, hay variaciones. Tendrían que estudiar un poquito más lo de Elliot que estas pautas finals se dan, por ejemplo, cuando tú tienes invasiones de cuatro en uno por acá, cuando pasa esto, y esto se queda corto y la cere del pastel es que detectemos divergencias en contra de la estructura al final de tres y cinco, o sea, las divergencias que más nos importan a nosotros son las que se dan entre este y este. Las otras [00:23:00] no nos importan tanto. Vale, tres y cinco. Y si a su vez framente yo tengo tres y cinco, aquí es donde estamos ahora. 
+
+Speaker 1 (00:23:05):
+Sí que se pone el semáforo para arrancar, no? Entonces, en cuanto tenemos la estructura de cinco, se prende esta pan en cuanto tenemos la divergencia en tres y cinco. Pam, estamos listo. Y eso lo estamos esperando. Nuestro gatillo, nuestro gatillo en este caso son entras estructurales o seaa. Una vez que se rompe la estructura, que por lo general es a dos o cuatro, o sea que atrasamos y sea dos o cuatro, tenemos dos oportunidades para entrar. O sea, sino se nos va una. Tenemos la [00:23:30] otra. Porque porque el ideal para nosotros es el dos cuatro del cinco de cinco. Por qué? Porque si yo entro desde acá, tengo un mucho mejor rat de operativa a que si entro el rompimiento de dos cuatro de acá, sí, que sí, 
+
+Speaker 4 (00:23:44):
+Claro. Okey, okey. 
+
+Speaker 1 (00:23:46):
+Entonces nos agarraron 
+
+Speaker 4 (00:23:47):
+Una cuña más chica. 
+
+Speaker 1 (00:23:49):
+Exactamente. Si es que se da una cuña. O sea, casi siempre es un. Ahora sí que tenemos un dos cinco y tenemos dos, cuatro, dos, cuatro, el que nos ayuda ahora, ese es la siguiente, cuando [00:24:00] eso, esto es algo muy bueno. O sea que tengamos una estructura al final con divergencia para nosotros ya es bueno, sea una sola estructura completa con una divergencia bajista. Si esto se complementa con la etapa dos, que casi siempre lo hacemos más bien, no, casi siempre, siempre lo hacemos porque de hecho, gracias a la etapa dos, en estos casos, tú detectas muy bien las zonas de probabilidad de cinco como lo hacemos justamente con los canales. Acudan cuando platicamos de las, eh, el tip para detectar la las estructuras [00:24:30] aquí es lo que hacemos por acá. Yo tengo un dos, tres. Y en cuanto tengo tres, a mí me gusta mucho agarrar uno y tres, porque cuando punto a punto entre uno y tres y con ayuda de dos, proyecta la alta probabilidad de dónde va a terminar cuatro ose hasta donde podría terminar. 
+
+Speaker 1 (00:24:47):
+Y después de esto, ahora lo haces al revés, tu tienes tres cuatro. Y dependiendo de lo que esté más alto, de hecho, ahí están los videos, no? Si se acuerdan, tu puedes proyectar hasta donde podría llegar cinco. Vale, en caso de que lo tengas diferenciado, tú [00:25:00] apunta la primera parte del canal aparte de uno. Pero si llega a romper cinco, por ejemplo, esta zona, tu simplemente lo que haces es que trasladas el canal a tres. Y con eso tienes tu zona de alta probabilidad. Entonces, como ven la etapa dos y las ondas de Elliot están pero alta, altamente relacionadas. Pues si les haces escaso, tienes tus zonas ideales para abrir operaciones. Entonces aquí pones aún más de tu parte a la probabilidad. Entonces, bueno, si ya tenemos una estructura de cinco completa con una etapa [00:25:30] dos, o sea en canal, es mágico. Si, además de eso, tengo un conteo de cinco en cinco aún mejor. 
+
+Speaker 1 (00:25:37):
+Si este cinco en chiquito lo puedo destripar en menores aún más. Esto es brutal, que fue lo que hicimos. La gran caída de cuanto fue la 17? No, no, no fue la 17, fue hace año y medio. O sea bueno que lo estuvo el máximo en los 60, el veinti porque hizo esto y también hizo el un dos, tres, cuatro, cinco. Entonces tengo una superestructura, o sea, es, digamos que convergencias, [00:26:00] vale, pero pero, pero, pero si no me hace un conteo, claro, aún así yo tengo otras fases estructurales que nos pueden ayudar. Sabes que el cinco no me hizo el tradicional, sino que me hizo correcciones en a veces, a veces es otra pauta final, pero a veces pasa que el precio empieza a hacer a uno, dos, tres, cuatro, cinco es algo así. Es una pauta final. Entonces, cuando tenemos una pauta final que no es una corrección [00:26:30] tradicional, o sea, porque no cumple los valores o algo así, porque a veces aquí la dibujé muy bonito. 
+
+Speaker 1 (00:26:34):
+Pero a veces este ABC se ve todo cuo así todo raro. Entonces hacemos un conteo y más que nada, ahí nos apoyamos de la etapa dos dos. O sea, en esta última parte hacemos, tratamos de encontrar la el patrón que encierre todo lo que sería el final de cinco, o sea lo que encaje mejor. O sea, por ejemplo, aquí yo encontraría algo así, vamos, vale. Y entonces con base en esto, al rompimiento de estas figuras es donde se da nuestro gatillo. O sea, es el el [00:27:00] el semáforo tres que se pone en activo y es donde disparamos en corto, por ejemplo, acá ponle que tú no tenías dos, tres, cuatro, cinco por apart. Cuando hace pautas finales, por lo general cinco se queda muy corta. Pero una vez que estás en cinco, fíjate que te forma patrones de ahora sí que te forma un patrón que te permite cerrar lo que sería el final de cinco, por lo que acá directamente yo podría tomar, encerrar, encerrar. Y al rompimiento de este patrón entran en encontrar en una posición en contra chico. Sí, vamos [00:27:30] a ver, vamos a ver rompimiento y vámonos. Okey, se entiendes? Se entiende, no se entiende. 
+
+Speaker 5 (00:27:44):
+Sí, 
+
+Speaker 1 (00:27:45):
+O sea, cuando no tienes un un final de claro en cinco. Entonces que lo que hace es que lo que tú sabes que es la última parte del esquema correctivo, lo encierras en el patrón que te dé triángulo, canal o que sea, casi siempre van a hacer cuñas o canales, [00:28:00] casi siempre cuando tengan cuñas, aún así sospechen porque muchas veces la cuña se transforma en canal. Cómo es esto que oye, fíjate que yo tengo una estructura que de repente me hace un y aquí tengo clarito la cuña. Vale, entonces yo sé que la cuña va a romper y demás a una hacían que tengas la cuña. A mí me gusta muchísimo agarrar pa pan y traa el objetivo del canal porque muchas veces se transforma. 
+
+Speaker 1 (00:28:27):
+Es como cuando trabajamos el triángulo. Bueno, este, [00:28:30] por ejemplo, es un set que a nosotros nos encanta. No es el único con el que trabajamos, pero nos da una alta, alta efectividad de retorno. O sea, porque es mucho menor el número de ocasiones que aparece con respecto a cualquier otro patrón. Pero cuando aparece, sabemos que es ose cantado, no ose. Y aunque nos bote, nosotros estamos esperando, digamos que, oye, fíjate que no fue claro, claro, al final ahí te tocó la stop, pero sigue estando al final de la estructura. Entonces lo único que hacemos es crecer la estructura para ver dónde está contenida. [00:29:00] Por ejemplo, esto de bitcoin bitcoin acá vamos a platicar aquí rápidamente que para mí está cumpliendo el escama muy bien, que es uno, dos, cuatro, cinco, porque además le hizo fractal todo esto. Luego es un a b c. Y a partir de aquí, uno, dos, tres, cuatro. 
+
+Speaker 1 (00:29:17):
+Yo sé que esto está el final de cinco, vale, está muy acelerado el precio. Eso sí, por lo que yo espero que la corrección cuando suceda, va a estar horrible porque cuando el precio se va, ha sido fuerte, suele corregir muy, muy cañón. [00:29:30] Vale, nosotros originalmente habíamos pensado que este era el final de de cinco, así pa cuatro y cinco aquí. Entonces es la magia de on Elliot, y también es su su maldición que esto puede encajar en las otras. Así que formaciones sin mayor conflicto porque aquí se un corrige. Y cuando vuelve a subir aquí, gracias a que conozcamos las reglas, por eso les digo que primero trabaje en el la onda impulsiva porque ya en la correctiva es un poquito más difícil. Pero aun así, cuando tengas la impulsiva, recuerden que [00:30:00] cuando suele haber una corrección que ya era completa, suele llegar más menos a la zona comprendida entre uno y dos. O sea, trata de alcanzar mucho dos de la honda anterior. No sé si ya llegaron esa parte. 
+
+Speaker 1 (00:30:13):
+Vale, en cambio, sí, de cuando cuando termina el c, no creo exacto, sea yo creo, el c más menos. O sea, a BBC, suele buscar mucho la zona de entre dos cuando menos, tú sabes que esa zona de c se mete entre el uno y el dos. [00:30:30] Vale, en cambio, cuando tú tienes una estructura de sub ondas, la estructura donde suele frenar, quién se acuerda? Bueno, si no se acuerda, no se preocupen balle esa parte. Suelen retear la zona de cuatro de la sub onda de grado menor. Entonces yo ha sospechado que era un dos, tres, cuatro, cinco, i, vámonos. Entonces aquí abrimos corto, pero un primer target, porque no sabemos si si va a ser la completa o no, es excelente que la atrases a la [00:31:00] sub onda de cuatro que es por acá. Entonces, a partir de ahí, si el precio sigue rompiendo, tú incluso haces entradas piramidales. 
+
+Speaker 1 (00:31:09):
+Por qué? Porque sabes que, o sea, este es como tu primer condicional. Mira, yo sospecho para que se entienda como es que pensamos un poquito, no, yo sospecho que este es el final de cinco, por lo que tendría que corregir aquí. Ahora, yo no sé si esto va a ser la onda completa o la estructura de sub ondas, por lo que tengo un primer objetivo acá. Un siguiéndote objetivo sería la sub onda de dos [00:31:30] chica chi hoy, incluso ya que conoces el bicon nachi. Pues tu sabes que si estás viniendo toda esta estructura, podrías ver cómo se comporta a ir gestionando con un vico. Vale, pero bueno, si llega a partir de este número, yo ahora sí que pan take profit recorres stop. Y a partir de ahí, si tú ves que hace ahora, sí que la estructura y vuelve a romper sobre todo que tenías una línea de control con mucho mayor confianza. 
+
+Speaker 1 (00:31:54):
+Yo hubiera entrado un rompimiento aquí porque el rompimiento de esta zona hubiera dado más pauta que yo [00:32:00] pensara que era una corrección más profunda porque ya hubiéramos perdido el solo de cuatro. Sí que sí. Sí. Sí. Entonces pam pam, yo aquí me preparaba para un rompimiento, pero el mismo rompimiento no se da por lo que sube. Y en cuanto llegas cinco, o sea, ya me hubiera botado en el punto de entrada. Y entonces tú, qué haces ahí? Ah, hay que lástima. Pues no, no pasa nada. Entonces, al contrario, esto te da una validación. Sabes qué? Si freno acá. Y esto sigue subiendo, qué significa esto? Quera la pauta [00:32:30] impulsiva completa o más bien, yo sé que en las reglas esto barre retear sub onda de cuatro frene en cuatro. Por lo tanto, entonces cuatro es este vale de una suda. Entonces sería uno, dos, tres, cuatro, cinco de tres. O sea, todo esto sería tres. Entonces pasa a ver uno, dos, tres completo y cuatro acá, pero de la gra onda de grado mayor, por lo que ahora yo le estoy viendo así. Okey, 
+
+Speaker 6 (00:32:57):
+Claro. Con una 13 extendido, [00:33:00] no 
+
+Speaker 1 (00:33:01):
+Exactamente. O sea, es un extendido tres, sigue cumpliendo las reglas porque tres no es la pequeña okey, cinco or. Así que más en cuatro, no invadido uno va muy acelerada, pero es válido. Entonces, gracias a esto ahora sí, quedamos lo mismo. No, yo podría ver a dónde llegaban las cosas en un primer memento. Al estar tan acelerado, yo podría ir a tomar uno y tres que era, digamos que aquí el final de tres, primero que yo pensaba pa, hey, pégate ahí. Y con este tratar de ver hasta donde iba a llegar cuatro, [00:33:30] o sea, estaba muy corto aquí. No me daba, pero ahorita, ya que se acomodó el precio, miren que puedo hacer, puedo tomar dos y cuatro y proyectarlo en uno y en tres, no en uno. Claramente no fue okey, porque si iba a pasar, o sea, estaba fuera de, estaba toda la estructura estaba por fuera de este canal. 
+
+Speaker 1 (00:33:49):
+Entonces es que lo más probable que iba a llegar al final de tres, no? Entonces tres. Ah, está por ahí. Entonces, hasta ahorita, esta sería mi zona de control. Ahora fíjense con esto. Las cosas me cambian porque, bueno, no me [00:34:00] cambian, sino tengo que ir evolucionando con lo que veamos en Elliot. Porque con eso que me quiere decir que el precio tiene espacio para llegar hasta acá. Vale, es un automático. Ya me hizo un rompimiento de caja, por lo que yo sí o sí, tendría que determinar que la estructura en semanas es alcista. El problema con esto es que la fase correctiva de memento quedaba así. Te los voy a poner un poquito completo. Me perdón que me vaya un poquito con Elliot, pero es para que vean cómo puede uno ir controlando sin saber a ciencia cierta lo que va a ser el mercado, sino que te vas adaptando. Pues yo tenía cinco, [00:34:30] vale, hacer cinco este qué quedamos si fuera una estructura de sub ondas? Dónde tenía que haber frenado esto en cuatro? No, 
+
+Speaker 6 (00:34:38):
+Ajá, pero no, 
+
+Speaker 1 (00:34:39):
+No en cuatro, pero no más allá. Pero qué paso que tampoco ll llegó a dos. Vale, ya tengo dos alternativas en que esto sea el a BBC o que esta sea de grado menor. Y entonces sea el otro patrón que les había dicho que no me gusta tanto, pero pues sería un poquito más peligroso, pero ahí sería que sería el de incluso por acá. Uno, dos, [00:35:00] tres, cuatro y cinco. 
+
+Speaker 6 (00:35:03):
+Mm-hmm. Okey, que so haría una corrección más severa y larga. 
+
+Speaker 1 (00:35:09):
+Exactamente que, como sea, yo sé que estas zonas por eso es que yo lo digo, o sea, una cosa es que yo no pere largo así cuerdos en France menores, pero a lo que me preguntan, oye, ahorita, si estamos tendencia, esto va a subir, hay que comprar para holding. Y yo sigo manteniéndome, es la peor zona para entrar en holding. Porque porque yo no sé iba a ser el primero o el segundo. Pero [00:35:30] en ambas me dice que esto puede subir para después corregir mucho más profundo porque la, la segunda es esta, o sea, voy a ponerla de un color diferente, vamos a ponerla verde. Vale? Pero en la segunda me dice que si está fuera la pauta completa, o sea la blanca uno, dos, tres, cuatro, cinco. Entonces la fase correctiva es una ABC. Y yo quiero muy claro el uno, dos, tres, cuatro, cinco, por lo que sé que va a ser un tres, tres, cinco o perdón un cinco, tres cinco que ahora no sé si va a ser normal en continuación, o [00:36:00] en este caso, yo veo el riesgo en que sea algo que se llama irregular. 
+
+Speaker 1 (00:36:06):
+Vale? Porque el irregular que te dice, o sea, tú tienes tres fases correctivas posible. Bueno, tienes varias, pero las más ales ya tienen un cinco. Claro al inicio es que tú tengas el cinco tres que se la BBC y cinco, o sea, la BBC sería contado que está a b c, por lo que estaríamos en esta parte. Y después cinco este cinco, si queda aquí, que es lo que yo esperaba que pasara [00:36:30] para que fuera bueno para el mercado, porque de llegar acá, tendríamos algo que se le conoce como pauta de correctiva plana, okey, podría incluso bajar más, pero podía ser plana o incluso puede ser una que se llama corrección. En continuación, qué hace esto? Que el último cinco ya no alcanza a tocar ni siquiera a los mínimos, pero tú lo vas persiguiendo. Y si tú tienes cinco, claro, puedes llegar incluso acá nada más. 
+
+Speaker 1 (00:36:52):
+Y a partir de ya nos podríamos ir y sería muy sano para el precio, pero en cambio está siendo esta otra en la cual tengo a b y el b [00:37:00] ya no está bajando, sino está cada vez subiendo más, subiendo, más, subiendo más, por lo que si llega a los máximos, me pone un problema que en automático ya no fue una pauta correctiva tradicional, sino que ya se le conoce como pauta irregular. El problema con las pautas irregulares es que casi siempre su c suele comerse por completo a okey, o sea, a diferencia de la otra. O sea, digamos que si estuviera quedado b más corta, todavía teníamos alta probabilidad de algo [00:37:30] que se conoce como continuación, eh, perdón, corrección en continuación. O sea que, vale, sí, subió, pero no alcanza a tocar el inicio de a, por lo que puede bajar tantito y a partir de irse durísimo. Pero una vez que llega a los máximos, ya es irregular, por lo que siendo irregular, casi siempre se se coa. Sí que sí. Mm, 
+
+Speaker 6 (00:37:53):
+Sí, sí. 
+
+Speaker 1 (00:37:54):
+O sea lo que nos llevaría a pensar que esto va va a corregir más feo. Eso es una opción. [00:38:00] La otra opción es de que entonces acaba imponiendo la estructura verde la dos. Entonces, como sea, ambas coinciden porque yo no sé si va a ser la pauta. O sea, una vez que el precio llega a estas zonas, yo no sé si el precio va a hacer este ahora sí que la fase impulsiva o la fase correctiva, no, perdón, no sea si va a ser este la estructura verde o la blanca chica. Sí, lo que sé es que sea una o la otra a partir de ahí, lo más probable que sería 
+
+Speaker 6 (00:38:28):
+Robot. Mm-hmm. 
+
+Speaker 1 (00:38:30):
+[00:38:30] O sea, porque si fue una corrección, eh, irregular, pues que se va a comer todo. Y si fue la verde, pues aún así es el final de cinco, y al menos yo esperaría una un reesto a cuál quedamos a cuatro? No, ambas coinciden, cha chacha. Vale, pero bueno, o sea, eso es por qué lo hacemos y porque se los platico. Porque justamente con esto es que vamos ir controlando, no, osea, sabes que no tenemos que conocer a ciencia cierta, que es lo que va a pasar, [00:39:00] pero demos que es lo que es posible y que es lo que no. Entonces, gracias a esto, tú no tienes que saber exactamente qué es lo que va a ser el mercado, sino simplemente es a ver qué información es válida o no con respecto a los datos que me está dando. Vale, entonces si tú tienes estas zonas de convergencia, es bueno entre, miren aquí, la cosa es esto, hablamos de evolución en un primer memento. Hemos platicado que tú tienes que ver el gráfico de esta manera, pura estructura del precio. Y mientras la estructura no invalide, tú vas trabajando bien. Por ejemplo, [00:39:30] en cuatro horas estamos alcistas o bajistas. 
+
+Speaker 1 (00:39:33):
+Si no ha cambiado nada en absoluto, tendría que romper al menos este valor para que yo cambie de dirección, no? Sí, sí. Entonces, mientras son perus son manzanas, tú puedes mantenerte en esa posición cosa contraria a que de repente el precio suba tantito más baje y suba ahí. Si ya cambia tu caja, no, la caja ya no tendrá que romper hasta acá, sino que gracias a eso, tú puedes recorrer tus oplos al siguiente punto de control. [00:40:00] Entonces ya es más fácil que tengamos un cambio de estructura. Vale? Pero además, ya que tenemos esto, yo puedo esperar a ver qué cosa coincide con qué o sea, por ejemplo, yo sé que aquí estamos alcistas, pero justamente yo, al trazar esto, yo veo un canal as ascendente que es bajista y de memento. Digamos que en la primera fase evolutiva de nuestro sistema a mí solo me tendría que interesar que aquí, por ejemplo, hubo un fake para mí. 
+
+Speaker 1 (00:40:24):
+Yo hubo una primera entrada en corto. Vale? Tan tal. Sí. [00:40:30] Ahora para complicarla, o sea, vamos a complicarla, pero no es la manera que sea más difícil a lo tonto, no, sino que vamos a llamarle desde hoy, complicar algo cuando tenga fundamentos para para añadirse el sistema. Entonces, por ejemplo, yo la podría complicar justamente con, vamos a empezar con lo más sencillo. O sea, yo les voy a platicar lo que yo haría para irla implementando el sistema. Para mí, lo más sencillo es incorporar estos dos al mismo tiempo porque no son complejos de ver que es justamente el volumen y ya sea el rci [00:41:00] o el mac d, incluso los dos y te sientes cómodo, no? Entonces vamos a hacerlo para que se vaya entendiendo. Vamos a ponerle acá justamente el MACD, okey? Y vamos a esperar a que tengamos datos convergentes, pero vamos a tener que poner una jerarquía para esto. 
+
+Speaker 1 (00:41:17):
+La jerarquía te la va acabar dando el baptistin, pero yo les voy a decir la nuestra, por ejemplo, en jerarquía, el más pesado de todo se las lleva el r. En segundo lugar, el volumen. Y en tercero, el magdi. Ahora el magino es que está en tercer lugar por si mismo, sino que el magdi [00:41:30] a mí casi, o sea, es muy buena, pero yo casi no lo uso como tal porque al ser un sistema basado en medias, tiene un desfase, okey? O sea, para se ve la divergencia en el madi. Ya la habías detectado desde antes en el RRC y el RRC suele adelantarse a la estructura de del precio. Por eso no sé si han visto que yo de repente tomo un precio, pero busco justamente esos puntos en la estructura del rci y casi siempre están un poquito adelante. Sí que chi. [00:42:00] Ajá. 
+
+Speaker 1 (00:42:02):
+Por ejemplo, hablamos de estos puntos, miren, pico y pico aquí se reflejan también en el magdi casi a la misma zona, pero con un ligero desfase es más, aquí se dio un poquito más. No sé si lo alcanzan a notar acá entre esos dos puntos y estos dos puntos. O sea, si se alcanza a reflejar, pero en el magdi suele pasar después. Ahora no es mal lo que lo ocupes. Porque más bien que pasa cuando tú tienes estos y esperas a que hay una convergencia de información, vale, o sea, cuando co, cuando ambas [00:42:30] ahora sí que ambos indicadores te dicen lo mismo es mucho más probable que sucedan las cosas. Ahora, yo también les voy a decir algo. Si tú no ves mucha gran diferencia más que oye, cuando sea convergente, me va bien, pero casi siempre las detecto iguales. Yo la verdad, soy más partidario de simplificar las cosas, por lo que si casi casi me dan la misma información, yo prefiero trabajar nada más con un indicador chiqui chi, o sea, llevármela así, tal cual vale, este y aparte, pues que esta suest tiene [00:43:00] otros indicadores, no como lo platicamos la vez pasada. 
+
+Speaker 1 (00:43:02):
+Entonces, por ejemplo, aquí yo tengo que aquí tengo un cruso de esto clásico cruso esto clásico hacia arriba, sea que para mí, en el momento en que desaparezca el símbolo y aparezca tu trilito hacia abajo. Y además tengo una divergencia, va a ser mucho más fortaleza bajista, no? Entonces, bueno, yo integraría primero el volumen y demás porque porque con el volumen, voy a también a empezar a ver cómo va la el comportamiento de las transacciones. Por ejemplo, habíamos platicado acá, vamos a subirnos tantito aquí en cuatro horas que nos dice el volumen, vean las franjas de volumen [00:43:30] máximo sobre todo y aprendan a verlo más como zonas de volumen a que una sola barra vale. Pues vean en esta zona de volumen, vamos a, recuerden que los puntos interesantes son justamente los que llamaríamos en los finales de movimiento, por lo que encontremos primero las estructuras acá, no de las estructuras que yo veo en este memento para todo este gran movimiento. 
+
+Speaker 1 (00:43:49):
+Son estas? No? De acuerdo, no. De acuerdo, sí, ajá. Sí. Entonces, cuáles son los puntos que a mí me van a importar para el volumen? [00:44:00] Pues solamente que ellos, qué coincidan con estos máximos y mínimos? Lo que pasen el inter me interesa. Pero a nivel fractal, cuando se estaba desarrollando ya, una vez que está desarrollado, ya no me importa, sino me importan estos puntos comparativos para que yo pueda ver qué sucede. Vale, por ejemplo, vamos a ver en este punto comparativo, vean cómo estaba el volumen aquí. No vamos a poner una rayita aquí, pa, pa, este era el volumen, o sea promedio que estaba manejando para ese memento después para cuando llega el siguiente punto, no importa si está más. Ahora sí que tan separado [00:44:30] está, simplemente está más arriba. Entonces, cómo está el volumen? Se está manteniendo más alto? Pues aquí, según la referencia que yo tenía anterior, sí, verdad? Sí, hubo un aumento, por lo cual yo podría decir que de hecho aquí está la marca de volumen. O sea, sí, esto es acorde, vamos, bien. O sea, la tendencia, si está pa. Bien, okey, nuevamente volvemos a subir hasta este memento. El volumen me está indicando un agotamiento. 
+
+Speaker 7 (00:44:54):
+No, 
+
+Speaker 1 (00:44:55):
+No, aquí en cuatro horas. Exacto. Se sigue manteniendo los [00:45:00] puntos de interés serían cuando, por ejemplo, si tenemos este este mismo punto, pero si el volumen se hubiera quedado muy corto, entonces digo, sabes que ahí, si ya la caída es, está casi cantada, no, que, por ejemplo, es Luke, yo creo que podríamos esperar. O sea, tomando en cuenta que el precio podría subir un poquito más que haga este punto. Y pam, y que yo pueda comparar después este punto con el nuevo máximo y en el memento en que el volumen claramente ahora sí estén divergencia entre estos dos es donde yo sé. Ahora sí, las probabilidades de caída explotan ahora, [00:45:30] este suceso espéra tantito, vamos a subir de tren, que es donde nos interesa un poquito, no? Entonces vamos a ver este punto de acá. Pues ha mantenido, de hecho, este en semanas, no nos dice nada porque el volumen estaba muy, muy bajo en todas. Okey? Pues vámonos a días, sea igual en días, ya volumen en esos igual, fíjense máximo. Vale, entonces por aquí estaba el volumen se ha mantenido bien aquí volumen. Hubo ligeramente más alto. Aquí es donde días [00:46:00] ya no me está haciendo acorde. Si lo ven, sí, el primer pico está acá, pan, siguiente pico mayor. Y hubo incluso un aumento de volumen pa. Vale. Y ahorita está más alto y el volumen ya me está quedando de ver. 
+
+Speaker 8 (00:46:15):
+Sí, sí, 
+
+Speaker 1 (00:46:16):
+Va que va. Pero bien, eso es para que vease el interés. Pero sepan algo, o sea, eso es para que vea el interés y para que nos interesa ver el interés y las operaciones, porque cuando vamos a sumarnos a una tendencia, nos interesa [00:46:30] subirnos en aquella donde haya muchas personas interesadas justamente para que nos sumemos con ella. Pero ahora les voy a preguntar, esto es una pregunta bien importante. Así que pongan atención y piénselo forzosamente. Tiene que haber un gran volumen para que el precio se mueva. 
+
+Speaker 7 (00:46:46):
+No, no, 
+
+Speaker 1 (00:46:48):
+Claramente que no puede haber muy pocos participantes porque lo único que yo necesito para que el precio se mueva es oferta y demanda. Entonces, si de repente aquí hay 1000 millones de cuates vendiendo y 1000 millones comprando [00:47:00] el precio, el volumen puede tener un montón, o sea, el volumen puede explotar, pero el precio se puede quedar casi igual. Vale, en cambio, si de repente solo tengo 100 cuates comprando y 10 vendiendo, el precio va a subir. Sí que sí. La diferencia es que el volumen va a quedar muy corto. Entonces este es la estructura. Bueno, este es el comportamiento que me interesa en el volumen, no tanto, osea, no solamente ver los picos, sino justamente que yo pueda comparar entre pico y pico para que pueda hacer [00:47:30] estas deducciones. Bien, pero el volumen hasta ahí me dice no me da nunca una pauta. Solo te dice cuando algo va bien o no, de ahí en fuera, no te aporta más información el volumen. Entonces el rci ahí. Sí. Porque como mide las fuerzas de las transacciones, o sea las acumuladas y demás, entonces tú puedes ver realmente cómo se ha comportado históricamente con respecto a picos anteriores. Y las divergencias te suelen hablar un poquito más claro, incluso que el volumen vale, sobre todo porque van a descubrir [00:48:00] que hay activos que no te proporcionan datos del volumen si lo han visto. 
+
+Speaker 2 (00:48:06):
+Sí, sí, eso no. Este, 
+
+Speaker 1 (00:48:10):
+Por ejemplo, 
+
+Speaker 2 (00:48:11):
+No hay volumen. Ah, okey, 
+
+Speaker 1 (00:48:14):
+Okey. En los índices, por lo general no te van a manejar de volumen cha, cha chan, o sea, varios varios no te van a manejar volumen. Okey, entonces, oh, problema o sea, por qué? Porque tendrían que sumar el volumen de todos los que están indie indexados. 
+
+Speaker 2 (00:48:30):
+[00:48:30] Sí, sí, 
+
+Speaker 1 (00:48:31):
+Okey, okey. Entonces por eso es que, oye, entonces, qué hago ahí en mi sistema? Por eso que a mí me gusta tener sistema. Bueno, este indicadores que me ayudan a trabajar en conjunto, no? Entonces el siguiente que yo incorporaría justamente son divergencias. Recuerden que la divergencia por sí mismo no es un gatillo, sino que la divergencia, al igual que con el volumen, te va ayudar a decir cuando algo no va bien en la estructura tan, tan okey. Y también te ayuda a ver cuando las fuerzas bajistas, eh, mire a [00:49:00] poner un ejemplo que también funciona mucho volumen igual aquí. Fíjense la estructura que vamos a comparar es esta no sube, baja ligeramente, sube, baja ligeramente, sube, vamos a poner mínimo máximo mínimo. Y vamos a ponerlo hasta acá. Vamos a comprar estos puntos y fíjense que lo podemos ver también en el interés de las caídas. Fíjense su vida, cómo está el volumen en esta parte alto en la fase correctiva que notan con el volumen 
+
+Speaker 2 (00:49:27):
+Baja, 
+
+Speaker 1 (00:49:29):
+Baja, [00:49:30] okey, otra vez pico, insista. Qué pasa con el volumen? Sube. Entonces, casi casi podemos detectar en cada subida. El volumen aumenta como lo podemos este ahora sí que esto qué significa para nosotros 
+
+Speaker 2 (00:49:46):
+Un interés? Cómo 
+
+Speaker 1 (00:49:48):
+Que hay más interés alcista o sacar de que hay un movimiento ista que bajista, o sea que es otra manera de detectar cuando las también. Entonces, esta información, si tú además la la comparas a los puntos del r [00:50:00] cuando coinciden, es donde tienes la zona de mayor probabilidad, sobre todo a nosotros como nos gusta ver esto. Cuando detectamos un comportamiento estructural que te dice que algo no va bien, esto lo trasladamos al frente menor. Es como para cuando decimos sabes que aquí fíjete sube, después, baja. Aquí hay más interés todavía este qué hubo más volumen en la subida o la bajada? 
+
+Speaker 2 (00:50:25):
+Subida bajada, 
+
+Speaker 6 (00:50:26):
+Parece 
+
+Speaker 1 (00:50:28):
+En la bajada. Estamos por acá. Mientras [00:50:30] que la subida por acá. 
+
+Speaker 6 (00:50:31):
+Ah, okey, sí, sí. Entonces, en la subida, 
+
+Speaker 1 (00:50:34):
+En la subida y adicional, cuando estamos aquí en la parte baja, como ven, le reía aquí. 
+
+Speaker 6 (00:50:41):
+Mm-hmm, que 
+
+Speaker 1 (00:50:43):
+Ahí por aquí 
+
+Speaker 6 (00:50:43):
+También lo sigue llegando la zona el 
+
+Speaker 1 (00:50:46):
+50, no. Y aparte tenemos una divergencia. No miren entre esos puntos. Es pico y pico. Yo tengo ls entre unos puntos a la misma altura. Mientras que aquí tengo los picos más altos inclusive fíjense para este memento, [00:51:00] tú pudiste haber aplicado un bicon aquí. Vale? Porque tenías pam, estructura baja. Y aquí tienes tu divergencia entrada donde era en el 38, no 
+
+Speaker 1 (00:51:13):
+Tepe uno, tp dos, vale? O sea, fíjense también que esos gatitos, o sea, te ayudan cuando de repente no tienes estructuras claras. Bueno, y quiero operar para mí lo ideal que no uti una estructura clara, no, pero yo también digo, oye, hoy, si no tenemos nada por este lado, tenemos otros métodos de entrada. Qué es lo que quiero que entiendan [00:51:30] ahorita que es lo mágico de este asunto que vamos a trabajar estas últimas sesiones en ideas para que tengan varias metodologías de entrada. O sea, porque porque son herramientas, son para mí, me gusta decir que son como golpes de kun fu, no golpes de karate. O sea, yo cuando tengo cinco de cinco, la muerte del conejo, no, ya estoy que esa pegadura no, pero no siempre puedes dar golpes de conejo. O sea, de repente el brother te está cuidando mucho por allá. No se puede. 
+
+Speaker 1 (00:51:57):
+Entonces es como si tú fueras al combati y se lo conocieras [00:52:00] una patada, no? Entonces, si el bato no le puede dar esa patada, pues ya no haces nada, no? Entonces vamos a empezar a encontrar otras estructuras que también nos den alta probabilidad, pero que no forzosamente dependan de las mismas condiciones. Miren de inicio, es fenomenal tener la patada voladora. En serio es buenísima, okey? Porque con eso vas a operar menos. Pero cuando operas, o sea, cuando puedas dar la patada, tienes una alta probabilidad de éxitos. Pero la idea para mí como trade es que acabemos siendo maestros de ut trading, [00:52:30] ok, ose que tengamos varios sistemas que se acople a diferentes métodos. Por ejemplo, cuando yo tengo un sistema tendencial, es brutal lo de las ondas de Elliot y todo eso. Pero qué hacíamos aquí aquí? El mercado fue por completo lateral. 
+
+Speaker 6 (00:52:44):
+Sí. 
+
+Speaker 1 (00:52:45):
+Vale, entonces, cómo podíamos empezar a trabajar ahí justamente con esta comparativa de estructuras? No? Okey, porque fíjese, oye, yo quiero opera por andas Elliot. No se puede broer porque mira uno, dos, tres, cuatro, ups. Y [00:53:00] cuatro ya de ahí en la torre a toda la estructura. Mm. Porque porque porque esto no es cinco, no es uno, entonces no te puede dar como tal. Esto no es válido así. Okey. Entonces esto no te sirve claro. Entonces, qué onda entonces? Ya no, pero nada hasta que quede claro. Incluso yo no sé que iba a ser el a BBC lateral, no mientras tanto, no te sirve así como tal esto, te acabo haciendo una BBC, que es tres, tres y cinco. Pues sabes, ya que se formó, mientras tanto, tú no podías operar. O sea, esto acabó trabajándose [00:53:30] de esta manera que se conoce como, o sea, ya cuando lo terminas, pero ya terminado es un ABC que es un tres, tres cinco, que es uno, dos, tres, cuatro, cinco, hasta que termina acá. 
+
+Speaker 1 (00:53:44):
+Ya lo puedes ver a qué padre ya lo tienes completo. Y ya puedes, nuevamente, trabajar con Elliot, trabajabas aquí con tu licita de dos cuatro, o sea, dos, cuatro rompimiento de dos, cuatro. Entras esto, los por debajo y vámonos a navegar cinco, que fue la entrada que tomamos. Vale? [00:54:00] Pero mientras no est, te completaron tus hago brother ose, una de dos. Podrías esperarte porque esa es mi patada voladora, no? Esa es otra patada. Osea, esto no es la patada de cinco de cinco, sino que es la patada de final d. C de ABC. Vale. Pero mientras se da, entonces tu qué haces en todo esto? Tienes que contar con otros métodos de trabajo. Por ejemplo, a mí el más sencillo por acá. Osea. Vale, no tengo una estructura clara. No veo que está pasando. Pero mira tu etapa dos, quiera brutal. O sea, tú podías agarrar simplemente pam. Pam. Pam encaja. Perfecto. [00:54:30] Sí que sí. Ahora vamos a hacer una comparativa aquí tengo mi estructura del precio. Vale, mientras yo no sé, o sea, porque yo estaba esperando ondas, delli, te imagine? No. Pero resulta que cuando el precio no, no, no con ondas, no lo quiero poner, pero resulta que desde aquí estoy uno, dos, tres, ya valió. Porque esto ya no fue Elliot. 
+
+Speaker 2 (00:54:50):
+Ok, sí. 
+
+Speaker 1 (00:54:52):
+Entonces acá que hago, ya no voy a trabajar. No? Pues simple. Voy a ver las estructuras y vamos a comparar las estructuras. Miren, vamos a ver [00:55:00] punto con punto. Aquí me daba información. No? Porque el precio se estaba moviendo igual. Miren, rci rci nada. Okey, otra vez vamos a bajar. Pero desde que tengo uno, dos, lo que sí puede hacer con etapa dos, que era 
+
+Speaker 2 (00:55:14):
+Un canal 
+
+Speaker 1 (00:55:16):
+Canal no que era máximo máximo de aquí quedó mínimo mínimo pan. Qué es esto? 
+
+Speaker 2 (00:55:25):
+Fake out 
+
+Speaker 1 (00:55:27):
+Faout pam sube. Cuál es tu objetivo? Potencial? Máximo, [00:55:30] media y interior, 
+
+Speaker 2 (00:55:31):
+La media y superior 
+
+Speaker 1 (00:55:33):
+Brujería. O sea, no se ajustó para nada con Elliot. Pero mira, etapa dos, medio trabajo. Ahora yo tengo un canal descendente estadísticamente hacia dónde rompe este canal. 
+
+Speaker 2 (00:55:44):
+A cierto contrario 
+
+Speaker 1 (00:55:46):
+Hacia arriba. Ahora vamos a ver las condiciones. Vamos a hacer comparativas lo mismo. O sea, recuerden a los finales de movimiento donde vamos a comparar entre este y este pico no me daba mucha información porque tenía un pico más bajo que le rec. Recibí de hecho aquí hubo una amenaza de que si bajara, porque [00:56:00] rompiendo de cinco, no hubo una divergencia como tal. O sea que esta entrada era válida solamente por el fake out, pero no le podía sumar el que dijeras ah, bueno. Y además tengo una divergencia a favor en esta ocasión. No te sumaba. O sea, ahora sí que el fake se fue, solo cumplió. Pero la verdad es que se fue cinco cuates, no? Ahora siguiente, yo aquí tengo pam. Y aquí no tengo un patrón de reversión como tal en este fray, al menos no, pero vamos a comparar los picos este pico con el anterior. O sea que es el máximo, sea, vamos [00:56:30] a ver cuál es el máximo de este pico este aquí. Entonces, entre este y este pico, cómo este le recibí 
+
+Speaker 2 (00:56:38):
+Mm, doble techo, decía hay a la par. 
+
+Speaker 1 (00:56:47):
+Exacto, es, es eso? Entonces, si yo tengo el rci a la misma altura, pero el precio tiene máximos más bajos. No me tengo que aprender qué tipo de de divergencia acuerda? No, [00:57:00] no nos interesa que en este caso, si soy estricto, es una divergencia oculta de continuación. Por qué? Porque mi estructura, ay, era bajista, pero no importa. Recuerden, si el precio va subiendo, vamos a buscar las divergencias arriba. Si el precio va bajando, les vamos a buscar abajo. Tan tan precio va subiendo donde las teníamos que buscar arriba, no? Y comparamos este pico con el pico anterior que había divergencia bajista. Entonces que que tan probal era un rompimiento ahí puede romper porque a fin te cuentas, el mercado hace lo que quiera, pero la [00:57:30] probabilidad es mucho menor. No me acomoda. Vale, nuevamente. Bien, el precio tenía eh, o esa es otra también el volumen. Fíjate que acá no nos está hablando mucho porque está muy, muy, muy caito. O sea, está todo se mantiene por la media. Vale? O sea que sí, exacto. Si no es claro ign ignoró ralo así. Definitivamente no otra vez viene el precio y baja, pero desde este punto, yo estaría esperando que el RRC y a [00:58:00] lo mucho, pues me frenara aquí, no echas el pico de mi r se vale. 
+
+Speaker 2 (00:58:06):
+Sí. 
+
+Speaker 1 (00:58:07):
+Entonces, desde que el precio va por acá, tú tends que decir, pues el precio tendría que estar a la misma altura. Pan aquí te digamos con una primer divergencia. Miren, sube, vuelvo a bajar acá. Cómo está el r? Y entonces que está formándonos aquí una gran resistencia en el r con divergencias alcistas. Entonces, para mí, de todas estas entradas que vimos, las mejores operaciones estaban en esta zona. [00:58:30] Okey, por qué esta es válida? Vale, si tú estás esperando nada más porque sea válido, adelante, estaba bien entrada por acá. Esto plos por acá. Take profit máximo fue aquí. Vale, medio justo, pero bueno, Dios. Pero la verdad es que para mí no tenía nada que me indicara otra subida además de de el fa out como tal no 
+
+Speaker 2 (00:58:52):
+Que 
+
+Speaker 1 (00:58:53):
+Homero lo mismo acá. No sabes que voy contra tendencia, o sea, contra la estructura, pero al menos si hubiera tenido un patrón de entrada, claro. [00:59:00] Pues al menos tenía una divergencia, favor. O sea que para mí, incluso este gatillo queda casi a la parque este porque porque tengo un indicador más, o sea que a favor de la entrada, el problema que tengo es de que va en contra de la estadística de rompimiento. No? 
+
+Speaker 2 (00:59:15):
+Claro 
+
+Speaker 1 (00:59:16):
+Si que si. O sea que para mí es casi casi como un empate entre este y este porque este suma en la r, pero resta la dirección del canal. Vale. Y de repente llegó acá donde tengo ahora. Sí, qué coincidencia que es canal [00:59:30] que apunta hacia abajo hacia donde suele romper se arriba. Tengo divergencia en el r. Sí. Y por último aquí me hizo un patrón no que fue de pinzas primero o envolverte acá. Perdón, este estar entonces sea cómo sea cha cha cha. Esta de todas era la mejor de todas. Entonces, si me hubiera preguntado, oye, si lo hubieras podido tomar una operación, hubiera sido esta no chiquitín. Sí. Entonces ahora sí, [01:00:00] todo este Charo de esta sesión de hoy fue para llegar a lo siguiente, la mentalidad del calificador, le vamos a llamar, vamos a ser calificador de operación. Entonces, a partir de ahora, bueno, de ya teníamos tiempo que habíamos dicho, habíamos mencionado que ahora les vamos a mencionar sets. 
+
+Speaker 1 (01:00:19):
+Osea, un set va a ser justamente el periodo, el lapso, perdón desde el cual vamos a hacer una comparativa en el precio. Por ejemplo, en esta ocasión, mi set va a ser desde este [01:00:30] punto en adelante. O sea, este va a ser mi set. Vale? Porque yo voy a buscar una entrada, por ejemplo, en este, en esa estructura, pero con este set, vale, entonces voy a calificar todo lo que suceda dentro del set para ponerle directamente del cero al 10. Si yo quiero de cinco estrellas, o sea, vamos a poner que es cosas, o sea, esto es lo que quiero que ustedes forjan para ustedes mismos. Vale, que si seguimos trabajando en el grupo, podemos trabajarlo en conjunto, pero primero tienen que completar sus back y todo eso. O sea eso, sí, este es el camino del [01:01:00] aprendiz. Ah, que chavo aquí si no hay, no hay cha. 
+
+Speaker 1 (01:01:03):
+Pero bueno, la cosa es esto de que vamos a hacer un ejemplo aquí de cómo vamos a calificar. Bueno, ya quedó claro desde donde vamos a comenzar. No? Entonces, primero que nada, el primer paso que yo haría es encerrar toda la estructura que hay, o sea, para que yo pueda hacer una comparativa de impulsos, no? O sea, de todo lo que hay, esto es lo que yo veo interesante de toda mi estructura actual va que va. Entonces, primero que nada, me voy a restringir a lo que yo ya ya [01:01:30] baado o sea, oye que aquí me están diciendo que ondas de Elliot, pero yo no he terminado back testing ondas de Elliot. Entonces las ondas para mí no existen. Vale, oye que me dijeron que con parabolic que me dijeron quemas que está peleando en lama. Si no tienes un ba demas, no existe para ti. 
+
+Speaker 1 (01:01:47):
+Vale. Pues vamos a partir de aquí. Por ejemplo, vamos a calificar qué cosa, si conocemos, conocemos sobre el volumen, conocemos sobre divergencias, conocemos sobre estructuras, vale? Y etapa una y etapa dos, osea, que es la estructuras, vamos a hacer una comparativa. [01:02:00] Bueno, el precio en este memento que nos va a dar entradas en corte, entradas en largo, esto lo tiene que hacer con cualquier operación. Y para esto vamos a formar los escenarios. Entonces, por ejemplo, si yo aquí llego a esta zona, pueden pasar dos cosas. Siempre hemos platicado, no? O sea que a partir de este memento o rechaza o rompe. Pero entonces tenemos que empezar primero a definir, bien, cuáles son nuestras zonas de control? Por ejemplo, este canal, primero que nada que estamos viendo acá, tendría que pertenecer a días, o sea, para que quede claro, no días, [01:02:30] vale, y es de tapados, o sea que va a punteado, yo voy a poner más gros docenas para verlo. Pero quiero que sepamos que de tapados, pero ahora se acudan que hemos platicado que cuando el precio se encuentra muy cerca de una línea de un fray mayor, esta funciona como un imán, no? 
+
+Speaker 2 (01:02:46):
+Sí, porque 
+
+Speaker 1 (01:02:47):
+Directamente la zona de acción ahorita se vería más o menos así en la de semanas. 
+
+Speaker 2 (01:02:53):
+Sí, por lo 
+
+Speaker 1 (01:02:54):
+Que esta zona está muy cercana. Entonces tengo que definir mis zonas de control. Entonces, vale, [01:03:00] el precio en esas condiciones es muy probable que llegue a la parte superior del canal, pero al encontrarse tan cerca de la zona de acción de semanas, entonces se va a sentir atraída por esta zona, por lo que es mucho más sensato para mí en lugar de tomar solamente esta línea como una zona de acción, tomar esto como una zona de conflicto que es lo que hemos platicado se acudan. 
+
+Speaker 2 (01:03:23):
+Sí, sí. 
+
+Speaker 1 (01:03:25):
+O sea, para mí, todo esto pasa hacer mi zona, por lo que cualquier operación que yo abra en esta frame [01:03:30] con respecto a esta zona tiene que tomar en cuenta esta zona de conflicto para su protección o para su entrada, por lo que fíjense lo que les voy a decir. La zona de conflicto es como si engrosáramos la línea, o sea, qué quiere decir esto? Que a partir de este memento, yo puedo tomar patrones que se den sobre la zona de conflicto, vale, aunque no, o sea, idealmente tiene que romper el canal. A mi me gusta más con confirmaciones, pero con que se den en la zona de conflicto que quede por acá siempre y cuando queden eso, [01:04:00] si por debajo de la línea morada, yo puedo tomar cualquier tipo de patrón como uno de alta probabilidad. Si que si recuerdan las restricciones, el percent a favor del rechazo, etcétera, etcétera, etcétera, no, pero de pura entrada a lo que les quiero decir es que si tenemos un rechazo, yo no voy a ponerle stop los inmediatamente pasando la línea, sino que lo voy a proteger con la zona chiqui. 
+
+Speaker 2 (01:04:21):
+Sí. Okey, 
+
+Speaker 1 (01:04:23):
+Entonces esa es primera. Entonces vamos a platicar ahora. Sí, y vamos a calificar. Entonces, qué puede pasar a continuación? Una [01:04:30] vez que estamos acá, voy a quitar tantito esto para que no nos confundamos de tanta línea. Es dos escenarios o el precio rechaza o el precio continúa. Vale. Y tenemos que empezar a calificar cuál de las dos tienen más cosas a favor en contra. Chica chi. Vamos a empezar primero con la de la ruptura. O sea la continuación. Vale, vamos a ver si rompe cuántas cosas tenemos a favor y en contra para sacar, así como ustedes saben [01:05:00] lo que es un cierre de Benjamín Franklin? 
+
+Speaker 2 (01:05:03):
+No, no, no, 
+
+Speaker 1 (01:05:05):
+Seguramente sí, pero no lo conocían con ese nombre. Ahí les vamos. Era una técnica en la cual tú tenías que decidir si algo es bueno o no. Osea, por ejemplo, oye, voy a la fiesta o no voy a la fiesta, me cobro este coche? No me compro, me compro el vestido? No? Entonces, qué haces? Pros y compras? Vale, entonces de un lado de la lista, pones todo los pros del por qué. Si tendrías que hacer algo, oye, este coche me lo compro. Si es lujoso, es cómodo, [01:05:30] suena padrísimo contras. Gasta gasolina, como si no hubiera mañana. Las piezas son muy caras. Entonces, una vez que las tienes, tienes que hacer un equilibrio y realmente verdad ser resultado. Qué es lo que más te importa? Oye, si a mí me importa más el lujo sobre el ahorro, pues es una buena decisión porque tiene todos los pros que yo necesito. Pero si para mí es más importante el ahorro de gasolina y de reparaciones, pues claramente va a ser uno, si se entiende. 
+
+Speaker 3 (01:05:53):
+Sí, 
+
+Speaker 1 (01:05:54):
+Entonces este Ben encierre tiene equ ir ligado con los resultados de nuestro back testing. [01:06:00] Vale, entonces, por ejemplo, oye, yo tengo que el precio, si continúa, cuál tenía que ser la condición para que yo entre en largo en este, en este set 
+
+Speaker 3 (01:06:11):
+Es que roé un pull 
+
+Speaker 1 (01:06:14):
+Es exacto, rompe y tenga pool. Ya tengo un primer dato para apuntar aquí. Va a ser el del pool. Vale, entonces lo primero que yo tendría que hacer para este set or. Si. Set uno, hora, si vamos a llamar el set al cista, es que la entrada es con pool. Lo primero que tengo que hacer es i a mi back testing. [01:06:30] Cómo muestra mi resultado de mi back que me va a mí con respecto al pullback? No? Pues fíjate que si es válido en este fre y todo. Ah, pues en ese caso es un set que puede ser válido todavía para mí. Pero de pura entrada, si tú dices, oye a mí, los puls no me dan el rendimiento que yo espero. Entonces en automático, por mucho que se vaya hasta el cielo, el precio es una entrada que a ti no te interesa. Sí, me explico. 
+
+Speaker 3 (01:06:57):
+Sí, 
+
+Speaker 1 (01:06:58):
+Sí, vamos poniendo entonces en [01:07:00] el alcista vamos poner aquí pool segunda, tenemos divergencia a favor o en contra de la de la ruptura 
+
+Speaker 3 (01:07:08):
+En contra 
+
+Speaker 1 (01:07:10):
+En contra? No. Entonces vamos a poner aquí que hay divergencia. Pues vamos a poner aquí una de de divergencia. Vamos a poner la divergencia en contra. Vale, este que otra cosa favor. Podríamos ver el volumen está [01:07:30] mostrando un aumento de interés con respecto a los picos anteriores o incluso no. Entonces incluso volumen disminuyendo. Mm-hmm. Okey, qué otra? Este patrón de etapa dos se vamos a ponerle etapa dos. Va a favor o en contra de la tendencia de esta de esta operación 
+
+Speaker 3 (01:07:53):
+Contra contra 
+
+Speaker 6 (01:07:54):
+Va en contra 
+
+Speaker 1 (01:07:56):
+En contra. Qué otra cosa podríamos sumar? No este [01:08:00] a favor. O sea, busquemos o sea, tenemos que ser neutro. Eso sí, no. Pongamos cosas que queremos ver, sino tenemos que ser impartiales en las en las operaciones, eh? O sea, eso es importante. Entonces, por ejemplo, aquí 
+
+Speaker 6 (01:08:12):
+De dos zonas 
+
+Speaker 1 (01:08:14):
+Está cruzando, pero ahí todavía no lo cruzan. Bueno, si cruzando zonas eso tendríamos una buena no que tengo. Pero bueno, eso es medio neutro porque recuerda que toda la zona que es cruzada se convierte del bando contrario. 
+
+Speaker 6 (01:08:25):
+Ajá. No me refiero de que tendría que, o sea, para que sea para que cruce y haga el puo o [01:08:30] algo así, tendría que cruzar primero esta esta línea que de hecho creo que es de uno más grande, no? O sea, lleva más 
+
+Speaker 9 (01:08:36):
+Claro ahora 
+
+Speaker 1 (01:08:39):
+Que que eso ya no lo sabemos nosotros. Y ya no depende de nosotros, no? O sea, porque ya ya así hace el pool es porque ya las cruzó. 
+
+Speaker 6 (01:08:45):
+Claro, claro, pero no, yo digo antes, pero la de que rompa 
+
+Speaker 1 (01:08:50):
+Eso, eso sí, la problema que rompan. Pero mientras tanto, digo que más que la probabilidad es, vamos a calificar el trade. 
+
+Speaker 6 (01:08:57):
+Okey, 
+
+Speaker 1 (01:08:58):
+Okey, es por si ya lo hace. [01:09:00] Entonces, por ejemplo, aquí tengo que, eh, es con pool y que tengo divergencia que no me apoya el volumen bajando. Y la et tapa dos. Ups. Y bueno, este es lo que tengo, todo este en general, no de aquí, cosas son a favori en contra. Aquí tendrías que ver, por ejemplo, oye, fíjate que mi pool, que a mí me va muy bien. La estadística no, osea. Fíjate que en la estadística de pullback en esta zona me va muy bien. Ah, pues este va a estar en el de a favor, no? Por ejemplo, oye que la divergencia en contra aquí va a depender del bac. Es lo que les digo no? Pues fíjate que a mí y estadísticamente que [01:09:30] por mucho que tenga la divergencia en contra, me va bien. Ah, pues lo pondrías en la favor. Pero si en tus números te dice que va en contra, lo dejas en contra, no lo mismo con el volumen. Fíjate, cambi a mis números. Me dice que el volumen es bueno, malo. O sea, porque estos solo son datos, pues, o sea, son calificador. Y tú para definir si es bueno, malo para tu trade, lo tienes que comparar con tu back testing. Entonces el pool me va bien, adelante. No fíjate que el pool va muy mal. Ah, pues entonces es algo que resta en lugar de sumar chiqui sí, que la divergencia no favor en contra. [01:10:00] Dígame, 
+
+Speaker 9 (01:10:02):
+Perdón. Y la la línea esta de pivote de semanas. No la podríamos sumar como que es una resistencia, o sea, las partes negativas de 
+
+Speaker 1 (01:10:11):
+Es que sí, la podía sumar. Pero toma en cuenta que lo que estamos calificado es el trade. Una vez que sea válido, o sea, tú no vas a tomar un largo muy bien y no hasta que rompe. Entonces tú, para que estés entrando es porque el precio ya hizo esto. 
+
+Speaker 9 (01:10:26):
+Claro. Entonces es más bien, 
+
+Speaker 1 (01:10:28):
+Lo que vamos a medir es la estadística que [01:10:30] nos da nuestro ba con respecto a los datos calificador, por ejemplo, aquí el calificador es que que vale, entonces el pool es el que calific oye, mi pull me da más del percent. Sí. Entonces esto si es bueno, precio lo de bueno, 
+
+Speaker 9 (01:10:43):
+Si nos hace un patrón, digamos ahí, si sería un sed, digamos que nos favorece la resistencia, un patrón en vez del pool. 
+
+Speaker 1 (01:10:52):
+Mira. Y de hecho nos vamos a hacer los dos. Vamos a platicarlo. No vamos a poner el a ver, caso uno tiene la entrada por fuerza que hacer con pull o sea, no hay de otra. [01:11:00] Vale, pues yo tengo por lo puse aquí porque esto yo lo puedo comprar en mi efectividad con los puls vale, incluso es pul largo, corto o perfecto. Y yo puedo ver cuál es. Oye, si fuera perfecto. Si. Si. Entro si fuera imperfecto, ya no me da porque en lugar de sumar lo pongo mejor en el de restar. No? Porque los números ahí no me dan. Si me explico, si, por qué eso ya que sucede ahora vamos ir con el segundo a ver este patrón de reversión, el que sea, imaginemos que es un faout osea, [01:11:30] no lo sabemos, pero es un fake out. Imaginamos no es un fake. Vale, esa es la entrada. Todavía no vamos a poner si, bueno, si es malo, después divergencias. La tengo a favor o en contra de lo que sería el escenario bajista. Por 
+
+Speaker 6 (01:11:43):
+Favor, a favor 
+
+Speaker 1 (01:11:45):
+Saque este sería aún sí, el volumen va a favor o en contra? Ya no lo sabemos. No? O sea, ahí tendríamos que ver, pero todavía ima imaginemos por un momento que al memento del rechazo, el volumen empieza a aumentar 
+
+Speaker 6 (01:12:00):
+[01:12:00] A favor. 
+
+Speaker 1 (01:12:02):
+O sea que más el patrón de reversión y hay aumento. Ah, pues sería mm-hmm. Ahí insista. Y que la etapa dos que en este caso aquí la tenemos y se ya la conocemos está FAO en contra de esta operación. 
+
+Speaker 6 (01:12:14):
+A favor 
+
+Speaker 1 (01:12:15):
+A favor. Vale, entonces vamos a calificar los datos que ahorita ya tenemos, por ejemplo, el volumen este ya no lo podríamos tomar en cuenta porque nos hace falta el volumen en la segunda no, pero si fuera así, o sea, ya tendríamos con qué compararlo para ver qué tan buen trade [01:12:30] es. Oye, que me da un faout esto no me está diciendo si es bueno, es malo, sino que lo tengo que comparar con mis números. Vale, hoy yo tengo un faout y resulta que en mis números no soy una papa, no? O sea, no, no se me dan los face me en ese caso, no es bueno, es malo, okey? Pero no fíjate que mis números los fakes que casi siempre son así no los fa me dan muy buenos números. Entonces es muy bueno. Entonces esto pasa lo bueno, tal igual la divergencia a favor o en contra en mis números me dice que está bueno, adelante, igual el volumen, o sea, se va [01:13:00] comprendiendo, sea y ahorita que lo comparamos. 
+
+Speaker 1 (01:13:01):
+O sea, no son las cosas que ahorita tiene difícil por lograr, sino más bien cuando la operación ya sea válida en este memento, qué cosas que ya están en mi sistema? Sí, me están diciendo que va bien. O sea que la estadística dice que tengo probabilidad de qué se gane y cuáles me dicen que no. O sea, por ejemplo, si aquí estuviera entrando pero no tengo divergencias ni a favor ni en contra. Pues yo tendría que comparar o no. Fíjate que mi back test me dicen cuando, pero patrones de reversión de fa y out y estos no tienen divergencia [01:13:30] a favor me van mal. Pero cuando tienen divergencia a favor me van muy bien. Entonces tú ya puedes empezar a ver si la operación en específico porque miren cada operación es única. Es como si ustedes fueran lo no, así no es como si fueran ustedes son los profesionales y este es un paciente vale? 
+
+Speaker 1 (01:13:47):
+O sea, este es un un cuate, es más, no es paciente. Ustedes son los sha tanks, vale? O sea, son los los tiburones y va esta justamente se te está diciendo oye, ven y dame tu dinero porque vamos a hacer dinero juntos, no? Entonces tú vas [01:14:00] a calificar a ver si está bien, está muy bonito. Tuvo tu proyecto y demás es más imagínense en su silla. Pero pues tenemos que ver realmente si esto es un buen negocio para mí o no. Entonces saber, dime para entrar con qué sería nada? Pues que con pulo con fake. Ah, pues fíjate que y ustedes lo han visto hasta en el programa, no fíjate que yo soy un experto en fake. Entonces yo, si le entras con fake, eso es bueno para mí. Qué más? No? Y otro de los charts te dice no a mí, los fake me van de la fregada. Entonces está muy bonito el proyecto, pero yo no voy no después [01:14:30] otra no. Pues divergencias no? Pues que con divergencia en contra. A mí me vale. Porque en mis empresas, yo con divergencia a favor encu pego. Ah, pues dale es algo bueno. Pero hay otro que te dice no, si no hay divergencia para mí, yo necesito ver tus números. Si no hay divergencia, yo no voy okey. Lo mismo con el volumen. Lo mismo con la etapa dos, ya ya ya se entiende mejor con este ejemplario y creo que es más claro, así no? 
+
+Speaker 3 (01:14:51):
+Si, si. Es como sumar lo lo que hay a favor que hay en contra 
+
+Speaker 1 (01:14:58):
+Exactamente. Entonces, al final [01:15:00] de esto, inclusive pueden ser hasta más estrictos y sacar los números no? Y solamente en aquellos trades que ustedes vean que tengan un número importantes de operaciones con un rat constante de alta efectividad sea nada más válido para ustedes. O sea, a lo que voy, sabes que después de la suma, no me queda ni un mal ni un bien, sino es un eh, no. Entonces, en ese caso, el me es igual a uno. O sea, porque si no tiene los calificador necesarios para que ustedes ten confianza dejenla pasar porque [01:15:30] a fin de cuentas, en verdad, créanme, los números están en que ustedes han capaces de tener control de las operaciones, vale? Sin importar que se vaya un 100 percent ya les enseñé con números ahorita bitcoin que suba y que se vaya el no en una brother. Si tú eres constante, o sea todo, cuánta gente va ahorita esperando que haga esto ahorita para la subida? Cuántos meses no tú en esos mismos meses ya blo que te aventaste 
+
+Speaker 3 (01:15:56):
+No. Entonces es, 
+
+Speaker 1 (01:15:58):
+Es más, John, tú dime, [01:16:00] o sea tú, al 1% fbri como les fue en un año del 100 
+
+Speaker 3 (01:16:06):
+A duplicamos eso 
+
+Speaker 1 (01:16:10):
+Al uno. Ahora sí, son constantes. Vamos a ponernos un poquito más loquios ni siquiera que lleguen al del 10. No, no, no, vamos a dejarlo al tres entre el y el cinco por ci. Cuál es el rango de ganancia que hubiera tenido en ese mismo año? 
+
+Speaker 3 (01:16:24):
+Oh, 
+
+Speaker 1 (01:16:27):
+Ahí está. No, 
+
+Speaker 3 (01:16:29):
+Claro. Di [01:16:30] explicado 
+
+Speaker 1 (01:16:34):
+Entre tres a cinco x la cuenta, no? 
+
+Speaker 3 (01:16:38):
+Sí, 
+
+Speaker 1 (01:16:38):
+Entonces ten y tú di o la pregunta importante es de estas operaciones que ustedes tomaron cuál de esas operaciones les llevó más de un mes? 
+
+Speaker 3 (01:16:48):
+No ninguna ninguna. 
+
+Speaker 1 (01:16:52):
+Entonces aquí hay un costo adicional que la gente por lo general desprecia, que es el costo emocional. Okey, [01:17:00] no es lo mismo estresarte entre comillas, porque la idea es que ya nos estrenen no, sino que nos des sensibilicemos. Pero seamos sinceros, esto va a llevar un proceso, no en chila me esta si ya mañana disfruto todos los tres, no? Si no van a ver que para trade, que al 
+
+Speaker 2 (01:17:15):
+Si llegan a eso, 
+
+Speaker 1 (01:17:16):
+Que es más complicado para ustedes llevar un estrés de un par de horas de un par de días o estar durante tres meses. Es una solo operación sufriendo, no, 
+
+Speaker 2 (01:17:24):
+Claro, 
+
+Speaker 1 (01:17:26):
+Aunque no lo crean, el no platicar de esto. El no tener esta perspectiva [01:17:30] es lo que lleva la gran mayoría atronar en el trading, okey? Porque como se desesperan y todo eso se vuelven fanáticos en lugar de trader. Porque como, no sé si ustedes lo sepan, y esto es que nosotros leemos un montón de todo. Y en cuanto vimos que la psicología tenía mucho que ver, empezamos a mucha psicología. Hay hay libros buenísimos como análisis de las más psicología, las más análisis del yo, el yo, el ley, el super, yo etcétera, etcétera. Y hay una cosa que se llama como, vamos a llamarle moneda emocional, no? Y [01:18:00] entonces esto es una gran trampa que le pasa a la mente que incluso a nivel sentimental es muy común. Yo creo que se las voy a platicar así, para que lo comprendan mejor entre más tiempo. Y entre más inviertes en algo en automático, tu mente le asigna un valor alto, aunque no lo tenga. Qué quiere decir esto? Oye, yo estuve rondando a una chica a un chico durante un montón de tiempo, un montón de tiempo, un montón de tiempo y por fin me dio el si no. Y entonces, después de aunque me trate del orto como te costó tanto tiempo, eh, invertiste [01:18:30] tanto tiempo en esa relación, lo aguantas en el caso de muchos matrimonios, no? O sea, no se llevan bien. Pero pues oye, ya te aguanté tantos años, no? Entonces 
+
+Speaker 2 (01:18:38):
+Lo tienes que valer. Entonces se llama 
+
+Speaker 1 (01:18:45):
+Y lo diferente. De repente obtienes algo muy bueno. Encuentras al que pudiera ser el amor de tu vida. Pero si tan rápido que no sabes valorarlo y como no le estás invirtiendo en tiempo, piensas que es de menor valor. No sé si se comprende esto. O sea, lo han visto en las historia, 
+
+Speaker 2 (01:18:57):
+Algo así, la historia, 
+
+Speaker 1 (01:19:00):
+[01:19:00] Pero nos sucede. O sea, de repente nos aferramos a cosas que no nos convienen porque no hemos un stop para ver si realmente valen el sacrificio que estamos poniendo en ellas. Yo les voy a poner un ejemplo clarísimo en mi vida. Yo tenía un cvic que mis amigos lo apodaron como el ahí está ya hasta micha. Escuché y dijo ay sea porque yo quería ese coach 
+
+Speaker 2 (01:19:18):
+Era el que salía 
+
+Speaker 1 (01:19:19):
+Rápido, que furioso uno, el negro el que sacaba los malos. Bueno, de que lo compré la porquería, o sea la primera semana, bien, no. Y empezó con Falls. Entonces, ah, de que hay que arreglarle [01:19:30] un la suspensión que que arreglarle los soportes se las voy a super resumir ese coche. Lo tuve como por dos, tres años. Y la cab vi invirtiendo porque hice las cuentas y fue el gran sape de mi vida. El triple de lo que costaba el coche en serio o es un coche, es más, se les voy a decir al final, lo regalé. 
+
+Speaker 2 (01:19:53):
+Sí, 
+
+Speaker 1 (01:19:54):
+Sí, sí. O sea, 
+
+Speaker 1 (01:19:55):
+Ya cuando porque fue cuando sabes que al carajo y fue cuando ya empezó unos muy [01:20:00] bien. Y fue de que que cochi quieres realmente que te puedas comprar? No, osea que lo que tú desees y yo siempre quiso ir mustang cuando nos compramos el mustang y bueno, y qué le vas a hacer el otro? Vamos a venderlo. Y fue que salió nuestro cuñada. Y qué le van a hacer? No? Pues lo regalamos bro, delo en serio, o sea, ni MXN $1. Recibimos daño al tanto así, pero fue hasta que validamos realmente que era lo que le habíamos invertido que nos dijimos sabes que es que esa porquería no lo valía, pero te aferraste, te [01:20:30] aferraste, es que ya la arreglé tanto. Ya la arreglé tanto ya la arreglé tanto pasa lo mismo también en las operaciones. Hay veces en las que estás tanto tiempo, el holding esperando que algo recupera y por eso es que yo soy tan enemigo de las manos de diamante que dice no de que holding hasta la muerte. 
+
+Speaker 1 (01:20:44):
+Yo digo que más bien holding hasta que te diga que tengas que joar no. Y para eso son las zonas de control. Pero entonces aprendamos a ser impartiales o sea, por mucho que nos guste un activo, yo soy bien proco en verdad, yo soy muy proco porque yo creo que, eh, vieron el video que compartía bukele? [01:21:00] Sí, sí. Miren esto es algo que por eso les puse una tarita por ahí a los de que también me gustó que ustedes la vieran. Si no lo escucharon, la película listo, esa veanla se llama side Guys addendum. Vale, esa película te platica cerca de cómo funciona el dinero y otras cosas que esas puedan. Ahora, si a nivel espiritual, sí, pueden dar la demás, pero a mí lo que me importa que vean de eso es el dinero y que vean que estamos viviendo justamente en una estafa continua. 
+
+Speaker 1 (01:21:27):
+Entonces, bitcoin, para mí, es la salida. [01:21:30] Sin embargo, si yo estoy viendo que el precio llega aquí y llega con un fake con divergencia con volumen y et tapado, pues brother, o sea, va de esto, no. Entonces, regresando al punto importante anterior, debemos tomar en cuenta mucho, eh, la moneda emocional al memento de hacer los trades. Por eso es que he hecho incap y lo voy a volver a hacer en este memento de que ustedes tienen que buscar las metodologías que sean llevaderas e incluso divertidas para ustedes, para [01:22:00] ti, mar, Lenny, para ti, David Gonzalo, Eric, John Mitch big fabri para ustedes, o sea, no para no se fíen en el dinero, sino fíjense, o sea, como les dijimos, el primer memento, cuál es el primer papel del gesto? No es por irte en dinero, sino mantenerte en el juego. Vale? Y la manera más fa más y no la manera más fácil, sino la idea de mantener tener juego es que disfrutes lo que haces, por lo cual vamos a yo les recomiendo que tengamos primero pequeñas exposiciones al mercado y conforme te vayas [01:22:30] sintiendo ahora sí que más cómodo con la presión hasta el memento que no te importe es conforme tu tienes que ser más agresivo. 
+
+Speaker 1 (01:22:38):
+O sea ahorita, por ejemplo, sería una irresponsabilidad de mi parte fa brión decirles, oigan con los números que ob, pues aries en el así cantado, se los digo que hicieran exactamente lo mismo. Sacarían la cuenta por 10 y o no, pero a qué costo psicológico puede que para el tercer me esquema cuente porque no es lo mismo hacerlo cuando no te [01:23:00] importan los números que cuando estás sufriendo cada operación. Entonces las cosas esto, si es algo que yo siento que es responsabilidad mía, decírselas es de que si vamos a hacer mucho back, pero si me interesa mucho que fortalezcamos la parte psicológica y que tenemos una re educación con respecto al paradigma del dinero, porque toda la vida nos han dicho, el dinero es difícil, el dinero es esfuerzo, todo es más, el éxito se mide el dinero y eso no está bien. Yo creo que el dinero es un efecto secundario del éxito. Y no es el éxito en si mismo [01:23:30] porque es una herramienta, no es la meta o a ver ustedes, díganme, Eric, tú qué quieres en la vida? Tú quieres 1,000,000 de dólares o quieres lo que se puede comprar con 1,000,000 de dólares? 
+
+Speaker 6 (01:23:42):
+Lo que se puede 
+
+Speaker 1 (01:23:44):
+Esto no. Y créanme que hay mucha gente allá fuera que lo que hacen es más, hay casos, hay búsquelo en youtube que hay gente que vive del orto, pero tienen un montón de dinero porque son acumuladores de dinero. Entonces no va por ahí. Entonces, tal cual lo [01:24:00] que tenemos que entrenar es de que el dinero es un resultado del éxito. O sea de algo que hacemos bien, no es el objetivo. Entonces no miramos el rendimiento ni nuestra vida ni lo que hagamos en el, por lo que en el trade es lo mismo. Deja de fijarte cuánto sub crece tu cuenta, o sea, cuánto baja sube eso no importa la tarea, en verdad del objetivo. El meollo de toda esta magia es que tú te enfoques cada vez en realizar un trade hermoso. Así le decimos nosotros, o sea, todo enfoca, te en realizaron un trade lo más bello que salga [01:24:30] de tal manera que no te importe el resultado, aunque lo pierdas. 
+
+Speaker 1 (01:24:33):
+Si el trade se te volviera a presentar, lo tomarías otra vez sin dudar. Ese es el chiste de s que llegas a ese punto, créeme que riesgo ya está además, porque cuando le estás disfrutando, pues ya eres constante. Y entonces para ese momento ahí, si les digo es cuando ste del uno al tres, si eres constante y te sientes cómodo, o sea, no solo que subas la cuenta, sino que llegas viéndote de tu edad y no más viejo, bien, bien, bien, bien, bien, ya cuando veas que ya te es lo mismo y que incluso es divertido y te [01:25:00] emoción, abrieron trade en lugar de que te suba en las manos, ahí es donde ya ahora sí brincas el nuevo mercenario, no antes. 
+
+Speaker 1 (01:25:08):
+Sí, ya para apurarme un porque ella me alargar un poquito, pero esto es importante. Entonces esto es con el objetivo primero de disfrutar los trades y del riesgo. Pero esto de la calificación de trades, lo tenemos que hacer siempre que tengamos una posibilidad de entrada. Recuerden que siempre, siempre, siempre tienen que trazar los dos escenarios, siempre, o sea el artista y el bajista, y pongan justamente sus calificador y esos [01:25:30] calificador no tienen que ponerlo de que, ah, bueno, pinta bien, porque a mí me gusta, no es de que te guste, es, dije que se acorde a los números de tubac, ok, es que me encanta si rompe tu demo, pero si tubac te dice que todas las condiciones de este trade no te van bien, estadísticamente no lo debes tomar. Y al contrario, no tengo una buena espina. Pero si el set tiene todas las calificaciones que tu va, te dice que si lo hagas, si tienes que confiar en tus números, porque miren, nos nacimos, nos estamos [01:26:00] formando como tal por aquello. 
+
+Speaker 1 (01:26:01):
+La manera la que vamos a a formarnos va a ser gracias si a nosotros mismos, pero los números que nos están diciendo, entonces vamos a crear estas nuevas redes neuronales en las cuales inau automático ya vamos a empezar a detectar después los trades, pero mediante los resultados del back testing y la calificación de las entradas. O sea que esto para mí era muy importante platicarlo porque esto va a ser lo que les va a casa. Ahora sí que acabar dando el brinco a sets cada vez más complejos, pero de alta. Vamos a cambiarle a la palabra. Le voy a llamar [01:26:30] confiabilidad. Vale la que ustedes se sean en la confianza y en el agrado de tomar esos trades y que, pues los números validen el que tú te sientas feliz tomando esos sets. Sí que sí. Sí, sí, esos muchachos. Pues qué? Eso era lo que quería comunicarle ese día de hoy. Acá les voy a ponerles stop para que no nos aleemos más. Espérame de tener grabación.
+

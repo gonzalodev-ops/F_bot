@@ -1,0 +1,462 @@
+Speaker 1 (00:00:00):
+Gesto, habíamos platicado que son tres roles, acudan la del analista, el gestor y el operador. Entonces, desde este tercer periodo, vamos hoy, hoy hoy, hablar específicamente del uso del gesto. Este es muy rápido. Sea con esta sesión, va a quedar, espero yo más que claro, sea que es el momento de sacar todas las dudas, porque aquí es la parte del contador osea. Cuando nosotros estamos platicando de los tres roles para hacer trading, el analista es el que vel, el que prepara la estrategia, el que ve la estadística y todo este asunto. Pero [00:00:30] el gestos, pues es el que va a soltar el dinero, es el señor banco. Vale, entonces a él no le importa que si tienes una divergencia, que si tienes una estructura, que si tienes un pivote a no le importa en absoluto el gráfico el solo va a llegar y decir a mi hablame de dinero. 
+
+Speaker 1 (00:00:47):
+Papá, osea, este ese el brother de sha, tan el que no le importa que esté bien bonito, el producto, el que no le importa que que le tengas muchas ganas, sino que mi saber cuánto has vendido cuanto vas a vender y cuánto vamos a ganar. [00:01:00] Vale, entonces lo digo así, para que no, no empiecen ustedes a, como digo yo, a chantajear a sabotear de repente al gesto, porque de repente hay entradas que uno dice ahora, si no se voy a hacerme súper rico, y de repente te pasas por el arco del triunfo, las reglas de la gestión, y eso no se debe hacer para que se entienda la parte del operador es muy, va muy fácil porque el operador como tal es como si fuera el piloto de una nave que acabas de construir, vale? [00:01:30] Y la nave se va a construir entre el analista y el gestor. 
+
+Speaker 1 (00:01:34):
+O sea, el analiza es el que va a haber estadísticas, el que va a ver cuáles son los sets de mayor probabilidad de ganancia para cualquier entrada y el gestor, perdón. Sí, sí, sí. El gestor es el que va a ver, pero como adaptar los números. Pues, para que esos números sal hagan lo mejor posible, no? O sea, es el que va a decir, bueno, o sea, tuya, ya diseñaste la la estrategia, el camino, el por donde va, la y todo el asunto. Eso está fenomenal. Pero yo soy el que me va a encargar [00:02:00] del combustible, no? Porque el objetivo principal del gesto es mantenernos en el juego tanto como se pueda. Vale, entonces, qué es lo que tiene que hacer el el operador? Les digo que está muy fácil porque es directamente, va a tomar la fórmula que vamos a dejar con el back testing de parte del analista. 
+
+Speaker 1 (00:02:17):
+Va a tomar la fórmula que ahorita vamos a platicar con el gestor y simplemente su papel es ejecutar instrucciones. O sea, el no va a cambiar la estrategia. El no va a ser backing en al memento. El no va a definir [00:02:30] si eso no válido un set, sino simplemente va ver si las condiciones que le dejó el analista y el gestor son válidas, las va a ejecutar sin temer. O sea, la cosa es de que el operador va a terminar siendo un dador, por lo que si el determina que una operación es o no válida de inmediato. Ahora sí que les va a dar este pu, pues lo va a poner ejecución. No es justamente ese es el trabajo del operador. Osea, no, no andar reestructurando el [00:03:00] cómo vamos a trabajar el cuánto capital, sino el simplemente opera, o sea simplemente de que es válido un ser y lo dispara tan, tan vale. 
+
+Speaker 1 (00:03:10):
+Entonces, en la parte del operador, vamos a empezar a trabajar ahora. Sí, chavo a los que yo lo vieron super atención acá porque no, no podemos dejar dudas esta parte, ya saben que la parte de la gestión es muy importante. Entonces, primero aquí para eso, me gusta platicarlo con una historia, no para platicar de cuál es la pregunta [00:03:30] que no se tendría que hacer. Entonces, imaginemos, por ejemplo, que nosotros mismos, o sea, vamos a ver varios casos de tipo de inversión, no? Por ejemplo, el primero en el que para mí mismo solamente voy a ver, por ejemplo, capital, pero como un ahorrador, vale, o sea, mi objetivos, ahorrar en el tiempo, o puedo ser como inversor o por ejemplo, el caso que les platicaba a la vez anterior de ustedes, no, imaginen que llegue una tía. Y la tía dice oye, fíjate que yo junté tanto dinero porque me plane ir de vacaciones en octubre. Vale, me voy ir de vacaciones allá [00:04:00] por las Europas hecho. Entonces, pues a mí me dijo tu mamá que ahí nace en esta cosa del trading. Entonces, qué te parece si te doy mi dinero para que lo trabajes en lo que en lo que me voy de viaje? Bueno, ya teniendo este primer ejemplo, cuál creen ustedes que deba ser la primer pregunta que uno debiese plantearse para comenzar a trabajar hablando desde el punto de vista del gesto, 
+
+Speaker 2 (00:04:28):
+Me voy si, 
+
+Speaker 1 (00:04:30):
+[00:04:30] De qué tanto me quería la tía no 
+
+Speaker 2 (00:04:40):
+Lleve bien, pero no. Y cuánto 
+
+Speaker 1 (00:04:46):
+Sí? No efectivamente. O sea, digamos que primero lo tenemos, el capital inicial no sea es el capital con el que vamos a comenzar a operar. Vale, entonces aquí voy a hacer una primera aclaración. Debiésemos empezar a separar este capital inicial y empezar [00:05:00] a definirlo más como el capital operativo. O sea, a qué va esto? Imaginen, les voy a poner algo más cercano a la realidad de lo que hacemos. Por ejemplo, michi y yo no. Entonces este, nosotros tenemos, por ejemplo, cualquier capital, cualquier posible ganancia y esa posible ganancia. A nosotros nos gusta dividirla en partes. Y hay una parte que siempre hicimos, sabes que cada porcentaje fijo de toda ganancia que tengamos va a ser para reinversión o seaa. Qué es esto que cualquier cosa que hagamos que genere capital un porcentaje ya [00:05:30] está definido, se ve a ir en automático a que se trabaje o sea, por ejemplo, aquí al trading justamente no. 
+
+Speaker 1 (00:05:35):
+Entonces aquí ya lo dijiste. Bien, Eric, cuál es la primera pregunta? Tiene que hacer con respecto al riesgo. Entonces, la primera pregunta para mí correcta sería, oiga, tía y de este capital, cuál es la pérdida máxima que usted podría tolerar? Okey, o sea, hay que comprender esto porque con base en esto es que vamos a realmente fijar toda la estrategia de lo que hagamos. Entonces, vamos a hablar de diferentes casos de una vez para que se entienda esta parte. Vamos [00:06:00] a platicar que la tía dice, pues yo me voy para octubre. Entonces tenemos el octubre, es el 10º mes. O sea que tendríamos siete meses y medio desde hoy, más menos siete meses y medio para para trabajar ese capital, no? Bueno, o sea, es el tiempo uno otro, vamos a hablar de que, por ejemplo, no sabes que este es dinero mío, por ejemplo, el de mi y yo que les digo no aquí, yo no tengo tiempo porque definitivamente todo el porcentaje de lo que se saquen automáticos se vamos aquí. 
+
+Speaker 1 (00:06:26):
+Ahí. No tengo una vigencia, por así decirlo, no? Pero la pregunta aplica [00:06:30] a todos los casos el de, bueno, y aun así, cuánto estoy dispuesto a perder? Digamos que la tía te dice sabes que yo tengo dólares, vale, i yo, o sea, es lo que yo planeo para irme 15 días. Y fíjate que de esos 10,000 con que yo me vaya con ocho, o sea con que de esos 10,000 máximo se pierdan, o sea así, yo me voy con 8,000, aun así me la paso. Bien, entonces esa es tu pérdida máxima a esta como lo vamos a conocer a la previa máxima. Tiene un hombre, empieza con d. 
+
+Speaker 1 (00:07:00):
+[00:07:00] Eso, el dr. Down. Muy bien, el dr. Down va a ser la pérdida máxima para la cuenta. En pocas palabras, a partir de este memento, el drag down va a ser la cantidad que una vez perdida, es el equivalente a que hayamos quemado la cuenta. Ok, o sea, quiero que cambiemos este modo de pensar, y nosotros ya no vamos a decir que se quemó una cuenta cuando estén cero. No, no, no, sino que vamos a decir que se quemó la cuenta en cuanto llegamos al [00:07:30] drag down. Okey, entonces fíjense este dr. Down es un primer cinturón de seguridad, como les he dicho, la parte de la gestión, el primer paso, el más importante es mantenernos en el juego. Por lo tanto, es muy importante que establezcamos esto. Entonces, por ejemplo, del capital, estamos poniendo ahorita el ejemplo de la tía no que oye que dólares. 
+
+Speaker 1 (00:07:48):
+Vale, entonces el dr. Down es en el caso de que lleguemos a, o sea que si de este capital yo llegas a perder, hemos llegado al dr. Down. O sea que aquí vamos a poner más una cantidad en específico, no que se pierdan [00:08:00] en dólares, no, sino si en algún memento la cuenta de la tía aquí muestra que tengo dólares en ese memento, debo detener la operativa y se da por quemada la cuenta. Porque porque a fin de cuentas, esto es un riesgo controlado. Entonces, si tú respetas tu grado down, estás en buenos términos, no sabes que no nos fue bien, pero ahí está. Ahora sí que el trato en el que quedamos y no de que, oye, pues quedamos que con que creia ya que me la cuenta. Ah, bueno, pues dame los otros. No, osea que me porque no tengo nada, [00:08:30] no? Pues, qué te pasa? 
+
+Speaker 1 (00:08:31):
+O sea, eso no se hace no, no, no. Entonces estas son cosas que si en verdad se las digo religiosamente, debemos respetar o el dr. Down es intocable, va que va ya cosas variables que podemos tomar en cuenta. Por ejemplo, es el tiempo de operación como el que dijimos no, oye, fíjate que la tía me está dando siete meses y medio porque ya se va en octubre. Yo tengo que, junto con esto, tomar tiempos operativos, no. Entonces, en veces siete, mes medio, diría siete meses. No porque en lo que fondeó [00:09:00] la cuenta en lo que oper en algunos bro, dependiendo como puedes retirar de manera inmediata en otros, te tarda hasta 15 días, no? Entonces debes tomar en cuenta ese tipo de tiempos operativos para que tú quedes en buenos términos y sobretodo para que aprendamos a ser ordenados, porque esto se los puse un ejemplo como le operar el dinero de la tía, pero en la realidad yo les recomiendo que no operan dinero ajeno. 
+
+Speaker 1 (00:09:20):
+O sea, en verdad que no. Y esto por dos cosas. Primero que nada, desde la experiencia personal, yo se los digo que fue horrible porque lo hicimos con algunas personas en un tiempo [00:09:30] y nos fue muy bien con una persona y con otra también, pero era un infierno porque este segundo brother nos hablaba hasta en la madrugada, no de que ya viste que lo más dijo esto. Ya viste que Trump dijo esto, ya viste y sí, sí, no se preocupe, está todo ahora sí que considerado. Y cualquier pequeña noticia era así como que motivo de llamada al punto que ya hablaba más con esas personas que con mi madre. Y lo peor del asunto fue cuando fue el colmo para nosotros es que nosotros no teníamos ese capital, sino que [00:10:00] lo controlaba esta misma persona. Nosotros teníamos las claves de operador porque era desde forex. 
+
+Speaker 1 (00:10:04):
+Y un día, de repente entramos a la cuenta y tenía un trancazo no, y que pasó nos y nosotros vine asustados y buscándole y de repente resulta que él mismo dijo es que leí esta noticia y me hizo buena idea y abrió una operación y se perdió y pero le bajó la cuenta madras no, entonces, y nosotros super. Y entonces ahí definimos, sabes qué? Aquí están tus juguetes, la verdad. Así no se puede trabajar, no? Entonces ahí dijimos y qué necesidad de estar sufriendo así [00:10:30] no. Entonces por eso es que decidimos más trabajar con capital ajeno. No, ese es, esa es la la principal razón ahora. Pero les voy a decir una más importante, incluso el momento psicológico. O sea, eh, mira cuando tú Peres en van a ver que esto estaba la parte difícil que el aprendizaje no. O sea el aprender donde se entra donde no como le movemos, etcétera. 
+
+Speaker 1 (00:10:52):
+Pero espero que ustedes vayan notando que o vayan imaginando que llegue un momento, que es como manejar no de tanto hacerlo. Ya no vas a [00:11:00] tener duda en las reglas. O sea, porque se aprenden y no es que estas cambien o mute o que el lunes es válido. Una cosa el martes ya cambió la regla. No es así? Una vez que ya conoces el sistema, ya lo vas a conocer y ya nos llega el momento que ya no le tienes que aumentar. Entonces van a notar que la principal dificultad va a ser a nivel psicológico. Entonces nosotros le llamamos que tenemos que ayudarnos, apoyarnos a entrar en algo que le llamamos el estado no estar en el mu en el momento en el estado en el que te sientes completamente cómodo de una [00:11:30] michi, lo dice una manera mejor porque ella le llama estar neutro, no? 
+
+Speaker 1 (00:11:34):
+O sea, no estás ni forzando el que quieras que sean largos ni cortos, sino simplemente estás en un momento en el que ves lo que hay y si hay algo que operar, lo operas. Y si no dices no toca hacer nada y te relajas, o sea, no fuerzas, no. Y entonces, para hacer esto, aunque no lo crean, son bien importantes. Las crea la creación de ciertos rituales, o sea de cosas que te ayuden a ponerte en el memento. Y entonces, hablando de cosas que favorecen a tu operativa, [00:12:00] hay cosas que la perjudican y las presiones externas son las cosas que más te van a dar lata, por lo que no es lo mismo, operar con un capital que tú puedes dar perdido por completo y no te importa a operar un capital que necesitas. Por eso es que en el trading se dice que jamás debes operar dinero que necesites, pensando acá ya al dato lo repongo. 
+
+Speaker 1 (00:12:19):
+No debes operar netamente dinero que no necesita no. O sea, es bien curioso, como decimos esto, no porque yo sé que todos necesitamos el dinero, pero la cosa es diferente, o sea, no es de que, oye, voy a agarrar el dinero de la [00:12:30] renta de la escuela, el del coche para operar, y luego lo repongo. Eso no se debe hacer de que, oye, fíjate que me sobraron $100 de que me fui de viaje de farra o algo y no me los gasté. Entonces, en lugar de gastármelo en una tontería más mejor los meto a trabajar. O sea, es muy diferente como se trabaja. No sé si si, si están de acuerdo conmigo en este punto o o entiendes, entiende bien, si no. Entonces la cosa es de que si tú empiezas a trabajar con capital ajeno y tú sientes no solamente la presión que [00:13:00] ya sentías por hacer trade, sino que además la presión de que te te ves, sientes obligado no a cumplir rendimientos por capital que no es tuyo. 
+
+Speaker 1 (00:13:09):
+Por eso es que yo al menos le recomendaría que en los primeros mucho, mucho, mucho tiempo operan netamente como capital propio ya después, si ustedes se sienten cómodos y lo ponen todo por escrito firmado y queda del ambas partes súper claras, las reglas, pues, porque no, o sea bien, entonces si les gusta no, si es que lo ven como favorable, pero si no, la verdad es que [00:13:30] entre menos cosas tengas que presionen en tu sistema a nivel psicológico es mucho mejor. Vale, pero bueno, entonces hablemos del tiempo. Como varios ejemplos, mencionamos, por ejemplo, el ejemplo de la tía que vue a repetir solo es un ejemplo. Entonces, oye que la tía que nos dio siete meses. Ah, entonces tú tienes que hacer un plan de trading que te lleve a que lo trabajes solo siete meses y no más. Osea, no puedes empezar a que hoy es que vi una entrada buenísima en frente semanal, sabiendo que a lo mejor ese semanal te va a llevar uno a dos años a que hicieras la operación. 
+
+Speaker 1 (00:13:58):
+No porque no se vale que tú le [00:14:00] digas a la tía la mira. Oye, pues ya me voy a ir, dame mi dinero. No espere ese tía porque si lo sacó el día de hoy, salimos en pérdida, no? O salimos en tablas o vamos a ganar más adelante. No, eso debía ya estar considerado en tu gestión, no? O sea, es como que tú vas al banco y metes tu dinero en plazo fijo y no vas a llegar el 31 a decirle, bueno, vengo por mi dinero y el banco no espérate espérate es que si ahorita te lo doy, salimos en pérdida a todos, no aguanta, o sea, no, eso no pasa. Entonces lo mismo, tu tienes que empezar a respetar los tiempos, pero sobre todo para que defines tu estrategia de trabajo. Vale? Porque, por [00:14:30] ejemplo, aquí tenemos el caso de la tía, vale, ella solo me da siete meses. 
+
+Speaker 1 (00:14:33):
+O sea, yo para octubre, le tengo que regresar todo, pero también está el caso de nosotros mismos. No sabes que a mí no me importa realmente cuánto tiempo lo tengo, sino sacar el mayor rendimiento posible. Aun así, aunque no tengas, digamos que un requerimiento eh, inmediato a corto plazo mediano, como sea de ese dinero, aún así, yo te recomiendo que establezca fechas o lapsos de control. O sea, sabes que yo voy a dejar este capital, pero [00:15:00] a lo mejor cada año voy a hacer un retiro y una revaluación de cuentas, no? O sabes que voy a manejar esta parte, pero de el portafolio de retiro. Entonces, por ejemplo, cada cinco años, no voy a ser un reajuste de cuentas. O sea, quiero que vayan pensando de que así como vamos a tener, se acuerdan? Ustedes estuvieron la plática de portafolios? No por ahí en la comunidad. 
+
+Speaker 3 (00:15:23):
+Sí, sí, 
+
+Speaker 1 (00:15:25):
+Bueno, si no la vieron, recomiendo por ahí que lavian y la escuchan porque justamente quiero que comprendan esto, que [00:15:30] idealmente vamos a tener más de un portafolio, okey? O sea, porque de inicio, por ejemplo, yo quiero trader simplemente con capital que ahí tenga. Ah, bueno, fíjate que me ahorré dólares y los voy a meter completamente a trading. Ah, bueno, ese es mi capital inicial. No dólares. Perfecto. Ok, la pregunta de ahí. Oye, cuánto este capital estoy dispuesto a perder? Pues uno podría decir no, pues es que le estoy ahorrando. Y los dólares son justamente para que los meta y no me duele que se [00:16:00] pierdan. Entonces el drag down son de dólares. Podrías hacerlo así, pero yo creo que lo mejor responsable, o sea, lo que idealmente yo haría es que independientemente de que no tenga una necesidad real de salvar parte de ese capital, aún si manejes un dr. 
+
+Speaker 1 (00:16:18):
+Down, porque ese dr. Down va a ser el punto de control para que mira to en cuenta de esto, tú estás trabajando hasta cierto punto, solo no, o sea, nadie más te va a operar, nadie más va a venir a decirte, estás haciéndolo bien, lo estás [00:16:30] haciéndolo lo mal. Entonces tenemos que establecer reglas que nos permitan darnos cuenta si las cosas van funcionando bien o si tenemos que hacer ajustes. Y esto justamente es una de las reglas de protección para uno mismo, es el cinturón de seguridad. Entonces, a pesar de que yo sea capaz de perder los dólares y no perjudique en absoluto, ahora sí que mi estilo de vida, aún así es una excelente idea que yo le talco un dr. Down. Porque porque si con la estrategia llego a tocar el drag down, es el momento de detener mi operativa y re evaluar lo que estoy [00:17:00] haciendo para ver si lo que yo estoy haciendo es correcto. 
+
+Speaker 1 (00:17:02):
+Si el mercado es el que no está colaborando o que pasa, pero no simplemente continúas de manera suicida hasta que no tengas dinero. Porque, como repito, el principal objetivo es mantenernos en el juego va que va. Entonces, aunque no lo tengas, osea, es que yo metí los y puedo perder los, no importa tu establece el un stop, los o un draw down en el que si nunca lo tocas, excelente. Y puede ser aumentando el riesgo, pero pero pero si de repente tocas el drag down, sabes que algo hubo bien, entonces, en lugar de [00:17:30] que sigas perdiendo capital, pues mejor te detienes re valúas y las adaptaciones que están necesarias si se entiende esto porque soy importante, 
+
+Speaker 3 (00:17:41):
+Sí, sí, para mantenerse más tiempo 
+
+Speaker 1 (00:17:44):
+Exactamente. O sea, lo que tenemos que asegurar son las fichas no para seguir jugando. Vale, entonces, bueno, de este capital inicial. Entonces quedamos que el primer paso vamos a poner un dr. Down en caso de la tía pues eran de que en caso de que llegásemos a a dólares, [00:18:00] no sea que tenemos una pé de, o sea, en cualquier memento que es que más que per de a mí me gusta poner un un capital fijo, no ose que porque qué tal si ganas y luego pierdes no, aún así no habrías tocado tu drag down a menos hubieras recorrido no? Entonces, ya que tomes en cuenta el capital inicial, el Dra. Down y el tiempo, vamos a empezar ahora sí, con la parte mágica que van a ver que es bien sencilla lo que ya los conocen. Espero que que no se les haya hecho difícil porque la verdad, yo creo que es muy sencillo y es que de una vez vamos a platicar del [00:18:30] libro de gestión del gestor y del operador. 
+
+Speaker 1 (00:18:33):
+Entonces, para el libro de gestión, como hemos quedado que el objetivo principal es mantenernos en el cuento en el cuento en el juego, perdón, vamos a realizar un colchón de protección. O sea, siempre vamos a tener un colchón de emergencia a cuál recurrir en caso de que las cosas no vayan. Bien, entonces vamos a poner los dos casos, no en el caso de que la tía de los dólares y que máximo, o sea, podríamos bajarle la cuenta y la cuenta en la que tenemos dólares. Y digo no, este [00:19:00] sí me esta sí, la puedo perder toda. No, no me importa. Bueno, aún así vamos a poner un dr. Down. Entonces vamos a poner un down a los $500 les parece? Entonces fíjense el primer paso que vamos a hacer va a hacer con base en el drag down. Entonces ahí les va. Realmente sepan que el chiste para una buena gestión de capital va a ser hasta cierto punto, ignorar cuál es el capital inicial. Nos vamos a enfocar más en el dr. Down porque realmente no importa que [00:19:30] te den 1,000,000 de dólares, si te dicen que solo puedes perder el, pues es lo mismo que te den 100, te digan que puedes perder el 10, no? Entonces no, no importa tanto el capital, sino realmente cuánto movimiento de pérdida tienes en cada uno de ellos. Vale, o sea, sí, sí, se entienda este punto. 
+
+Speaker 4 (00:19:48):
+Sí, sí, sí, 
+
+Speaker 1 (00:19:49):
+Sí. O sea, porque, o sea, ignoren este porque te digo, o sea, importa más, cuánto espacio te dan para moverte? No? Porque de qué te sirven que te digan ahí te va 1,000,000, pero solo me puedes perder $1,000. Ah, pues, o sea, no, no [00:20:00] te importa rams de tener al millón, si no te tienes que hacer una gestión con base que no te quemes las fichas luego luego entonces vamos a hacerle más caso a cuánto podemos perder, o sea entre lo que nos dan y lo que está nuestro dr. Down. Vale. Y entonces esa cantidad, o sea eso que podemos tomar de dr. Down, la diferencia es con lo que vamos a empezar a trabajar, por ejemplo, en esta primera condición, cuánto capital realmente cuánto flujo de dinero de pérdida tenemos realmente disponible? 
+
+Speaker 1 (00:20:28):
+Dólar dólares. [00:20:30] Muy bien, pues tenemos en el caso uno, en el caso dos, tenemos $500, no? Sí, oense que independientemente del capital inicial, este es más importante para nosotros, por lo que vamos a basar el paso uno es ver realmente cuál es la separación no ose. Vamos a llamarle al spred entre el capital inicial y el draw down. Vale, entonces, una vez que tenemos ese spreed, lo que vamos a hacer es dividirlo en dos como es esto una parte se va a ir a lo que le vamos a llamar [00:21:00] colchón. O sea que este va a ser el justamente el colchón de protección por si algo no va bien, es donde calle suavecito y puedes volver a empezar el trabajo, vale? Y el otro va a ser el capital operativo, vale, a partir de ahí esta parte la vamos a dividir porque esto ya va a ser la parte del operador, pero ahorita lo vemos. 
+
+Speaker 1 (00:21:20):
+Entonces quedamos que lo primero que vamos a hacer es dividirlo entre dos. Entonces, por ejemplo, en el caso, vamos a hacer el ejemplo con el de dólares, no, pero ya se entiende la idea. Espero que si que declara no, o sea, es [00:21:30] entre el draw down y el capital, la diferencia es la que vamos a tomar como un punto de referencia. Y esta es la que vamos a dividir entre dos. O sea, por ejemplo, si son yo, voy a poner 1000 en el colchón y 1000 en el operativo, vale? Si fuera ese de 500, cuando tendría que poner en cada uno 
+
+Speaker 5 (00:21:49):
+50, 
+
+Speaker 1 (00:21:50):
+50, verdad? O sea super sencillo, super fácil, vale. Y entonces fíjense esto de la parte del gestor, van a ver qué es muy fácil porque es simplemente [00:22:00] va a decir a ver tu analista, estás diciendo que tú tienes ya una estrategia que te da tanto por cent, o sea, a mí me valen tus números. Tú me estás diciendo que si operamos ahorita, vamos a ganar más dinero que el que perdemos. O sea, vamos a ganar más veces de las que sale negativas. Sí, perfecto. Va aun. Así que padre, que me lo digas, yo voy a establecer reglas para que le demos chance a estadística de que trabaje. Bien, esto lo vamos ahorita con la parte del operador, pero a mí me vale gorro que me digas que eres una máquina en divergencias en líneas o lo [00:22:30] que sea, tus dibujito a mi no me importan brother. 
+
+Speaker 1 (00:22:32):
+Yo trabajo con Excel. Vale, entonces que es lo que va a hacer que él va a agarrar el capital y hágase cuenta que es como si él fuera el contador y ni siquiera le va a dar razones al analista ni al operador. Digamos que el único que viese saber cómo va el número, los números, o sea en real, el capital es el gestor, vale? Y él va a tomar decisiones justo para proteger ese capital. Ese es el paso fundamental. Proteger el capital va establecer tantas barreras como pueda entre el r down, dr. [00:23:00] Down y la operativa justo para que por mucho que sea muy babas, el analista o el operador el va a intentar estirar tanto como puede este capital. Y van a ver que esto es muy sencillo para esto. Va a tomar la primera parte. Ahora sí que ya la diferencia la divide entre dos. 
+
+Speaker 1 (00:23:17):
+Una parte se la que da el a resguardo, que es el colchón y operativamente es la que le va a dar al ahí te va a ser el operador, vale. Esta parte solamente la que le va a dar al operador listo. [00:23:30] O sea, estos operativamente son los que le va a dar a trabajar al operador, vale? Y le va a establecer ciertas reglas ahorita. Vamos a platicar la parte del operador. Esta si es un poquito más compleja, pero muy poquito, es muy fácil. Pero a nivel del del gestor, fíjense que la única regla va a ser la siguiente es de que el este colchón solo lo va a ocupar en caso de que el operador pierda por completo estos dólares. O sea, si él llega y quema, todo es donde vamos a [00:24:00] recurrir este colchón ahorita. Vamos a platicar como mientras tanto, más bien el les va establecer objetivos. 
+
+Speaker 1 (00:24:05):
+Los objetivos. A mí me gusta que sea de esta manera. O sea, vamos establecer los que sean primero x dos. Y a partir de ahí son x cuatro x cuatro x cuatro x cuatro, okey, so podría mantener en x dos, pero sería más lento ahorita vamos, aquí vamos, eh, aquí me refiero con xos. Pues la primera ocasión, el gestor le da los $1,000 al operador y le iba a decir, sabes que a mí solo [00:24:30] me vas a molestar en dos condiciones o que cumplas el primer objetivo que es a x dos o que llegues a cero mientras no pase alguna de estas dos cosas a mí no me molestes. Vale? Y entonces ya el operador se va a hacer bolas ahorita platicamos como para ver cómo trabajas ese capital. Entonces, vamos a ver más bien estas dos condicionales, porque vamos a ver primero la parte del gesto, qué es lo que tendría que hacer? 
+
+Speaker 1 (00:24:53):
+Bueno, pues yo ya le di los dólares al operador de esta parte. Fíjense que solamente es el percent de esto, pero no tiene que ver realmente [00:25:00] el porcentaje con el capital inicial. Les vuelvo a repetir el capital inicial. De hecho, no nos importa, nos importa más bien, cuál es el rango máximo de pérdida? Ese es el que vamos a explotar al máximo. Vale? Pues como vemos, tomamos este rango, esta diferencia, lo que se puede perder, y lo vamos a dividir entre dos. Vale, entonces, ya que lo tenemos par de operativa y listo a mí, solo me molestan, o cuando esto se duplique o cuando se pierda. Entonces vamos a ver qué pasa primero en el caso de que se duplique cuando se duplica. Pues quedamos que estos se fueron con el operador [00:25:30] y entonces él espera o que se pierdan o que se dupliquen una vez que se duplican. 
+
+Speaker 1 (00:25:35):
+Entonces el operador papá pues dice listo, no, y ya llega el objetivo ahí te van dos polillas. Entonces, qué pasa que ya tienen iniciales? Voy a quitar ahorita el segundo ejemplo para que no nos hagamos bolas, pero ya se entiende, no? Si fueran 500, son 250 y 250, verdad? Sí que sí. Sí, perfecto, sí, sí, eso entonces, por ejemplo, tenemos los 1000. Entonces yo ya listo, se los di y pasa equis tiempo y [00:26:00] cumple. Entonces ahora estos pasa a ser el capital inicial nuevamente. Entonces, qué pasa que yo tengo para empezar el nuevo nivel de de trabajo, pero ahora a mí me sobran 1000 a partir de esto, va a ser a consideración personal de cada uno de ustedes. Pueden hacer dos cosas o directamente este. Bueno, por ejemplo, a nosotros, así es como nos gusta trabajar. O sea que una vez que ya llevamos el objetivo, el colchón se libera. 
+
+Speaker 1 (00:26:24):
+O sea que esta parte se cobra, okey, o sea, puedo definir, y sabes qué? Directamente [00:26:30] pam y listo, ya los cobré, okey? O la otra puede ser que en lugar de cobrar todo, tú destinas un porcentaje. Sabes que de lo que siempre está en colchón, a lo mejor la mitad lo cobro, la mitad lo sumó al capital. O sea, ya de aquí. Espero que vean que hay una infinidad de variaciones, pero les voy a platicar, digamos que la la bien cuadrado estilo, nosotros, vale, entonces son 1000. Y entonces, en cuanto ya se duplica, si logra el objetivo, yo ya me puedo olvidar de este colchón, por lo que [00:27:00] esta parte pasa a ser cobrado, o sea que yo habrá cobrado ahí dólares y yo te sigo teniendo para trabajar, vale, el operador ahorita no tendría nada porque me lo regresó. Entonces, qué pasa? Qué vuelvo a hacer aquí? Vuelvo a repetir el proceso, tomo 1000 a colchón 1000 operativas, pero ahora, cuál es el objetivo? 
+
+Speaker 1 (00:27:23):
+Y a partir ahí, ya lo vamos a manejar fijo así? No, no, no. Así de equis, esto no va a ser equis cuatro x cuatro x cuatro hasta [00:27:30] que cuál es el objetivo era del operador cuando lo ponga cuatro veces, no? O sea que ahora o cuando lo pierda por completo, o cuando ahora estos dos de repente llega y listo, ya se cumplió. Y ahora cuatro aquí te van, vale? Y a partir de ahí, repetimos lo mismo. Colchón ya se cobra y después van. Y ahora aquí hay donde vienen dos maneras en las que puedan trabajar, dependiendo cómo vaya su flujo de necesidades de [00:28:00] dinero y demás, esto van a tener que acabar adaptándolo a a su, sobre todo a su rítmo de de gastos. Yo les voy a recomendar mucho esto se sale por completo de la explicación que yo les tengo que hacer de trading. 
+
+Speaker 1 (00:28:12):
+Pero si les quiero platicar y recomendar que empiecen a consumir algunos artículos de finanzas personales, porque por ahí hay un dicho que a mi me encantó que dice que rico conoce el que más tiene, sino el que menos necesite. O sea, a lo que voy con esto es de que estamos aquí por el dinero. Y obviamente el dinero es una herramienta buenísima, pero también [00:28:30] les voy a decir algo que pasa muy comúnmente. Y esto se los digo no solo en el trade, sino en general. Pero afortunadamente, pues hemos conocido personas que han empezado a tener mucho dinero que les ha ido bien. Y pasa un fenómeno que cuando se nos sentamos a platicar, vemos, hemos concluido, que es el más peligroso. Y es que entre más dinero tienes, más gastos tienes. Entonces, si tú no te educas para, eh, pues tener ingeniería y formar el estilo de vida que quieres tal cual, o sea, cuando tú tienes una idea clara [00:29:00] del estilo de vida que quieres, tú vas haciendo inversiones para que una vez que llegues a ese estilo de vida, sea muy sustentable, o sea, tu costo de vida empieza a ser muy bajo, okey, porque ya tiene las cosas que necesitas. 
+
+Speaker 1 (00:29:10):
+Por eso invertiste un tiempo. Pero cuando no haces este tipo de trabajos, pasa algo bien curioso, ganas más y gastas más. Y sabes que llega el momento en que no te basta que estés un montón porque te das cuenta que de repente tienes gastos increíblemente elevados y son cosas que cuando la gran mayoría nos han platicado, ni siquiera son esenciales, son tonterías, [00:29:30] no uno empieza con cositas chiquitas con que como un día en la calle y como dos días en la calle, como tres veces en la calle y al rato ya estás comiendo diario y en lugares bien caro y demás dice oye, por qué no me rinde el dinero? No, no porque te acostumbras a gastar más. Entonces vuelvo a repetir, esto se sale por completo de la educación de trading. Sin embargo, yo si le recomiendo que le prestan mucha atención a la educación financiera, pero bueno, te ha platicado esto entonces, porque les digo que tienes varias alternativas porque, por ejemplo, a nosotros nos gusta hacer un poco más estrictos y manejar el [00:30:00] x cuatro cada vez más elevado, pero tú podrías manejarlo como una máquina de tiempos. 
+
+Speaker 1 (00:30:04):
+O sea que sea x dos x cuatro x dos x cuatro. Aquí voy con esto, por ejemplo, aquí fue x dos primero y luego fue x cuatro aquí podrías volver a regresar a x dos. O sea que quiere decir esto. Y otra vez, ya diste esos 4,000, tú das 2000 al operador. Y si puedes a regresar otra vez al x dos, entonces el objetivo nuevamente sería verdad. O sea que este sea claro a. Y entonces tú cobrarías estos [00:30:30] y tendrías que volver a repetir para que ahora sean y, pero ahora otra vez a x cuatro, vale, entonces así te podrías ir un período y otro periodo x dos x cuatro como la quincena corte y la quincena larga no, pero aquí va a ser el periodo de corto y el periodo largo o la otra es que ya te mantengas fijo en x cuatro. O sea que siempre sería por x cuatro a partir de ahí. 
+
+Speaker 1 (00:30:48):
+Pero la verdad es que no hay una solución específica acá porque va a tener de tu flujo de gastos. Yo creo que al inicio, incluso yo te recomendé día que lo hicieras equis dos x cuatro. Lo que sí te recomiendo [00:31:00] es que no hagas el error de acostumbrarte a sacar toda la ganancia. O sea que voy con esto, empezamos desde el inicio, no en el que tuviéramos acá los y entonces, como tengo los de inicio, yo voy a dar 1000 y 1000. Y entonces, qué pasa si yo le doy 1000 a este? Y el objetivo es a y me los cumple, vale, pero yo me gasto los otros 1000 de qué va a servir? No sea, vamos siempre estar haciendo lo mismo para trabajar de una misma misma manera. Así me explico, así cobro [00:31:30] estos 1000. Pero pues si vuelvo a poner 1000 y 1000 y vuelvo a establecer el mismo objetivo, bueno, te vuelvo a dar 1000 y otras tienes que regresar. 
+
+Speaker 1 (00:31:37):
+Pues en un año vas a estar con el mismo salario, por así decirlo. No te vas a acabar pagando lo mismo porque no estás usando una de las fuerzas más potentes de la naturaleza que esto lo decía Albert Einstein, no, que es el capital compuesto. El poder del capital compuesto es algo hermoso. Entonces, si tú lo que haces es aprender a vivir con lo que ahorita, por ejemplo, si tú dices oye, con cuánto vivo el día de hoy? No, por ejemplo, yo les voy a decir un número, no, nosotros [00:32:00] vivimos con dólares al mes. Bueno, pues si tú te acostumbras a vivir con eso, bien, pero no le aumentas, no le aumentas si acaso ajustes por la inflación. Y eso no. Pero me refiero a que no, no, no te acostumbres a gastar cada vez más, sino que vivas bien, muy bien con ese capital. 
+
+Speaker 1 (00:32:15):
+Entonces, qué pasa que cuando empiezas a generar más, empiezas a tener un súper hábil que te permite hacer gestiones más agresivas? Y entonces hay un dicho acá que solemos decir que dinero llama dinero, no cuando tú tienes la libertad de manejar un capital de una manera más libre, las ganancias se [00:32:30] aceleran, okey? Porque no es lo mismo andar siempre, digamos con el capital justo de ganancia a que tú puedas in andar inyectando al capital compuesto. Vale, entonces yo, por eso le recomiendo que tomen muy en cuenta el x dos x cuatro. Y ya sea que te quedes en el x cuatro x x o lo hagas por x dos y o sea, andar cambiando. No espero que no sea muy confuso acá, pero a ver hasta acá, voy a esperarme tantito. Vamos a ponerle pausa. Dudas hasta este memento de esta parte. 
+
+Speaker 6 (00:32:58):
+No, 
+
+Speaker 1 (00:32:59):
+No, perfecto. [00:33:00] Quedamos primer paso establecer, realmente vamos a llamar este espacio, el spread no entre el dr. Down y el capital inicial. Y con ese con el que vamos a trabajar ya hay que tengamos esta separación. Este lo vamos a dividir entre dos. Y esta parte va a quedar la mitad para el colchón y la mitad operativa. Vale. Y entonces el objetivo primero va a ser x dos y luego x cuatro, luego x dos, si quieren otra vez, y x cuatro o ya si logras mantenerte en el x cuatro. Pues es mucho mejor, no, pero bueno, entonces, 
+
+Speaker 6 (00:33:28):
+Perdón, ahí tengo. [00:33:30] Si el el objetivo x dos sería del capital operativo o del capital operativo mágico. Cha, 
+
+Speaker 1 (00:33:36):
+No, no, no, capital operativo. Porque has de cuenta que este objetivo, este dinero, el operador sabe que existe el resto, no, el resto es nada más responsabilidad del gestor. Es más ni se las dice. O sea, imagínate que fueras tres personas, no? Entonces tú vas con tu operador y no les dices ah, mira, tengo y te doy 1000 por si la riegas no? O sea, por si le echas a perder total. Le tengo otros 1000 de colchón. No, no, no, no, no. Tú le dices aquí están estos 1000, porque [00:34:00] a su vez el operador tiene que hacer todo lo posible para hacer rendir esos 1000. Entonces también el hecho de que los pueda dar perded visos, créeme que cambi tiene un impacto psicológico. Tú debes respetarlo de tal manera que tú sabes que tienes esto en colchón, pero el colchón realmente debería ser casi casi como la última alternativa. 
+
+Speaker 6 (00:34:18):
+Vale, 
+
+Speaker 1 (00:34:19):
+O sea, ese es el colchón de que te permite, o sea, eso es lo responsable para que no llegue el memento y que digas, pues, ya que me la cuenta, o sea, realmente ahorita, van a ver que quem la cuenta con estas reglas ya sería gua, [00:34:30] o sea muy mágico, no porque, bueno, ya platicamos de qué pasa cuando, pues cuando directamente, sí, me escuchan bien influido, verdad? 
+
+Speaker 6 (00:34:40):
+Sí, es que muy 
+
+Speaker 1 (00:34:42):
+Conectado como, bueno, este, gracias. Gracias. Entonces aquí es como que se entrega. Y pues ahorita vamos a ver la parte del operador. No, pero vamos a platicar ahora que pasa cuando no logra concretar el objetivo valeo, se imaginemos que ya vamos de y este me regresó. Ah, qué buena hora. Entonces, como ya [00:35:00] tengo, entonces estos cobrados ya están para acá. Y vuelvo a repetir 1000 y 1000 otra vez le doy 1000 al operador. Y entonces pa, papá, el objetivo va a ser, 
+
+Speaker 1 (00:35:13):
+Ponle que ahora sí, que por cuatro no. Ah, bueno, entonces ya tengo estos, los vuelvo a cobrar y tengo, ah, ahora sería y no, pero resulta que en esta ocasión el operador se tarda más tiempo. Pasan cosas [00:35:30] y de repente, un día te llama y te dice que crees carnal. Algo pasó muy malo. Y de esos que tenía ya nada más nos queda nada. Entonces es memento de correr en llamas y todo eso no, sino que a este ese punto en donde ya las cosas no salieron bien, vamos a recurrir al colchón y cómo creen que lo vamos a hacer si vamos a seguir jugando con la misma dinámica, qué creen que tengamos que hacer con estos? 
+
+Speaker 3 (00:35:57):
+Sí, divide, 
+
+Speaker 1 (00:35:59):
+Exacto. Es como si [00:36:00] loísmos a pasar ahora para acá. Y otra vez, repito, 1000 y 1000, y si esto llega a pasar, vuelves a repetir al x dos porque digamos que es como volver envalentonar al operador. No es como un tranquilo, no pasa nada. Pues otra vez, ahí te van 1000 y me tienes que avisar cuando lo tengas en sí, que sí, 
+
+Speaker 3 (00:36:20):
+Claro. 
+
+Speaker 1 (00:36:22):
+Y otra vez, ya que lo volvió a hacer bien, vuelves a subir el objetivo tanta. O sea, eso no, no hay mayor falla, no otra manera de hacerlo. También se los comento por si no quieren [00:36:30] esperar tanto. Porque luego esta parte es la que es un poquito más tardada es que pasa si manejamos siempre a x dos x dos, olvídense el x cuatro, vamos a manejar todo siempre a x dos. Pero en lugar de cobrar absolutamente todo el colchón, vamos a cobrar solo una parte. Cómo es esto? Sea, vamos a poner otra vez. Fíjate que tengo 1000 y 1000, vale? Tengo 1000 y 1000 operativos. El objetivo solo va a ser a que llega, llega a listo otra vez. Tengo el colchón está libre. Pero en lugar de volver a empezar con y 1000 que pasa si este colchón digo, [00:37:00] bueno, osea, no voy a retirar todo, pero si voy a sumarle a mi capital para que el capital compuesto vaya trabajando por mi, pues vamos a que pasa y cobra nada más. La mitad del colchón mitad del colchón se va y los otros 500 pues ahora quedan como mi siguiente capital inicial. Si me explico, entonces ya no empieza exactamente con lo mismo, no, sino ahora empezaríamos con y de operativa. Entonces, en cuanto este cumple el objetivo a cuando sería 
+
+Speaker 1 (00:37:30):
+[00:37:30] Pues, dos 500, 
+
+Speaker 3 (00:37:33):
+Mm-hmm, 
+
+Speaker 1 (00:37:34):
+Dos 500. Entonces tú haces lo mismo, sabes qué igual este lo puedo retirar todo o puedo retirar una parte, por ejemplo, aquí se retirarían 625, no? O sea que serían 625 es igual la más 625 ya son 25. Sí que sí. 
+
+Speaker 3 (00:37:50):
+Mm, okey, sí, sí. 
+
+Speaker 1 (00:37:52):
+O entonces este es un poquito más rápido en el tiempo, pero el chiste, o sea lo que quiero que comprendan esto, o sea, tú tienes que definir cuánto va a ser tu objetivo [00:38:00] para que te sientas cómodo. Sin embargo, lo que sí te digo que debías ser una máxima, tu sistema de gestión es que siempre, siempre, siempre que tengas un hora, sí, que un objetivo cumplido, o sea, un rango, un período ganador le sume a tu capital, vale? Porque esta es la medida en la que en algún memento vas acabar ganando cada vez más, haciendo exactamente lo mismo. O sea, porque tú, cuando empiez operar, va a ser operar las reglas del sistema una y otra y otra vez, qué es lo que te va a hacer ganar más? Voy a trabajar más [00:38:30] tiempo. No quedamos en que sea inteligente, no más duro. Osea, no es de que, oye, si estoy sacando este dinero trabajando cinco horas al día como quiero más dinero ahora, ahora voy a trabajar ocho, no, no chistes, no esforzarte tampoco para que estés más tiempo en el mercado de lo necesario, sino que optimices y que solo estés en el mercado cuando la estadística esté de tuul. 
+
+Speaker 1 (00:38:49):
+Entonces, como lo hacemos para que ganes cada vez más, haciendo exactamente lo mismo. Pues con el capital compuesto y esto se logra sumándole al capital en trabajo cada vez que se pueda, chica. [00:39:00] Sí, 
+
+Speaker 3 (00:39:02):
+Sí. 
+
+Speaker 1 (00:39:03):
+Por ejemplo, de una manera les voy a manejar otra, no? Oye, fíjate que yo junté, yo tengo este dinero, pero es un capital que me sobra. O sea, no lo te, no tengo que cobrar de ahí. Si no es un capital que yo lo tengo, por ejemplo, recibí un pago, vendí un coche, yo que se es una inversión y yo la tengo ahí. Pero para mi retiro no, osea, yo no quiero retirar de ahí. Entonces, como sería, oye que tengo 2000 son 1000 al colchón 1000 operativos. Y cuando vengan los dos nuevos osea del objetivo, entonces que cren que haría en [00:39:30] lugar de restar todo esto. Fíjense que aquí hay de dos una la que yo le llamo la gestión conservadora de una vez. Quiero platicarles esta porque, por ejemplo, esta gestión conservadora es la que yo le aplicaría al portafolio de retiro. Y pues ya esto voy a poner un gran atisco y algo que les quiero platica. 
+
+Speaker 1 (00:39:46):
+Miren en esta plática que tuvimos esa vez de de los portafolios. Comentamos que lo más probable es que cada uno de nosotros y nos metemos al menos más de lleno en el mundo de las inversiones, tengamos por lo menos dos portafolios. Qué quiere decir [00:40:00] esto? Porque, por ejemplo, nosotros tenemos el portafolio de crypto, el portafolio de forex. Pero hablando más en cono de tiempos operativos, por ejemplo, tenemos el portafolio que es de operativa intra día durante todo un año, no? O sea, porque nosotros operamos diario durante todo el año y esas operaciones, si se dan en cinco minutos en uno, nosotros no nos importa, le damos vale. Pero digamos que este ciclo se mide y se cierra en se va a cerrar este osea nosotros para diciembre [00:40:30] terminamos la operativa y cerramos como nos fue. Y establecemos y repetimos la estrategia o no para el próximo año. Vale, pero adicional a este, tenemos el portafolio de holding. Pues ese portafolio es al que nosotros llamamos el de retiro, no? Porque es donde nosotros vamos a ir comprando, adquiriendo, vendiendo, intercambiando. Ahora sí que ganancias. Pero estas ganancias, a diferencia de la que es anual, no las retiramos cada periodo. O sea, no las retiramos para vivir de ahí, sino que estas simplemente se quedan ahí porque chistes que crezca [00:41:00] tanto el fondo como se pueda, vale, si hasta que me siguen. 
+
+Speaker 3 (00:41:05):
+Sí, sí, sí. 
+
+Speaker 1 (00:41:06):
+Bien, bien, bien. Entonces ahora esta parte de la gestión que le estoy platicando se adapta mejor a este de ahí, porque ahí les va el ejemplo. O sea, por ejemplo, yo ahí tengo esta de colchón, pero acabo de decir que yo no los necesito cobrar. Por lo tanto, tengo dos alternativas. Puedo ir asegurando esa ganancia o puedo ir su mand capital como es esto. Yo le recomería una híbrida. O sea, por ejemplo, yo tenía estos 1000 en colchón, pero [00:41:30] se logró el objetivo, por lo cual se liberan, pero como es diferente, y yo no necesito este dinero, puedo una de dos o sumar este capital completito al siguiente periodo para operar. Y con esto, qué pasa? Acelero mucho mis ganancias por capital compuesto, si se entienden, no porque en lugar de darle 1000 y 1000 ahora serían entonces, si se logra el objetivo va a ser por ejemplo, vamos a ponerla que solo fueran por x dos. 
+
+Speaker 1 (00:41:57):
+Entonces, a partir de ahí, esto se suma. Por [00:42:00] lo tanto, ahora esto serían vale, entonces esos yo le doys y el objetivo nuevamente para este brother va a ser a x dos, no? Entonces 500 y me entrega los vale. Entonces, si tengo y le sumo, pues ahora voy a tener no, así se entiende el capital va aumentando. El peligro de este va en que si de repente falla algo, yo no tengo, digamos que mucho este bueno, si, [00:42:30] si se va aumentando el colchón no. Pero digamos que es un poquito más agresiva, osea, porque si se llega a perder todos los trancazo de retroceso son un poquito más avanzados a que hagamos. Por ejemplo, esta siguiente gestión ahí les va el ejemplo dos. Yo tengo los doy y 1000 el operativo el operativo me cumple con estos y digo, ah, chévere, listo. Entonces yo le puedo sumar. 
+
+Speaker 1 (00:42:53):
+Pero en lugar de eso, que pasa si estos 500 al igual que le hicimos la otra, nada más que en lugar de cobrarlos, estos 500 [00:43:00] ya lo dejas en una cuenta fija en el olvido. O sea, esto ya está como que esto es algo ya cobrado pero ya guardado sea cobrado para mí del futuro, no? Entonces, mm-hmm. Qué pasa que le voy creciendo cada vez un poquito menos, pero a cambio, pase lo que pase, si de repente llegas a perder este en cero, la cuenta, aunque tú tengas tu colchón, tú además, tienes un fondo ya. Digamos que eso ya está asegurado. Ya está cobrado sí, me explico. 
+
+Speaker 1 (00:43:28):
+Sí, se co. O sea, [00:43:30] es demás. Exacto. Pase lo que pase, eso ya está ahí para ti. Vale. Y eso te permita hacer otras cosas, no como que, oye, paso algo, cualquier cosa, puedes disponer ese capital, puedes moverle en otro fondo de inversión, etcétera, etcétera. Tienen ventajas y desventajas cada una. Por ejemplo, si tú tomas absolutamente todo y lo sumas al siguiente colchón y la estadística se mantiene, tus ganancias se aceleran muchísimo. O sea tan, tan o sea, tú siempre que haces capital compuesto, se acelera lo malo de esos que si de repente tuvieses un período [00:44:00] malo muy sostenido, podrías darle un retroceso muy fuerte a la cuenta, vale, en el segundo que pasa que hay capital que cuando tú vas asegurando, digamos que ese capital queda pues quieto, o sea a lo mejor yo, para que no quede tan quieto, esa parte ya cobrada es la que podría empezar a diversificar porque no metería todo aún. 
+
+Speaker 1 (00:44:18):
+Así que aceite que a cosas así no pios fijos, osea, cosas que la que diga sabes que eso está ahora sí que no lo pongo en riesgo para nada. Pero pues, hasta cierto punto está cuando tú tienes dinero, quito se devalúa o sea dinero que [00:44:30] no se mueve, se devalúa tan no. Entonces sería bueno como meterlo en algo que más menos contraponga este cómo se llama el el poder adquisitivo? O sea que no, que no pegue que incluso yo les diría más más seguro aún yo lo quería, es que yo fuera mi propio fondo de ahorro, no de eso que ya voy cobrando yo decido si tenerlo en dólares en peso, eso en oro y a lo mejor lo voy haciendo un trading, pero de tal manera que el riesgo sea mucho menor, no? O sea a lo mejor en esa parte operativa en esa parte que ya está gestionada bien, como esa largo plazo, a lo mejor [00:45:00] habro puras operaciones con 1.5 de riesgo o menos no. O sea, porque ese ya es para para largo, largo, largo plazo hasta acá más o menos entienden? 
+
+Speaker 2 (00:45:10):
+Sí, si no 
+
+Speaker 1 (00:45:12):
+Dudas hasta acá más menos. 
+
+Speaker 2 (00:45:15):
+Mmm, creo que no. Bien, 
+
+Speaker 1 (00:45:19):
+Pues vamos a ver cuál es la manera del operador con esta regla tan básica de poner un montón de de re de colchones. Entonces, por ejemplo, vamos a platicar el primero, no el de colchón. O sea, teníamos empiezo [00:45:30] con y, y resulta que inmediatamente este vato pierde todo. Entonces ya quedamos que tomaríamos el colchón y este colchón pasa hacer el nuevo inicio y ahora sería 500 y 500 operativos, verdad? 
+
+Speaker 2 (00:45:44):
+Ajá. 
+
+Speaker 1 (00:45:45):
+Y lo vuelve a perder. Qué toca aquí? 
+
+Speaker 2 (00:45:50):
+Despedir 
+
+Speaker 1 (00:45:52):
+De entrada? No? Cómo le hiciste para todos 
+
+Speaker 2 (00:45:56):
+Veces todo no 
+
+Speaker 1 (00:45:58):
+Va pero o sea, no me bien, [00:46:00] no? Sí, sí, sí. O sea, toca exacto. No ose de pur edad. Yo lo hubiera corrido. No, pero bueno, empecemos 50. Y si lo pierde, que pasa así hasta que ya se inop operativa esta cosa. Pero espero que se den cuenta con esto que ya cuántas barreras estás ose logrando colocar entre tú y el draw down? O sea, fíjense o sea, empezamos desde los 1000? No, esta fue la primera. Vale, lo pierde ya que lo pierde. Vamos a los 
+
+Speaker 2 (00:46:27):
+502. 
+
+Speaker 1 (00:46:30):
+[00:46:30] No lo pierde. Tres, cuatro. 
+
+Speaker 2 (00:46:36):
+Ah, 
+
+Speaker 1 (00:46:39):
+Cinco co. Se va entendiendo no? O sea, hasta que ya ya no puedas super operar. Pues sí. Pero fíjense cuántas veces una cita te estás dando chance de recuperar cuenta, de volverla a subir y todo eso. Y no estás tomando ni un dólar más de lo que no tengas porque estamos trabajando directamente nada más con el draw down. 
+
+Speaker 1 (00:46:59):
+Okey, pues [00:47:00] ya para ver a esposa por la parte del gesto, estamos blindando como quien dice el no llegar jamás a hacer. O sea, porque esto es intocable, unas que se llega a oye, pues ya ya no tengo más para operar. Voy a tomar aquí, no ya una vez que no puedo operar más ahora sí, ya que me la cuenta porque ya no puedo seguir op operado ni debiese seguir op operado, no. O sea, porque ya parece punto. Justamente parece está el dr. Down para decir sabes que con todo y que tú le trataste de proteger y demás o el ti no la hizo y toca que te detengas. Sí, que sí. [00:47:30] Lo siento, tía. Sí, no. O sea, si te das cuenta que ya para llegar este punto es porque en verdad, o sea, yo te diría haz exactamente lo contrario. Brother. Porque ya ahorita que vemos lo del operador, van a ver que incluso que esto pas es menos probable, no. 
+
+Speaker 1 (00:47:44):
+Pero lo que quiero que vean con esto es que es un gran cinturón de seguridad. Si tú, desde el inicio, separas colchón y y ahora sí que la operativa, los que les he comentado algunas veces que la personas suelen pensar que la el crecimiento no de [00:48:00] las cuentas es una línea recta, no? O sea en el que directamente tú empiezas a trabajar y listo, no? O sea, aquí no puedo dibujar con cositas. No puedo dibujar con cositas. Yo yo recordaba que si se podía pero bueno, la gente piensa que es un crecimiento en línea recta, no osea, como si fuera una gráfica así. Así es como van los crecimientos en el trading. Y lo que yo me gusta comentar es que la realidad no es así. La realidad se ve más como una curva, ok? Porque al inicio las ganancias empiezan a hacer un poquito menores. 
+
+Speaker 1 (00:48:28):
+Pero cuando eres responsable, [00:48:30] porque a cambio de eso ganas mucha seguridad en la cuenta. Pero conforme vas bien, gracias al capital compuesto y demás, llegue el momento en que se desplega en las ganancias y ya no te importa ni siquiera el colchón chica chi. Claro. Sí. Pero digamos que como vuelvo a repetir exactamente, y esto, como les he dicho, es el primer paso y lo más importante, tú, lo primero que tienes que hacer como gestor es proteger el capital. Entonces, como ven simplemente haciendo esta estrategia del colchón que yo creo que es sencilla ya con esto blinds, o sea, pones un montón de capas [00:49:00] entre la operativa y el dr. Chico. Sí. Bien, esto es la parte operativa, perdón del gestor. Ahora vamos a platicar de la parte operativa. Vale, entonces fíjense aquí el operador el no sabe cuánto dinero hay. O sea, no dice 10, eso lo dice oye, a mi me dieron dólares a listo? 
+
+Speaker 1 (00:49:23):
+Pues yo con esto tengo que trabajar. Entonces hemos platicado que a partir de ya, nosotros no vamos [00:49:30] a medir el rendimiento de nuestra estrategia por operación, sino por bloques. El bloque operativo va a constar de 10 operaciones. O sea, nosotros no vamos a poder decir que fue un bloque positivo o negativo, sino hasta que terminemos 10 operaciones hecho yo, una vez que terminamos, cómo lo vamos a trabajar? Entonces fíjense capital operativo para el primer bloque dólares. Entonces la regla es la siguiente aquí, si quieren apuntar, porque esto es importante y es de que [00:50:00] vamos a definir ahora sí que este es el paso uno, pero la parte de gestión del operador, la del operador no tiene nada que ver a este punto ya con lo del gesto, eh? Pues allá es otro cantar. Entonces, el paso número uno para el operador es definir el capital de operación por bloque. Okey? Entonces, por ejemplo, vamos a empezar con este es mi capital operativo por bloque. O sea que el capital, el bloque uno se va a operar con dólares. 
+
+Speaker 1 (00:50:27):
+Vale, entonces de [00:50:30] inicio, vamos a hacerlo con un riesgo más bajo. De hecho, aquí les voy a decir de una vez esta tablita que a mí me gusta explicar de cuál es la que yo le recomendaría como de riesgo inicial. Fíjese para que alguien empiece que sea novato novato a comenzar con que no eres traidor, o sea, no haya sido rentable alguna vez eres novato, por mucho que ya conozcan en el sistema? Pues van a hacer novatos al aplicarlo no ya va a llegar el momento que lo van a aplicar constantemente y ya no va hacer tan novatos porque ya van a saber bien de que van las cosas, no? Pero al día de hoy, eso novatos. Entonces el riesgo [00:51:00] que yo les recomiendo cuando apenas uno empieza a comenzar. Pues no apenas empie mira la bura que dije, disculpen, es que de repente tomó un presidente leño. El sex para se me quedó. 
+
+Speaker 2 (00:51:11):
+Va 
+
+Speaker 1 (00:51:12):
+A ser del por al ci por operación. Okey, eso es lo que yo le recomiendo. Por qué? A ver si yo riesgo el 1% por operación, cuántas operaciones seguidas tendría que perder para quemar la cuenta 
+
+Speaker 7 (00:51:30):
+[00:51:30] 20? 
+
+Speaker 1 (00:51:33):
+Si es el 100,100. 
+
+Speaker 7 (00:51:37):
+Ah, 100. Ah, cierto? Sí, sí, 
+
+Speaker 1 (00:51:39):
+Sí. Porque si cada una me resta el 1% en cuanto yo pierda 100 operaciones, habré perdido el 100%, verdad? Claro. En cambio, el 0.5, cuántas operaciones debería perder para que Maes cuenta 
+
+Speaker 7 (00:51:58):
+200 200 [00:52:00] 200? 
+
+Speaker 1 (00:52:01):
+Exactamente. Entonces, como ven ya esto sumado a esto, ya pone el camino al dr. Un muchísimo más lejos, verdad? Y es lo que yo le recomiendo al inicio porque vuelvo a repetir lo primero que tienen que hacer como novatos superando en real es mantenerse en el mercado tanto tiempo como puedan. Pero para esto voy aclarar, mantenerse al mercado. No quiere decir que estén operando todo el tiempo, no, sino que más bien sean capaces de operar. Okey? Porque no es lo mismo que tú te metas y tienes 10 fichas a que te diga tienes 100 fichas o doscientas [00:52:30] fichas, no? Quién creen que llegue a tener más experiencia del mismo periodo? Es más de los dos qui. Creen que acabe el periodo. No 
+
+Speaker 2 (00:52:40):
+Es como 
+
+Speaker 1 (00:52:40):
+Que tu sis a las maquinitas y ahora le tienes 10 fichas para jugar. Y es un juego que apenas vas aprender. No es lo mismo que le des alguien, o sea al misma maquinita el mismo juego, pero doscientas fichas no, o sea, claramente el otro tiene 20 veces más oportunidades que el primero. Entonces es lo que estamos buscando en este memento. Vale, ya cuando pasemos [00:53:00] de novato. Ah, pues ya le vamos a hablar amateur, no? O sea, ya este ya le estás pegando más amateur. Ya le podríamos subir del uno al percent. Okey, cuántos podríamos perder seguidas con el por percent operaciones? O sea, vale, tendríamos que perder una tras otra tras tras otra. Vale, ya en un avanzado. Y ya para esto le vamos [00:53:30] a sí avanzado. Le vamos a poner del tres al cinco, okey. Y ya en un modo verser o modo como le ponemos brujo trailer de mente que antes teníamos a esto, que era el nivel mercenario 
+
+Speaker 1 (00:53:48):
+Solo con una, ya se arriesga del al 10. Y esto es lo máximo que pudiese super operar lo máximo porque porque con un percent de riesgo, [00:54:00] si tú pierdes todo el bloque que más la cuenta, okey, o sea, porque perderías 10 operaciones al 10 percent, listo, no tienes con qué más operar. Vale? Pero que creen como, vamos a trabajar de una manera responsable y con un back testing, ustedes van ir subiendo gradualmente con esto y ustedes mismos lo van a decidir, pero no lo van a decidir porque hoy estoy de buena. Si hoy lo voy a subir, sino que lo van a subir con base a los resultados de su trade book. Ok, oose que cuando vean que la constancia de ganancia [00:54:30] se mantiene alta durante al menos tres bloques, por ejemplo, yo les comento. Es conforme, digamos que ahorita es un ejemplo, no es que lo vayan a hacer así porque yo en verdad les recomiendo que entre más tiempo pasen operando, más experiencia van a ganar. 
+
+Speaker 1 (00:54:44):
+O sea que si tú empiezas a tener riesgos más altos, cuando ya tienes más experiencia, vas a tener muchos, pues mucha más ganancias que pormenores. O sea, vas a tener mucho más controlado a nivel psicológico porque sí, yo sé que ustedes pueden tener una mentalidad muy fuerte, pero no es lo mismo que tú comiences [00:55:00] perdiendo cantidades matronas que de dinero a que tú opia perdiendo poquito te des sensibilizas y después ya cuando empiezas a perder más, es cuando pierdas mucho menos operaciones, no, sino que casi siempre le sumas. Osea, llega el momento que ya no te importa perder, pero porque ya estás acostumbrado, pero no es lo mismo que tu digas, oye, vas a ganar una de 10. Y con esa basta para que darles un montón de plata la primera vez, no porque dice ya la quinta perdida. Ya sientes que estás acabad, no? O sea, yo no sirvo para esto, no, y no, no va así. Tenemos que irnos entrenando. Entonces, con base en los datos que nos vaya [00:55:30] dar, dando el trading book es como, vamos ir subiendo, o sea, brincando al siguiente nivel de dificultad va que va. 
+
+Speaker 8 (00:55:38):
+Sí, 
+
+Speaker 1 (00:55:39):
+Hasta acá va muy bien que nos ahorita estos y algunos meses, eh, algunos mes ya conforme veías que van los números, bien, va subiéndole va subiendo porque llega el memento que tú no solamente debes ser ahora sí que no solamente te piques en el número, sino que en verdad debes sentirte cómodo con este riesgo. O sea, nosotros, por qué podemos operar con el 10? Porque nuestro sistema se ahora sí que cuando mal nos vas, [00:56:00] nos vamos en el 50 cuando es un muy mal bloque, pero casi siempre se mantiene en el 70 hacia arriba, al menos en el caso de breve mío. Entonces, qué pasa que con eso no te importa? Porque vamos a hablar de números, no? O sea, y simplemente hablemos al uno uno, si yo pierdo 10, pierdo tres osea de 10, porque estamos hablando de un percent de efectividad. Yo tendría un menos 30%, no, pero resulta que las otras siete siete que ganamos, o sea que serían un más 70, pues quedaría, pues ya con un 40 en total, no 40 [00:56:30] arriba, pero que creen que además, nosotros no solamente solemos cobrar al uno uno, sino que nuestros rats ya van más más altos. 
+
+Speaker 1 (00:56:37):
+Osea, ya son al dos al tres. Entonces que pasa que simplemente con un dos a uno, estamos hablando de un 140. O sea que después de esto con un menos 30 a mí me conviene mucho más. Porque a pesar de que sé que de repente le puedo perder a la cuenta o algunas unos trancass al final del bloque, le acabo sumando mucho más. Chica chi. 
+
+Speaker 2 (00:56:56):
+Sí, 
+
+Speaker 1 (00:56:56):
+Pero esto debe ser gradual. Entonces, cómo lo [00:57:00] vamos a manejar ahora? Sí, esto lo dejo para que en el futuro lo tomen en cuenta cuando tienen aquí. Ahora sí que aumentando de nivel, pero ustedes deberían comenzar en este, vale, porque se están asegurando al menos de 100 a doscientas fichas en lo que quemamos esto. Ni siquiera tenemos que recurrir al colchón, sino simplemente lo que le estamos dando al operador. Vale, entonces ahorita estamos con este nivel, por así decirlo, okey, a este nivel. Y el paso número uno es establecer [00:57:30] el capital del bloque. Entonces el capital del bloque, pues este es el primer bloque 1000, pero por qué digo el capital del bloque? Porque en todas y en cada una de las 10 próximas operaciones, yo voy a trabajar como si tuviera el mismo capital. A qué quiere decir esto? Oye, fíjate que yo voy a arriesgar el 1%. Entonces, en la operación uno, yo que voy a hacer va a ser uno, voy a agarrar y voy a arriesgar el 1% de 1000 hecho. 
+
+Speaker 2 (00:57:58):
+Sí, 
+
+Speaker 1 (00:57:59):
+En la operación. Imaginen [00:58:00] que la gané. Okey, cuánto quedaría la operación? O sea, si yo tengo los 1000, si vamos a poner aquí, es iguala este por uno uno, voy a acabar con, 
+
+Speaker 2 (00:58:15):
+Pero ah, ah, ah. 
+
+Speaker 1 (00:58:18):
+Me quedó del otro lado del cero con vale. Entonces para la operación dos, uno diría ah, pues tengo ahora, no. Entonces voy a arriesgar el de [00:58:30] error. Eso no se debe hacer, okey, sino que las 10 operaciones deben tener el mismo valor inicial. Porque te voy a hacer una pregunta a ver, ustedes tienen $100, valen y yo pierdo el percent. Cuánto es la cuenta ahora? 
+
+Speaker 2 (00:58:49):
+Oh, cuenta, la tengo 
+
+Speaker 1 (00:58:51):
+$100. Si yo pierdo el 10 100 son 90. Ah, bueno. Y vuelvo a hacer el ajuste. Ahora yo ahora lo gano, pero ahora es el de 90. Con cuánto quedo la cuenta otra vez en 100? 
+
+Speaker 2 (00:59:00):
+[00:59:00] No. Mmm, sí, no, 
+
+Speaker 1 (00:59:03):
+No, verdad? Ya que con menos. Entonces, qué pasa? Empezamos a destruir estadística porque yo no sé cuáles van a hacer las ganadoras y cuáles son las perdedoras? Qué tal si yo empiezo primero perdiendo y luego ganando? Ah, pues sería bueno, pero que tal si empiezo ganando y las últimas se pierden. Entonces, si yo capital compuesto en cada una de las operaciones, si las perdedoras quedan al final del bloque, dañan mucho más a mi bloque. Okey. Sí. Porque porque para el [00:59:30] final que también aumentan. Exacto. Porque tú para cuando ya estás teniendo más dinero, si las últimas perdedoras te vas sobre el uno 100, pero de cantidades mayores. Entonces, si se pierde, acabas perdiendo mucho más en el bloque. O sea, podría llegar el punto y que salgas tablas a pesar de que tengas más operaciones ganadoras, no? Entonces, para evitar esto, recuerdan que como comentamos el paso número uno es establezco el capital por bloque. 
+
+Speaker 1 (00:59:54):
+O sea que la operación uno, voy a arriesgar el percent de 1000 en la operación dos, voy a arriesgar el de [01:00:00] en la operación tres, el de sin importarme cuánto dinero tenga, o sea lo mejor para las dos. Ya tengo, pero yo no voy a ahora a contar el de sino que yo vuelvo a operar con el de a lo mejor ya tengo para acá. Pero yo no voy a tener el sino que vue operar con el de porque porque lo que estamos haciendo aquí es darle a la estadística la oportunidad de trabajar en nuestro en nuestro beneficio. Ok? Porque vue [01:00:30] a repetir mis estadísticas del de por 100 no, pero yo no sé cuáles se van a ganar si las primeras las de en medio o las últimas, una de cada una, yo no lo sé. Entonces, qué pasa? Pues si yo estables con las mismas condiciones para todas las operaciones y la mayoría se ganan. 
+
+Speaker 1 (01:00:43):
+Entonces, en conclusión, yo terminaría hacerlo que con más capital chiqui chi y todas y cada una tienen la misma esperanza. Ahora sí que estadística de de ser ganadoras o perdedoras. Pero entonces, si yo le doy chance a los números a que se completen todas las fichas, entonces ahí es donde las [01:01:00] cuentas se mantienen estables, o sea el capital compuestos buenísimo, pero jamás no manejes en cada operación. O sea, lo vamos a hacer, pero por bloque. Entonces, ahora sí, platicado explicado esto, les voy a poner el ejemplo. Empieza la operativa. Entonces, en el bloque número uno, yo empiezo con y entonces cada una de las operaciones se mide sobre no importa si tengo más o menos capital, no importa. Oye, es que eso lo tengo 900 yo ahora tengo que operar este con el de lo tienes que hacer. Así es como va, vale? O sea, no importa [01:01:30] tú, hasta que terminas tu bloque es que vuelves a hacer un ajuste. 
+
+Speaker 1 (01:01:33):
+Entonces, por ejemplo, ya terminamos los 1000 y el primer bloque terminó con dólares. Les parece entonces ahora sí, ajá. Ya que termina este bloque yo que hago, o sea, registro las 10 operaciones, ya las acabo de registrar esto, lo vamos a ver el jueves. Quedamos que es donde vamos a empezar la tesis. Y para esto vamos a ver el trading book. Pues ya que la registro yo establezco cuál es el ahora sí que yo termino el bloque y pongo con esto terminó mi primer bloque, vale? [01:02:00] Y con lo que termina el bloque es con lo que tú vas a comenzar el siguiente, por lo que, por ejemplo, si de terminamos en entonces todas las operaciones del segundo bloque van a operarse con pues, en verdad con los 
+
+Speaker 3 (01:02:21):
+Sí. 
+
+Speaker 1 (01:02:22):
+Entonces, la operación uno, lo haces arriesgando el 1% de la operación nueve. La haces arriesgando el de y hasta que terminas [01:02:30] es de que hace nuevamente la ajuste. Oye que este bloque me fue muy mal. Entonces de ahora tengo ah, bueno, para el bloque tres, tú empiezas con el final del capital anterior, chica chi. 
+
+Speaker 3 (01:02:43):
+Bien, sí, 
+
+Speaker 1 (01:02:45):
+Sencillo, verdad? 
+
+Speaker 3 (01:02:48):
+Sí, 
+
+Speaker 1 (01:02:49):
+Sí, esa es la manera la que vamos a hacer. Vamos a ver la oportunidad al capital compuesto de operar junto con nosotros, pero con reglas específicas. O sea, para que no, no nos andemos ahora. Así que brincando reglas [01:03:00] operativas, sino que con esto de pura entrada, vuelvo a repetir. Miren, si operamos del ci, yo tendría 100 oportunidades al uno que tendría que perder al vuelo, o sea una tras otra tras otra es más, yo te digo algo, si lo logras, ya lograste algo magnífico. Porque con esa estadística que apartes estadísticamente improbable. Pero si lo logras, ya encontraste un sistema solo es exactamente lo contrario, no porque, o sea, 100 de 100, nadie no es más, yo les voy a dejar algo de tarea [01:03:30] a propósito y intenten perderlas y no se puede o sea, no las pierdes todas tampoco. Okey. Entonces, ya ahora sí. Que qué pasa que yo voy a, eh, a ser muy ajusta de tal manera que yo llegue llegue a mi objetivo. 
+
+Speaker 1 (01:03:45):
+Y una vez que llegó mi objetivo, termino, me comunico con el gesto y otra vez, el gestor hace esta parte operativa otra vez me define mi nuevo capital. Y ahí le voy haciendo entonces, qué es lo que se tiene que entender que al inicio vamos a empezar con un riesgo bajo. Yo le recomiendo que [01:04:00] comienzan con un riesgo bajo justo para que tengan la confianza de que mira, no importa el capital que me den, ya sea $100, $1,000 o 10,000, yo sé que tengo al menos 100 oportunidades para and darle dando ya parte 100. Si perdiese una tras otra tras otra tras otra tras otra. O sea que en la realidad no tiene 100 operaciones, tienes como 150, como 200 o más, porque vas a ver que a veces pierde cinco, gana cinco, o sea, a lo que voy es yo, al menos a mi nunca había tocado que haya tenido un bloque de 10 de 10 perded nunca, nunca. [01:04:30] Okey. Entonces, pues si ustedes lo logran, me lo platican porque está bien, bueno, no, 
+
+Speaker 3 (01:04:38):
+No 
+
+Speaker 1 (01:04:39):
+Está caño ganadoras. Afortunadamente, esas se han sido mucho más constantes, no? O sea, las de 10 de días, pero aún así quiero que sepan que la realidad es raro. Cuando ganas 10 de 10, casi siempre se te va a ir uno o dos porque el a veces el mercado es otras cosas. Vale, vale, vale, entonces vamos a empezar así. Y si se vale que nosotros vayamos brincando de riesgo, pero [01:05:00] no, no basta un bloque, o sea, no basta que yo diga, bueno, bloque uno lo gane listo para el segundo riesgo más al algunos, deberías manejar una gestión constante hasta que se cumple el objetivo. Vale, ya que se cumple el objetivo, tú ya puedes terminar de ver a ver para que yo cumple el objetivo. Me llevó tanto tantos bloques, no? Por ejemplo, vamos a ponerlo también, sinceramente, no, cuántas operaciones se tendrían que ganar de fijo para que yo llegue mi objetivo del percent del x dos 
+
+Speaker 1 (01:05:30):
+[01:05:30] Sin capital compuesto? Pues entre 100 200 ganadoras también. No, porque si solo a riesgo uno al punto, y me voy al uno uno, pues yo tendría que tener 100 a su vez, operaciones ganadoras en total para que esta cosa me me duplique. Ahora, gracias al capital compuesto, eso no es cierto. O sea, casi siempre acaba siendo más rápido, okey? Porque le va sumando cada vez un poquito más. Ya aparte, la idea es que mientras estés trabajando, pues trates de [01:06:00] pegarle a ratios más elevados del uno uno que es justamente para que hasta aceleres. Pero ya conforme tú veas que los números se mantienen constantes, les vuelvo a repetir para el número mágico es al percent, o sea, conforme tú veas que más a pegado al percent o más se mantiene estadísticamente en tus bloques, osea, de repente que tú tengas un bloque del 70, uno del 85, uno del 70, uno del 40 y otra vez, uno del 70 y demás. 
+
+Speaker 1 (01:06:24):
+Eso no perjudica mucho toda estadística no, yo seguirá operando como si no hubiera habido mala cosa. Lo que sí les digo es [01:06:30] que hay ciertas cosas que vamos a tener que hacer cada vez que termin termina el bloque, ok, se los voy a explicar más a profundidad cuando pla de la tesis, pero se las voy comentando, no? Por ejemplo, yo empiezo mi bloque y el primer paso es establecer el rie. Ahora sí que el capital operativo por bloque, porque cada una de las operaciones a continuación debe ser ser exactamente con ese número inicial. Vale, ya que tenemos eso cada vez que termine el bloque, sí o sí, vamos a tener que hacer un análisis de bloque al inicio cuando apenas se estén comenzando. Tienen que analizar por [01:07:00] mucho que hayan ganado las 10 operaciones. Tienen que re analizar cada una de las entradas solo para ver que si se hayan cumplido las condiciones y que no hayan tenido entradas inválidas porque es muy comunal al inicio y es normal y está bien, no se espante, suele pasar de que chino, o sea, entré y la gané, pero realmente no tenía que haber entrado. 
+
+Speaker 1 (01:07:18):
+No se entré con unas pinzas y lo tomé como una reversión. Digo como una de continuación. O sea, eso se tiene que apuntar los errores. Lo vamos a volver a platicar. Vuelvo a repetir en la parte de la de la tesis, pero se tiene que analizar [01:07:30] todos los las operaciones ya conforme pase más tiempo. Y tú ya estés en el lado de la rentabilidad, a lo mejor ya no es necesario que an todas tus operaciones, sino por ejemplo, nosotros, nosotros solamente cuando pasa un bloque y vemos que la estadística se alejó de lo esperado, o sea que, oye, este bloque, sacamos al nos detenemos y operamos y analizamos todas sobre tododo dándole peso a las negativas para que no para decir que hicimos mal, no sino para ver a ver, yo ejecuté las cosas que tenía que hacer en mi sistema. Si o no. Si la respuesta [01:08:00] es si no me importa el resultado, si bueno, malo, no me importa lo que a mí me importa es que el set haya sido válido con respecto a mis números, vale? 
+
+Speaker 1 (01:08:09):
+O sea, si, si cumplía la zona, el gatillo y mis reglas operativas, no me importa que se haya perdido, pero tengo que corroborar que lo esté haciendo bien. Porque si no, ahí es donde uno, digamos que tú eres tu mejor amigo. Pero si no te haces caso, pues como vas a arreglar las cosas, no. Entonces la manera en que nos hagamos caso o en que sepamos que nos tenemos que escuchar, primero que [01:08:30] nada es con el análisis del back testing del trading book. Vale, ok, osea, tenemos que ir viendo cómo va para saber si las cosas van funcionando bien o necesitamos hacer una corrección, vale, si todo va bien, adelante, si detectas un error, sin importar si es una operación ganadora perdedora, hay que apuntar los errores en verdad. Aquí hay una máxima que yo he aprendido y es la siguiente errores que no se apuntan, se repiten. 
+
+Speaker 1 (01:08:56):
+Okey. Entonces a mí me gusta poner en la parte de observaciones, lo [01:09:00] vamos a ver cuando vemos el trade book, yo apunto todos los errores que hayamos detectado todos, todos, todos, todos y yo les recomiendo que sus errores después los junten en una zo hojita e impriman los y en verdad se la recomiendo que, aunque sea una vez al mes, lean esa hojita de errores porque es la manera, o sea, afilar el hacha, no solo el back testing, sino recordar los errores que hayamos tenido para que no se repitan porque de qué sirve detectarlos y demás, si se nos olvidan, entonces la mejor idea es como que apuntar, oye, fíjate que entré antes de tiempo. Oye, fíjate que x, cualquier cosa que haya [01:09:30] sido la punta y justo una vez al mes, la les toda solo para recordar, o sea para mantenerte lo más óptimo posible, chico. Sí, 
+
+Speaker 1 (01:09:40):
+Okey, okey, bien, entonces sepan que al inicio, o sea, vivir del trading con estos números está muy difícil, okey? Seamos sinceros, pero no se desesperen porque, bueno, se lo digo que es lo que ganan experiencia, pero de pura entrada, operado con estos números, las cosas operativas como vamos bien. Y en un fre más o menos de [01:10:00] cuatro horas o menor, les digo que van a sacar mejor rendimiento que sacar un plazo fijo. Okey, un plazo fijo aquí en México te está dando un 11 ci, vale, si tos las cosas bien, y que ponle que solo ganastes una operación por mes, o sea, al final de cuentas, aún si tends un vale. Y les digo algo en la realidad, eso está muy difícil. O sea así, hace las cosas bien changos como hacerle pa que solo sacaras una positiva al mes. No te miras que muy malo. 
+
+Speaker 1 (01:10:27):
+Tienes que ser muy malo. Brother muy malo, [01:10:30] no, pero bueno, en la medida en la que vayan subiendo el rat es donde la o sea radio primero de la operación. Porque si tú, por ejemplo, vamos a lo mismo, no, si yo gano 10 operaciones de 10 al 100 cuando es lo máximo que puedo ganar, pues el 10, no fíjate en un solo bloque. Podrías ganar casi casi lo que te dan en un año en el banco. Pero qué pasa si tú quieras a buscar más trades y empiezas a optimizarlo para ganar el uno? Entonces tu esperanza matemática ya sube de la posibilidad de que si ganas 10, ya no ganarías el percent, no, sino te [01:11:00] podrías ganar el 15. Si vas a un dos a uno, ya podías ganar el 20. Obviamente a esas hay que arrestarles las negativas. Pero lo que voy si empezamos a trabajar en optimizar lo que a nosotros nos funciona y empezamos a buscar cada vez rats más elevados, siempre que nos mantengamos en un rat del 70 aproximadamente los números nos dan para jugar muchísimo. Vale, yo ya les puse un ejemplo, no con el 10 percent, si me voy al uno uno, pierdo tres y ganando siete, acabo con un más 40% o se llama venté casi lo de cuatro años [01:11:30] de plató fijo en el banco? No. 
+
+Speaker 1 (01:11:33):
+Bueno, que capital como te dan un poquito? No, pero pero va. Pero entonces el chiste de que lleguen hasta esos puntos y que se sientan cómodos y no que te est tronando los dedos diciendo esta la tengo que ganar. Porque si no, ya me cambió la vida para mal. No, no, no, tú tienes que llegar el memento en que te sientas tan cómodo con los números que si se pierden, digas ah, lo apunta y listo. Lo que sigue, no te importa. Ese es el memento en el que los mejores trades van a empezar a surgir. Va. Ahora 
+
+Speaker 1 (01:11:59):
+Esto se mide [01:12:00] por 10 por 10. O sea, en cada 10 bloques, es cada 10 bloques. Lo vamos apuntar estrictamente en el trading book. Y con esto, vamos a empezar a manejar una gestión responsable. Pero les digo que esto funciona muy bien para proteger tu capital en compuesto. Por lo tanto, si les digo algo, yo lo les recomiendo que no lo vean como algo opcional, sino que el primer paso es ver realmente cuál es el deuda, aunque te puedes permitir, y con base en esto trabajemos ya con esto. Pues espero que noten que está muy cañón, no? O sea, porque además, imagínate con este número, tendrías que perder 100 seguidas. Y este vato todavía [01:12:30] te daría más dinero, no? O sea que serían 100 y lo pierdes doscientas trescientas 
+
+Speaker 1 (01:12:43):
+Cuatrocientas y así no quinientas o sea, ya por estos números, tienes que aumentarte chorro de operaciones. Y en serio que sis estos números, definitivamente deberías haber dejado de operar. Osea, ya tends que haber notado algo mal. No oye ya, como dice, para tener 400 operaciones perdidas [01:13:00] ya solo es lo contrario y listo. Ok. Entonces, con esto en verdad debiesen olvidar por completo la posibilidad de un de una cuenta quemada, o sea, en verdad, a estas alturas, si uno de ustedes en algún memento me dice que quema en la cuenta, me va a brincar el ojo, eh? O sea, algo me va a dar 
+
+Speaker 9 (01:13:27):
+Dedos [01:13:30] claro, no igual aquí a [01:14:00] claro, ahí 
+
+Speaker 1 (01:14:17):
+De que entrada al final de cada bloque, vas este a ahora sí que ajustar el capital para el siguiente bloque. Tú podrías definir también que en lugar de objetivos, sean por lapsos, o sea, qué es esto? [01:14:30] Sabes qué? Yo te voy a dar estos y en lugar de tener por x dos o por x cuatro, vamos a hacer un ajuste por mes. Okey? Entonces, por ejemplo, todo febrero, yo te di $1,000 al inicio de febrero y tú vas a operar todo el mes de febrero a como te salga. Acaba el mes de febrero y este dinero, el capital que sea, se lo regresas al operador, okey? Y el operador lo vuelve a balancear. Okey, oye, fíjate que le dio [01:15:00] ah, bueno. Pues entonces más, todo lo que ahora sí que estos tenía 1000 no, ya se fue y regresa a, bueno, no logró el objetivo, pero vamos a balance lo de la siguiente manera. Pues si yo lo sumo, son entonces te toca para el siguiente periodo? Sí que sí. 
+
+Speaker 10 (01:15:19):
+Sí, 
+
+Speaker 1 (01:15:19):
+Sí, ese es otro. O sea, porque, oye, me estás diciendo que hasta dentro de un año voy a balancer no, no, no, tranquilo. O sea, también puede ser lo que cada mes, pero cada semana no lo hagan eso. Si no, no sean así. Miren para que sen una idea [01:15:30] más o menos se acuerdan que platicamos, eh? Bueno, para que sen una idea este, eh, cuánto tiempo más? Menos te llevo un bloque. Si tú operas en velas diarias, más menos tendrías un bloque al año, okey, en velas diarias para que te des una idea óperas en velas de cuatro horas, vas a tener un bloque más menos cada dos meses. Si eres ya muy bueno en etapa dos, tal vez uno cada mes, vale, sea más menos. [01:16:00] Y tú óperas en una hora, vas a tener un bloque entre 15 días a un mes. Va que va, o sea, viendo telas, okey, un poquito más agresivo. 
+
+Speaker 1 (01:16:11):
+Podrías tener un bloque por semana, vale. O sea, por sí, cada 15 días por semana. Pero siendo realistas, yo lo te lo podría más menos a un mes. O sea, para que no te presiones operado en 15 minutos, tú tendrías un bloque cada semana, incluso dos a la semana. Okay, [01:16:30] entonces, okey, ahí es donde se pone divertido. No? Porque si tú agarras porque vos lo repetí, no te vayas por el número de que, oye, yo quiero tener un montón de ganancia y te voy a operar en 15. Si o sí? No, no, no, tranquilo. Tú mismo te vas a decir dónde eres más? Bueno, entonces tú tienes que hacer el back testing y donde veas que están los mejores resultados ni le busques ahí. Quédate. Ok. Porque vuelo a repetir, el sistema debe ser a tu medida. Y a lo mejor tú eres buenísimo en gráficas de un minuto, no? 
+
+Speaker 1 (01:16:55):
+Y entonces, para qué te sufres en las demás? O sea, sí, le puedes trabajar en semanas y demás. Pero si [01:17:00] en un minuto tienes la rentabilidad brutal ahí optimiza, optimiza, optimiza. Pero si por mucho que te das cuenta que necesitas ver las estructuras con tiempo y y con todo y lo menos que le disparen a una hora, hay y que no te importa que el lado diga que están en velas de 30 segundos, porque lo que nos importa es que tu cuenta crezca, no que tú operes como el compañero, no porque no, no les vuelvo a repetir. No sé si se les dije esto alguna vez, pero la operativa, si tiene que ser completamente personal, porque yo podría darles mis fórmulas operativas y [01:17:30] demás, y no necesariamente ustedes les tendría que ir bien con esos números. Vale, al punto extremo para que entienden esto, la base del sistema fortis que manejamos bren y yo es exactamente el mismo. 
+
+Speaker 1 (01:17:42):
+Sin embargo, nuestros gatillos son diferentes. Okey, lo que ahorita hacemos como pareja es que yo, por ejemplo, sé que hay cierto gatillos que yo les pego brutal. Entonces yo le digo hay entrada en tal y ella y ni me preguntas no, sino dice ah, bueno, porque sé que su estadística va bien. Y lo mismo, ella ya mis de entrada en tal y yo también ya ni [01:18:00] le pregunto no, porque sé que en su estadística va bien, okey? O sea, entre nosotros dos, nos aumentamos las señales. Pero lo que voy operativamente, muchas que ella me dice que yo no le vería entrada y viceversa. Yo le doy algunas y no le da y que creen los números son así nos va. Bien. Entonces, por eso les digo que deje de preocuparte por el bac test. Por eso es que en algún memento se me ocurrió hacer un baing grupal. Okey, por ejemplo, lo vamos a empezar a hacer en el laboratorio de trading, pero por eso ni estamos sistemas que son muy, muy cuadrados. Vale, en cambio, este que la verdad te permite ser [01:18:30] o muy cuadrado o muy versátil, era a la etapa dos y lo demás, hombre, o sea, la curva de aprendizaje es mucho menor cuando te enfocas en tus resultados, Bambi, 
+
+Speaker 11 (01:18:41):
+Okey, okey, 
+
+Speaker 1 (01:18:42):
+Vale. Entonces, hasta acá algo más, porque esto lo tienen que hacer desde hoy. O sea, desde hoy, tienen que formar sus su tra book del gestor. Esta es una maravilla porque puedo a repetir, pueden tener varias hojas, no sabes que este es mi gestión porque les voy a poner un ejemplo real. Oye, fíjate que voy a empezar con mi vida de inversión, [01:19:00] pero mis portafolios van a hacer a diferentes tiempos, no porque a mí me interesa no solamente operar en intra, sino vuelvo a repetir, voy a tener un portafolio para retiro. Entonces, qué crees que los dineros no se manejan igual? No porque a lo mejor para el retiro, esto es real, se los voy a poner así lo bitcoin vico y yo lo pero de dos maneras, lo pero para holding y lo pero para entraría. Entonces en entraría hay momentos en los que yo siguen en posiciones por completo en contra que las del portafolio de holding. 
+
+Speaker 1 (01:19:27):
+Pero por qué? Porque para que sepan el portafolio [01:19:30] de holding, yo lo manejo en días. Entonces, hasta aquella cambio estructural en día, a mí no me importa lo que pasa hacia abajo y cuando yo, pero en entra día, yo sí, me fijo de todo lo que hay. Pero si hay oportunidad para arriba para abajo, para arriba para abajo, yo le pego sin importarme. Pero entonces, por lo mismo, yo no manejo los mismos capitales igual porque no los revuelvo, no. Entonces, por ejemplo, sabes que yo tengo dólares para mi capital de holding. Entonces yo tengo un libro del gestor de holding y a su vez están sus propias operaciones de holding. Y voy viendo sus propios bloques de holding y [01:20:00] tengo mi libro del gestor que es para entrar día. Y por ejemplo, sabes que hay de fijo, tengo $4, ok, esos estoy movie viendo para arriba arriba, pa abajo para arriba y pa abajo. Pero como es a otra velocidad y con otra gestión, lo controló con otro libro de gestos. Sí, que sí. Es como si fueran dos cuentas distintas. Aunque soy la misma persona. Vale, sí, 
+
+Speaker 12 (01:20:19):
+Sí, sí, se entiende 
+
+Speaker 1 (01:20:21):
+Eso carajito yo le recomiendo que hagan exactamente lo mismo, eh, sobre todo diferenciado en velocidades. Y ya cuando platiquemos de la tesis, les voy a platicar de [01:20:30] los trading books porque ahí, además, podemos manejar un nuevo en conjunto, pero siempre yo les voy a recomendar que tengan uno especializado, no? O sea, por ejemplo, a qué me refiero con eso? Nosotros operamos varios activos, operamos bitcoin or o for etcétera, no? O sea, bueno, lo lo operamos en Forest. Pero la cosa es de que yo operativamente, voy apuntando todo en el mismo tre book. Pero al final del periodo, los vuelos separan en cada uno. De hecho, hasta tengo funciones de tal manera que, por ejemplo, todas las de oro se me van al propio trading book, pero solo de oro solo de oro, el de bitcoin igual solo de bitcoin para que [01:21:00] para que a su vez yo pueda hacer un análisis de estadística posterior y optimizar mis entradas en cada uno de los activos. Chica chi. Pero bueno, eso ya lo platicamos el jueves. Vale, entonces aquí voy a terminar la grabación en línea. Está de tener grabación listo y camila paramos por acá.
+

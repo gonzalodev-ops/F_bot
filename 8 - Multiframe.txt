@@ -1,0 +1,489 @@
+Speaker 1 (00:00:00):
+El día de hoy, vamos a completar nuestros mapas. Entonces, cómo llegamos hasta acá? Justamente lo que platicábamos al inicio de la sesión, el es que todo va de de detectar las estructuras y saber en dónde estamos en el mapa. O sea, esa es la maravilla de un mapa de acción del precio que te dice dónde han acontecido los sucesos importantes y por lo tanto, estas zonas van a pasar a ser las más más, más más importantes [00:00:30] a la toma de decisiones. Ahora les voy a recordar que hasta este memento, esta parte del sistema se le conoce como eta uno. Esta etapa uno está formada así exclusivamente por acción del precio. O sea, esto no, no es interpretación, sino son la detección de lo que nos hecho el precio con estas reglas específicas de cuáles son los rangos donde terminan los movimientos donde terminan los impulsos y justamente donde cambian la dirección de estos impulsos es donde nosotros tenemos nuestros pivotes. 
+
+Speaker 1 (00:00:59):
+Y [00:01:00] con base en ello, nosotros unimos y tenemos nuestras líneas de tendencia de etapa uno. Estas reglas que hemos platicado hasta ahora se cumplen de manera fractal. O sea, esto simple, tanto si lo haces hacia arriba, como si lo haces hacia abajo. Entonces hoy vamos a hablar más de las reglas para trabajar en multi frain. Okey? Entonces, primero que nada, cha chacha solo va a ir ligado un poquito a la plática del día que [00:01:30] por cierto, si no la han escuchado, yo le recomiendo que lo hagan acerca del portafolio uno que esa fue la la que está abierta, que está en la comunidad. Esto porque porque hay que comprender que hay diferentes velocidades a esto le vamos a llamar velocidades de inversión, ok, la velocidad de inversión, a eso nos vamos a referir con el tiempo al que vamos a dejar el capital trabajando. Entonces, por ejemplo, si yo voy a manejar un capital, por ejemplo, este es para mi fondo de retiro, no? 
+
+Speaker 1 (00:01:56):
+Entonces yo lo quiero ver años porque yo quiero acumular bitcoin. Y por ejemplo, [00:02:00] mi objetivo estoy si mucha, por ejemplo, hasta llamarte yo mismo diciendo, por ejemplo, vamos a jugar algo que diga, por ejemplo, algo toman café o algo así. Exacto de algo. Ok, entonces si yo quiero, por ejemplo, dejar esto para un fondo de inversión, y mi idea es acumular tanto bitcoin como pueda, tanto laico como pueda hasta que tenga un presión específico o hasta que pasen tantos años en específico. Entonces yo tengo que determinar cuál va a ser el frente de acción para esto. Yo les voy a dar más o menos una pauta. [00:02:30] No es una regla como tal, pero es para que se den más o menos una idea de donde deberían gatilla, dependiendo de cuánto tiempo quieran dejar el. Ahora sí que el activo trabajando, por lo general, nosotros vamos a gatilla en un frente menor. 
+
+Speaker 1 (00:02:47):
+Ahora sí que menor, menor, menor que en el que queremos dejarlo trabajando, por así decirlo. Imaginemos que yo quiero dejarlo a años, pero años hablamos de una década, por ejemplo. Entonces, [00:03:00] cuál creen ustedes que sea el mejor? O sea, digamos que el con más conservador frame en el que debamos gatilla meses en meses, okey, ese sería el más conservador. O sea, porque nos vamos ir al inmediatamente menor. Entonces, si yo quiero dejarlo durante años, entonces lo ideal es que lo haga durante meses. Porque porque si yo gatillo en el mismo frame en el que planeo dejar mi inversión, puede que [00:03:30] toma decisiones muy desfasadas. O sea, para cuando una vela a cierra, puede que ya hubiera tenido que tomar una decisión desde antes, no. Entonces casi siempre estabas en la relación. O sea, si lo quiero dejar, por ejemplo, ah, es que no, no es una regla como tal cerrada porque efectivamente imaginemos que yo no lo quiero dejar a 10 años, sino yo quiero hacer una inversión a un año. 
+
+Speaker 1 (00:03:52):
+Vale, entonces la lógica me diría que lo debería trabajar en semanas. Okey? Pero qué pasa? O sea, si está muy bien y [00:04:00] de hecho, de una manera muy conservadora, eso es lo correcto más. Ahora lo que vamos a descubrir en la práctica es que con base al tiempo en el que va a durar, vamos a determinar nosotros el frente donde vamos a gatilla. Por lo tanto, cense a partir de hoy, vamos a llamarle como el frente de gatillo al frente en donde vamos a abrir y gestionar la operación. Ok, osea, acá a partir de ahora, no vamos a confundirnos para nada. Eso espero. Yo de que, digamos, oye, es que en que estás trabajando a, cuál es tu la ciudad [00:04:30] de gatillo? No, no, pues estoy trabajando en di en diario. Y entonces no es de que estemos esperando dejar en un solo día o algunos días la operación, si estamos en días, es porque estamos pensando en una velocidad de inversión mensual, okey? O sea que lo voy a dejar ahí algunos meses, si yo quiero dejarlo algunos días, cuál creen que sea el free indicado? 
+
+Speaker 2 (00:04:51):
+Cuatro horas 
+
+Speaker 1 (00:04:54):
+Efectivamente? Porque las cuatro horas van a operaciones que yo abra en ese frame. Por lo general, van [00:05:00] a tardar de uno a varios días, encerrarse muy rara vez estos tardan más, o sea menos que tú lo quieras dejar. Pero eso ya es un trade más avanzado porque sí lo vamos a poder trabajar cense de una vez, vamos a platicar algún poquito más avanzado para que desde ahorita que platiquemos esto, empiecen a ver cómo va ser ramificado de ideas que va a simplificarnos las cosas. Por ejemplo, imagínes que ahorita que voy a agarrar a bitcoin, pero yo quiero dejarlo en un trabajo de cinco años. Vale? Por lo tanto, yo podría decir, bueno, lo puedo trabajar de una manera conservadora [00:05:30] en un mensual. Vale. Pero fíjense que si yo quiero tomar decisiones, porque la onda es que si yo lo trabajo mensual, voy a tener muy pocas operaciones muy poco control. 
+
+Speaker 1 (00:05:40):
+Y eso está bien porque un nivel de, digamos que si yo solo lo hubiera como un ahorro, como un ahorrador, pues, o sea, solo quiero tomar las decisiones para ver cuándo voy a empezar ahorrar y cuál es el mejor momento para que haga esas compras. Ah, bueno, entonces si yo voy a dejarlo años en un mensual, me va a dar pautas muy claras. Y lo que va a pasar es que generalmente voy a tomar decisiones [00:06:00] con menos riesgo, pero también con menos ganancia conforme yo fíjense, aquí va la relación conforme yo me aleje más de la velocidad de ahora sí, que del frente de la velocidad del premio, entre más lejos este el frente de gatillo, por lo general ratio suelen aumentar. Pero así como aumenta el ratio, también aumenta el riesgo o más bien las cosas a las que debes prestar atención para llevar el control. 
+
+Speaker 1 (00:06:28):
+Por ejemplo, si yo voy a dejar [00:06:30] cuatro años, yo podría, como dije, dejarlo tal cual en un frente de semanas, perdón de meses. Pero si yo quisiera explotar un poco más ese rat, pero también a costo de tener que ponerle más atención a las operaciones. Entonces, en lugar de quedarme en unre mensual, yo me quedaré en un frame semanal. Vale, qué es justamente el que estamos por eso les decía en el de el portafolio no que justamente como yo hago actualizaciones en los análisis de una manera semanal. Pues este se me hace como que el más responsable que yo puedo [00:07:00] compartir sin sentir tanta culpa con nadie, porque no le estoy explicando como, pero yo a ciencia cierta, no. Entonces, si yo lo hago, actualizaciones semanales les permite tomar decisiones que, si bien no te va a dar un mega rendimiento, si tú lo comparas dentro de un año, si tú ves en un periodo de acumulación durante algunos años, te va a ir muy bien porque digamos que son donde vas a tomar las decisiones más conservadoras. 
+
+Speaker 1 (00:07:21):
+Pero ahora, si tú te quieras dedicar a esto donde el rendimiento tiene que ser mayor, sí, o sí, vas a tener que buscar la manera de bajar tanto como puedas [00:07:30] al frente de gatillo para que los ratios exploten, o sea, para que vayamos más al uno uno porque sea ahora va a ser ese mi objetivo con ustedes que no solamente nos quedemos en potenciales de operaciones del uno uno, o sea, ese va ser de donde partimos. Pero la idea es hacer las ejecuciones en el sistema que nos permitan hacer mucho más amplio este rat para que primero que nada para que sintamos menos presión cuando tomemos una decisión, sabiendo que aunque lleguemos a perder la estadística, nos favorece mucho más. Y sabiendo que además, cuando [00:08:00] ganamos, ganamos más que cuando lleguemos a perder, va que van. Entonces, dicho esto, vamos a empezar con las reglas de como vamos a traer los diferentes friends para esto. 
+
+Speaker 1 (00:08:09):
+Primero que nada, les voy a platicar en lo siguiente. Estas reglas están a poder romper, pero hasta que no sepamos el porqué y cómo no las rompemos, o sea, cómo dice el dicho, las reglas están para romperse, pero hay que comprenderlas primero para saber en qué circunstancias es válido. Entonces, para esto de una manera de inicio, vamos a poner reglas de operativa, por lo [00:08:30] que cada vez que veamos una línea de tendencia, vamos a definir los freses donde los podemos operar a los que ya se saben esto, por ejemplo, una línea de semanas en qué frames es permitido que yo pere gatillos cuando llegue a esa zona semana manías efectivamente? Porque lo que vamos a hacer es que vamos a poder ser capaces siempre que tengamos, por ejemplo, ahorita tenemos el mapa de light coin. [00:09:00] Qué quiere decir esto? Que cuando nosotros empezamos a platicar a platicar de gatillos, cuando el precio llegue a la zona y me ejecuté un gatillo en cuanto esté en la zona, yo ya tengo un primer filtro y este filtro va a ser en qué frame voy a poder gatilla. Entonces, obviamente todas las líneas se van a poder, eh, gatilla en el fra donde se crearon y de manera ahora. Así que digamos que conservadora y responsable en uno menor, o sea que todas las líneas de semana se puedan trabajar en semanas y días, [00:09:30] las líneas de días, por lo tanto, se pueden trabajar en días y 
+
+Speaker 2 (00:09:36):
+Cuatro horas 
+
+Speaker 1 (00:09:39):
+Y cuatro horas. Estos va ser días y cuatro horas, las de cuatro horas, 
+
+Speaker 2 (00:09:46):
+Cuatro horas y una hora 
+
+Speaker 1 (00:09:47):
+Ahora excelentemente cuatro horas y una hora y las de una hora, 
+
+Speaker 2 (00:09:53):
+Una hora y 
+
+Speaker 1 (00:09:56):
+15 minutos. Y así nos vamos hasta donde tú este [00:10:00] ahora sí que pegarle no, yo podría agarrarla de 15 y serían de 15 y cinco minutos. La de cinco, la de cinco en uno, vale, no es permitido, no es permitido que yo agarre. Y por ejemplo, si llego una línea de una hora yo, pero en mayores, eso nunca va a pasar, vale, osea, es más, ni siquiera debería ser capaz de ver esa línea. Recuerden por nuestra configuración, todo lo que pase en menores no le importa los mayores, por lo tanto, gatillos solo pueden ser en el frame en el que se atrasa la línea y [00:10:30] en uno menor más adelante, vamos a ver un sistema de reglas en el cual vamos a romper esta regla. Y justamente va a ser para optimizar muchísimo los rats. Pero de momento, lo que estamos hablando del mapa de tapa uno, esta basta. Entonces ahí siquiera apunten, o sea, no sé siquiera apuntarla, no? O se entiende perfectamente dudas hasta acá. 
+
+Speaker 2 (00:10:53):
+No, no, 
+
+Speaker 1 (00:10:57):
+Todo. Perfecto. Pues bien, ahora vamos a [00:11:00] simplificar cosas bien locas. Entonces fíjense, voy, creo que encontró de una manera más fácil de decirlo. Bueno, vi entonces, o sea, ya con todo este rollo, cuál va a ser elre ideal para que nosotros analicemos un mapa? Pues fíjense que vamos a ir siempre del mayor al menor y vamos a hacerlo en la medida en la cual va a depender del activo para eso. Yo creo que no se los había platicado antes, pero basta con verla grati. Entonces vamos a hablar, por ejemplo, de un mercado tradicional o sea tradicional [00:11:30] de un mercado crypto como quieran. Entonces, por ejemplo, se me ocurre que vamos a analizar en crypto, no sé este éter contra téter, no que era una de de las tareas. Y entonces, por ejemplo, yo veo acá y mi primer tarea sería ver cuánta historia hay en el mapa. 
+
+Speaker 1 (00:11:45):
+Okey, osea, cuánta historia en el gráfico? Entonces yo debiese ser capaz, fíjense de lo que les voy a decir de el primer frente donde deba atrasar el mapa de manera ideal. Es aquel en el que prácticamente toda la información histórica que pa en la pantalla, [00:12:00] ok, por lo que, por ejemplo, si yo me voy aquí hace a un mes, es ahora sí que yo podría empezar desde aquí. De hecho, no, esto es una manera bastante verlo hacerla, pero es más innecesario porque desde semana ya prácticamente estoy cubriendo todo. Si que si este sería como que un perfecto fray inicial para comenzar el mapa. Pero por ejemplo, habemos de otro activo v, un mercado este de forex en el cual vamos a ver el oro contra el dólar. Vale, entonces yo tengo el oro contra el dólar aquí en una semana. Me cabe toda la información del gráfico, 
+
+Speaker 1 (00:12:30):
+[00:12:30] No? Pues es claro que no, verdad? Entonces me voy a subir al siguiente frame. Entonces, en el siguiente frame, por ejemplo, aquí está la información aquí. Yo ya lo veo ideal en un mes. Ya ven, lo podría ser incluso en un año, pero yo creo que ahí ya ya también me estaría yendo a, ay, ay. Me fui a seis meses. No, no quiero seis meses, quiero un año en un año. De hecho podría hacerlo. Es ahí. Pero desde un mes, no sé si se alcanza a ver que ya como que la información ya es casi casi una pantalla. Sí que sí. 
+
+Speaker 3 (00:12:59):
+Sí, 
+
+Speaker 1 (00:13:00):
+[00:13:00] Aquí estamos con un mes. De hecho aquí yo lo podría hacer desde un año, o sea de una manera ideal. Y entonces fíjense para que es más, se les dueña enseñar así haciéndolo desde una pantalla, sea, vamos a checar porque porque antes de que yo atrase nada, vamos a hacer lo siguiente nosotros. El primer paso es que vamos a detectar el frente donde que pa casi toda la información en uno o dos pantallas, puedes allá, si son más de eso, vete a un frente mayor. Y entonces nosotros vamos a atrasar desde ese primer frame sin importarnos, donde sea todo nuestro mapa del precio, no pa, [00:13:30] como sea, sea todo lo que tengamos, listo hecho. Una vez que tengamos nuestro mapa, mapa del precio ya terminado en ese frame, vamos a hacer a continuación cómo hubiera pasado esto. 15 había retrocedido en el tiempo. Este que qué? 
+
+Speaker 1 (00:13:44):
+Lo que siga a partir de ahora, pues de que ubiquemos, cuál es el último pivote de ese frame va que va. Entonces vamos a hacerlo aquí con el oro. Les parece? Entonces, vamos a hacerlo incluso en uno de años. O sea, para que ahorita vean lo que voy. Entonces, por ejemplo, aquí está [00:14:00] el, aquí está el mapa de años. Entonces vamos a ver dónde está aquí el mapa del precio. Pues precio viene por acá viene aquí, frena, movimiento, va subiendo, movimiento, pan, pan y pan. Y fíjense que les dije que una vez que terminamos el mapa, tenemos que detectar cuál es el último pivote. Vale? Y fíjense una vez que tengo detectado dónde este es último pivote, yo voy a bajar de frame. Y desde ese último pivote, [00:14:30] voy a trazar el mapa del fray menor hecho. Entonces, por ejemplo, yo aquí empiezo en 10, vale, perdone años. Entonces, en años, cuántos pivotes ven ahorita en ese memento en el mapa 
+
+Speaker 4 (00:14:44):
+Uno 
+
+Speaker 1 (00:14:46):
+Solo x, no? O sea que es el origen, o sea que tendría que ser de acá, correcto. Por lo tanto, cuando yo baje a meses desde donde tendría que empezar mi mapa, que es el origen, pues desde ahí, porque no tengo otro [00:15:00] pivote, o sea que está, no me aporta suficiente información para que acorte mi mapa. Por lo tanto, como este es el origen desde ahí mismo, voy a tener que analizar en un frame mensual. Entonces yo ya me voy a un mes y ahora sí, desde un mes, yo tendría que terminar mi mapa. Vamos a terminarlo. No es más, o sea, ahorita no lo voy a hacer todo para que no nos tardemos para que ahorita lo hagamos en otro activo. Pero entonces vamos ahora sí que yo de detecto todo mi mapa. Pues sí, vamos a hacerlo. Por qué no? A ver, aquí está el primero. 
+
+Speaker 1 (00:15:24):
+Vamos, estamos en unre mensual. Yo casi no trabajo en mensual. Por lo tanto, yo trato de poner [00:15:30] las mismas de semanal, no, pero vamos a poner como si fuera mensuel acá estas van a hacer mis líneas. No nos vamos a cambiarle de color porque el amarillo yo lo ocupo para otra cosa. Entonces este lo vamos a poner de un color rosa bueno, como bermellón. Okey. Entonces pa, pa, aquí tengo que rompió un che. Tengo aquí una estructura de retrocesos. O sea que si es válido aquí tengo un pivote. Vamos a dibujar rápidamente. De hecho, no voy a intentar ser tan estricto. Simplemente voy a atrasar todo para que tengamos el mapa. [00:16:00] No punto más alejado. Punto más alejado. Este igual sería de ese color. Tan seguimos. No, no, no. 
+
+Speaker 1 (00:16:10):
+Cha, cha, cha chacha chacha aquí se frena, pero no o seaa aquí rompió el che. El che está cha chan. Aquí está el che roto. Aquí tengo una estructura. Entonces, nuevamente, aquí tengo otro pivote. Ya tengo un segundo máximo. Entonces, máximo con máximo. Okey, seguimos [00:16:30] eleito ahorito de dibujo, pa. Papá, aquí está el último check porque aquí es donde rompió. Vale, mientras no rompa este no me interesa puesto hacia abajo aquí lo rompe hacia abajo. Por lo tanto, el último check queda aquí. Eventualmente rompe ese check. Por lo tanto, sé que aquí tengo una línea de tendencia aquí. Pongo otro pivote, se muy tantito. Bigote uno el anterior, junto con este, quedamos que cuando tengo el pivot, la misma [00:17:00] altura, tengo que ponerlo en el más bajo o en el último. Este es el más bajo. Sea que ni lo dudo, ni lo dudo. Si hubiera estado la misma altura o más abajo, lo hubiera puesto desde aquí. Pero no, ese es el más bajo aquí se liga. Vale, seguimos chan. Cha chan sigue subiendo, subiendo, subiendo, subiendo, subiendo, subiendo, pa, pam, pam, pam aquí rompe un che. Y aquí tengo otro pivote. Okey. Pues pivote. Ahora yo voy [00:17:30] a unir el último con el anterior. O sea que UBI, donde está mi último tite en máximos. 
+
+Speaker 1 (00:17:40):
+Okey, pa con su último check, pa, pa, pa, rompe el check. Aquí tengo otra línea de tendencia mínimo con mínimo o voy al último check. Cuál check al último bigote? Perdone bigote y me equivoqué [00:18:00] de herramienta. Perdón, agarro el rayo. Okey, cha, cha cha desde aquí. Vamos a ver si queda esto. Tengo un strike dos strikes tres strike, pero como es inclinada, de hecho, no sé por qué no las estoy marcando sólidas porque se me fue el avión. Discúlpenme, es mi error porque las inclinadas van desde el origen. Así cuatro strikes necesitan para eliminarse, 
+
+Speaker 5 (00:18:29):
+Pero 
+
+Speaker 1 (00:18:30):
+[00:18:30] Cuatro. Entonces, vamos a contar uno, dos, tres. Y justamente está peleando ahí. Okey, si esto logra atravesarse, la voy a eliminar, pero todavía es válida hecho. Seguimos. Entonces sube sub, sube, pam, pam. Y es hasta acá donde apenas rompe como apenas está rompiendo aquí donde está mi che acá. Vale. Por lo tanto, aquí está mi check de meses, [00:19:00] pero ya ahorita no tengo que hacer nada más. Okey. Entonces aquí vamos a ver ahora. Sí, yo tengo esta línea de acá. Fíjense que curioso que aquí estuvo cerrando, pero vamos a ver esta línea. Se tiene que dejar ahí o es memento de eliminarla para esto que vamos a hacer? Yo voy a ver realmente si fueron reacciones. Recuerden que estos son zonas, reacciones o cruzamientos, vale, aquí aquí chacha ustedes como lo tomarían, como que reaccionó o el [00:19:30] precio se frenó para esto. Vean donde realmente frena la vela y vean que aquí aquí, en lugar de ser rechazado, exactamente logra cerrar. Y de hecho por un memento es rechazada por debajo. Ya vieron, por lo tanto, fines prácticos. Vamos a poner como que es uno dos. Esta sí me parece una reacción, pero como no es el origen de un pivote, yo no voy a borrar los strikes. O sea que va uno, dos y acaba atravesando tres. Esta ya no nos sirve. Vale, hasta acá. Bien, 
+
+Speaker 5 (00:19:58):
+Sí, 
+
+Speaker 1 (00:19:59):
+Si no, tal vez [00:20:00] me escucha. Perfecto. Entonces ch equense acá ya tenemos todo el mapa de meses. Okey, hay líneas que incluso en el futuro podríamos elimin no. Por ejemplo, este está muy cañón que nos vuelva a servir. Esta quien sabe, pero yo creo que también no nos va a servir, etcétera. No, pero de momento vamos a dejar todas. Entonces, y igual acá se me fue una que ya tuvimos que haber eliminado. A ver esta de aquí de al ladito. Tengo uno, dos. Entonces también esta [00:20:30] se tiene que limpiar. Tengo alguna otra con strikes? Uno, nada más. Esto tengo uno. Nada más. Es que hemos platicado esta. Fíjense desde dónde se cuentan los strikes porque ya vieron lo que hice aquí. Esta se trazó hasta este punto. Vale, porque aquí es donde existió este mínimo y se traza sin importarme lo que hay en el inter. Ya vieron que aquí atraviesa el precio, pero yo no estoy contando esto como un strike, no porque no existía esta línea para este entonces, sino que yo estoy uniendo mínimo [00:21:00] con mínimo. Y a partir de ese punto es que yo cuento los strikes. Sí, que si. 
+
+Speaker 1 (00:21:09):
+Y tres, porque se originó en segundo pivote, no se originó para este punto, no existía, existió hasta acá. Por eso es tan importante que el rayo lo pongamos donde se origina y donde se crea, o sea, donde se pone para que justamente yo en un futuro, veo que se cruza la línea. Y yo cuando elige el rayo, tengo que saber ahora este me aporta la información bien rápido, a ver cuál fue el primer [00:21:30] punto que el primer pivote que lo está formando este, cuál es el segundo este inclusive si después subiera un nuevo nuevo pivote, a mi me gusta mover este segundo punto donde está ese último pivote para yo en automático, saber que desde donde elige un rayo desde ahí, cuando los strikes es una herramienta que se me ayuda. Bueno, que se más hace fácil para trabajarlo. Si se entendió eso más o menos. 
+
+Speaker 2 (00:21:53):
+Sí, sí. 
+
+Speaker 1 (00:21:56):
+Bien. Pero 
+
+Speaker 2 (00:21:57):
+En ese último, [00:22:00] el último pivot de abajo, ese sería línea, este sólida. No, 
+
+Speaker 1 (00:22:08):
+Esto de aquí, no, porque apenas hay un pivote aquí que está formando esta línea. 
+
+Speaker 2 (00:22:14):
+Ajá. No, no, el de donde estamos hablando del rayo justo el de abajo que ya ves que tiene un retoque. Este de aquí que 
+
+Speaker 1 (00:22:25):
+Ese es aquí. 
+
+Speaker 2 (00:22:27):
+Ajá. Algo 
+
+Speaker 1 (00:22:28):
+El cual, 
+
+Speaker 2 (00:22:29):
+Sí, [00:22:30] ese es donde es donde estamos hablando ahí del rayo. Recuerda que 
+
+Speaker 1 (00:22:35):
+Sí, aquí se origina, pero no, no se valida porque recuerda que no son reacciones, son pivotes. Ah, que tiene que generar un siguiente pivote en la zona para que valide, o sea así así el precio más adelante viene cuando estaba haciendo de papá y acá papá y a capar y me origina un impulso. Esto me haría un pivote. Y ahora sí, este pivote ya este ya estaría validando. Todos tienen laco solo 
+
+Speaker 2 (00:22:59):
+Yo nada. Bueno, [00:23:00] yo, yo sí tengo, pero no a mí se me está trabajando 
+
+Speaker 1 (00:23:03):
+También. Bastante 
+
+Speaker 2 (00:23:04):
+También. Pero el mío, bueno, mi caso es porque yo estoy con datos de celular, pero no sé, no también se está trabando eso. Ah, okey, 
+
+Speaker 1 (00:23:16):
+Trabajando. Okey. Porque según yo estoy transmitiendo a todo rebién ay, saben qué fue mi error? Perdón, a lo mejor me voy en un segundito, es que estoy conectado atrás. Tengo aquí dos redes [00:23:30] probando, probando, probando, probando. Me escucho. Escucha 
+
+Speaker 6 (00:23:46):
+Ahí que escuchamos. Sí, vamos. 
+
+Speaker 1 (00:23:48):
+Ay, ay. Ya es que, saben, fue mi error. Estaba conectado a el m orden de allá abajo. Sí. Entonces este, por eso una rayita ahorita ya debe estar súper más fluido. Ahí está mejor. 
+
+Speaker 6 (00:24:00):
+[00:24:00] Ah, la verdad? Sí, se mucho. Sí. Ahora se ve perfecto. 
+
+Speaker 1 (00:24:06):
+Regañen me avíen me perdón. Perdón, perdón. Lo bueno es que está grabando, eh, ose de todas maneras, pero bueno, ya mucho mejor. Ya ve la calidad mejor y todo. 
+
+Speaker 6 (00:24:16):
+Sí, sí, perfecto. 
+
+Speaker 1 (00:24:18):
+Entonces, ya claro de todo lo de los pivotes, verdad? O sea que solo el pivote es el que valida una línea. Pues bien, si, si, si. Este es mi mapa completo en meses, entonces oye, vi, pero yo no quiero trabajar en meses. [00:24:30] Yo no quiero trabajar incluso en semanas. Yo creo trabajar en cuatro horas. Entonces yo quiero trabajar en cuatro horas. Yo debiese tener a mi mapa preparado, incluso perdón, no incluso sino hasta cuatro horas para poder gatilla. Okey. Entonces, a partir de este punto, desde dónde tengo que trazar el mapa para friends menores. Entonces, como dije, vamos a irnos al último pivote en el último pivote en años pospuesta de aquí, verdad? Por eso tuve que trazar todo mi mapa en semana en meses. O sea, el mismo sistema me dijo no, ese no te sirve porque tienes toda mucha información. [00:25:00] Vale, entonces ya, o sea, muy más bien, muy poca información ya. Unas que veo un último pivote, no? Pues ahora sí, ya tengo una información mucho más completa, no? Por ejemplo, yo ya sé que si el precio eventualmente rompe esta línea, potencialmente podríamos llegar a la zona de, vamos a bajar tanto todo esto. Pues podríamos llegar a la zona de los no por así decirlo. Si esto es rechazado, potencialmente tenemos camino hasta la zona de en un frente de meses. Pero ahora vamos a bajar de frame. Cuál es mi último pivote? Este de aquí? Sí, que sí. 
+
+Speaker 1 (00:25:30):
+[00:25:30] Entonces, fíjense yo, una vez que bajo de frame, desde este punto es más, vamos a encerrarlo con algo para que lo veamos. Desde este punto es donde yo voy a atrasar mi mapa ahora en semanas, okey? O sea, no tengo que irme desde el inicio del tiempo, atrasar todo el mapa de semanas. Porque si hacemos eso, no vamos a poder ni trabajar. O sea, porque vamos a tener charro de líneas, no? Y eso se vuelve un cauce. Entonces no, simplemente lo que voy a hacer es que el siguiente frame, voy a detectar el último pte y voy a bajar [00:26:00] de frame. Entonces ahora sí, a partir de que estoy acá, de hecho, déjenme por qué no se pone todo esto en todos los frames? No lo sé, pero a ver de pura entrar, vamos a manejar los más importantes que se van a ver. Porque si no voy a tener que cambiar todo a ver aquí, ya que tengo estos seleccionados o todo en derecho, visibilidad es en todos los intervalos porque ese es el del fray mayor. 
+
+Speaker 1 (00:26:23):
+Bien, cuando yo bajo hace, si estamos en semanas ahora sí, cuál es el último pivote? Este de aquí tan [00:26:30] tan entonces fíes de que para semanas me basta con que yo trace el mapa del último pivote al punto actual. Estamos de acuerdo. Pero para esto, vamos a empezar con las reglas, las primeras reglas, el trabajo de multi frames ya la platicamos. O sea que más que reglas, como una guía de que vamos a trabajar en las líneas de tendencia en el frame donde fueron trazados o en uno inmediatamente menor, vale? O sea que estos son líneas de meses. Por lo tanto, los podría trabajar tanto en meses como en semanas. Hecho. [00:27:00] Segunda regla, los strikes solamente van a contar en el frente donde fueron trazados, okey? O sea que aquí yo no puedo agarrar. Y uno, dos, tres, cuatro, no porque soy en un frente semanal para que yo cuentes, strikes tiene que estar strikes en un frame mensual. 
+
+Speaker 1 (00:27:18):
+Por lo tanto, de hoy en adelante, cuando tu veas una línea de tendencia, sin importar donde estás, si ves que un precio atraviesa una línea de tendencia, te fijas del color de esa línea y te vas a ese frame [00:27:30] para ver si ese cruzamiento vale por strike o simplemente estás reaccionando a la zona. Okey. Entonces ahora sí, a partir de este punto, los strike solamente se cuentan en el frame donde se trazó la línea, sea ahorita, ya te olvidas de strike. Porque si estaba ahí, es porque tú ya te fuiste meses y decidiste que no hay razón todavía para eliminarlo hecho. Entonces, ya que está ahí, nos vamos a semanas desde el último frame, vamos a trazar nuestro mapa haciendo exactamente el mismo ejercicio. Siempre que nosotros tengamos [00:28:00] una línea de fray mayor, van a siempre prevalecer las de los re mayores. Esto porque también va a ser las líneas. 
+
+Speaker 1 (00:28:07):
+Van a mutar mucho. Algunas de ellas, no todas, pero algunas de ellas van a mutar. O sea, van a subir en la jerarquía de los frames porque porque por lo general los cambios de estructura sobre todo ya cuando lo trabaja, lo trabajemos de tiempo real. Primero se van a ver en menores. Estamos de acuerdo, no? O sea, las cajas se van a romper primero en 15 minutos que en una hora que en cuatro horas que en un día. Entonces que pasa que primero vamos a tener trazadas [00:28:30] estas líneas en un frente y eventualmente, conforme las estructuras se validan en free mayores, algunas de estas líneas ya no solamente serán validas en una hora, sino que también subirán de escala. Por lo tanto, siempre si tu tienes que decidir entre, oye, si aquí mismo también me toca una línea de un frente menor, siempre vas a dejar la línea, pero del free mayor, okey? 
+
+Speaker 1 (00:28:48):
+O sea que en este caso aquí empieza el pivote y ya tengo una línea de un free mayor. Por lo tanto, en automático, este es una zona de meses, vale? Y a partir de aquí, empezamos con el ejercicio. Entonces, por ejemplo, sube, baja, sube pana. Aquí tengo y empezamos [00:29:00] igual con los pivotes. No voy a hacer un poquito más rápido. Disculpe, si de repente no soy muy preciso, pero lo que quiere es que se entienda la dinámica del ejercicio. Entonces pivote después pa, pa, aquí tengo un check roto. Y aquí tengo otro pivote. Y fíjense como aquí yo tengo un segundo pivote, aunque el primero tengo una línea de un free mensual, también es, pasa a ser el primer pivote de mi frente semanal, por lo que de manera en automático yo ya tendría al segundo pivote que se genera [00:29:30] un segundo punto donde crear una línea de tendencia. 
+
+Speaker 1 (00:29:33):
+Por lo tanto, aquí me toquería hacer esto y esto en semanas. Sí que sí. Esta línea no le importa al mensual, pero si al semanal hecho, tú seguimos, pa, papá sube aquí, rompe el che aquí tengo estructura que crenn aquí tengo una gran falla porque miren aquí, baja, baja, baja, baja, pero no alcanza prender realmente. O sea, tengo nada más. Una gran falla todo esto. O sea que aquí esto no va validar [00:30:00] la línea. O sea, porque miren aquí, sube, baja, sub b, baja, sube, baja, sube aquí. Yo sé que se rompe el check, pero a pesar de que se rompe el che desde acá, no ve una estructura válida. O sea, porque aquí es el máximo máximo de la misma altura. Baja, baja, baja, baja. Aquí este todo se frena. La misma altura es ruido. Bueno, si, soy muy, muy, muy estricto, esta mecha frena esta caja. 
+
+Speaker 1 (00:30:26):
+O sea que sería pam pam baja. Ah, no, [00:30:30] miren, aquí está. Olvídalo. No tengo que ser tan estricto. Bueno, si tienes que ser estricto, pero mira, hay que está el rango y este rango de la roja, freno la caja. O sea que aquí sí, tengo un check. Entonces aquí yo tengo un pívot. Ahora mi pregunta, qué creen que sea mejor tras otra zona? O esto reaccionó el pivote anterior? Reacciona la anterior reaccion. Entonces que hago, ajusto la línea para que tenga el mayor, eh, número de toques, vale. O sea, en ptes no en mechas en pivot bottes. Y si mite termina acá, [00:31:00] yo ajusto para que tome estos dos pivotes. Y esta línea se valida. Okey, otra vez, aquí estaba miche roto, rompe, che, sube, baja, sub baja, sube. Por lo tanto, aquí yo tengo ya las condiciones para decir que tengo un pivote que se pegó en otro lado pivote. 
+
+Speaker 1 (00:31:20):
+Después yo voy a unir mínimo, o sea pivote de mínimo con pivote de mínimo. Tengo una siguiente línea y continúo ahora sí, a partir de este punto, porque aquí estaba el segundo. [00:31:30] Yo empiezo a contar los strikes de esta línea porque aquí veo que se atraviesa. Entonces, como se atraviesa, que por cierto aquí nos yo gatillo, se atraviesa, tengo, todavía no vemos de gatillos. O sea que, perdón, ignoren eso del gatillo. Entonces tengo un strike dos strikes tres strikes cuatro strikes. Esta línea ya no nos sirve. No se eliminan los pivotes, eso siguen estando, pero se elimina la línea ahí otra vez. Sube, baja, sub baja, sube, baja, continuamos, sube, frena. [00:32:00] Aquí esta frena rompe. Y aquí es donde tenemos que ver si tenemos las condiciones para llamarle un impulso porque miren aquí, pa, pero primero no rompe el che, sino te a frena, la caja vuelve a subirla, rompe. Y sólo tengo una falla. Ya vieron que no hay una estructura de impulso. 
+
+Speaker 1 (00:32:21):
+O sea, lo que quiero que vean con esto es el movimiento aprovechando para los ejemplos, no miren, aquí va el movimiento baja. Esto sube antes de frenar, vuelve a subir. Por lo tanto, yo [00:32:30] aquí tengo un check, se rompe el check y el precio baja, pero miren, solo baja, baja, baja, baja. Y no me genera una estructura de impulso, sino que eventualmente retrocede todo y vuelve a romper por donde estaba. Entonces, qué hago aquí? Esto fue una falla. Y entonces lo único que hago es que el che lo recorro de acá para acá, por lo que para mí es como si este movimiento hubiera hecho realmente. Pues algo a partirte de ahora, algo de hecho esto lo quitaría así. O sea, así lo pasaría a ver pa, pam, [00:33:00] pam, check. Vale, sigo sube, sube, sigue subiendo. Hasta este memento. Aquí va el check de semanas. 
+
+Speaker 1 (00:33:09):
+Vale, aquí en este punto, vale, cha cha chan sube, sube, sube acá, alcanzó a subir más alto. No se quedó la misma altura. Aquí está el check roto. Sí, aquí está el check roto. Vale. Pues se rompe el check. Tengo una estructura de impulso. Si aquí está el check, yo tengo que ir a donde sería el final del impulso. Y [00:33:30] como el movimiento va dé, déjame, me voy con el de movimiento que ese de lado, el movimiento va sube. Todo lo que está entre estos inter es ruido. Miren aquí, no alcanzó a romper. De hecho, esto es lo que yo les decía que puede pasar con bitcoin ahorita se acudan lo que platicamos de las cajas, que cuanto más aleja de la caja, la caja suele fusionar como una zona de soporto de resistencia bastante bueno, miren lo que hizo aquí. Mire en cuánto tiempo pasó hasta cuántas semanas allá acá. 
+
+Speaker 1 (00:33:56):
+Y justo el precio fue esta zona, pero no logra romperlo otra vez. [00:34:00] Se dispara precio vue a intentar regresar. No logra romperlo y se va. Aquí es donde está el punto más lejano. Por lo tanto, entre estos dos, el más lejano, cual es este? Es aquí que el movimiento realmente queda para nosotros aquí y eventualmente rompe el cheque. Entonces, como rompe el check, yo tengo que ir al punto más alejado que se esté de aquí. Y a partir de aquí, hago mi ejercicio como lo hemos hecho hasta ahora baja sub b, baja, sub b, baja sub b baja aquí se frena, rompe el check. Y tengo una estructura de impulso después. [00:34:30] Sí, de pura entrada aquí teníamos un pivote, no? Entonces aquí va mi pivote semanas. Tengo un máximo anterior, eh? En semanas. Sí, sí, lo tengo. Fíjense acá está mi línea de tendencia desde acá. 
+
+Speaker 1 (00:34:47):
+Ok, ahí apri otro botón aquí. Pero cuál es el último pivote? Es este o este? Este de aquí? No, porque este fue el que confirmó esta línea de tendencia. [00:35:00] Pues aquí nada más para asegurarme, voy a agarrar el punto más alejado. Ese es el punto más alejado. O sea, el primero que tocó. Entonces ahora lo que voy a hacer es que voy a unir este punto más alejado. O sea el más alto, perdón. Y lo voy a unir a mi siguiente pivote aquí sin importarme lo que se cruze en el inter vale? O sea que yo no voy a agarrar y voy a decir uno, dos, tres, cuatro strikes. No, los strikes empiezan a contar desde aquí. Adelante. [00:35:30] Okey, 
+
+Speaker 6 (00:35:32):
+Eh pregunta, vi 
+
+Speaker 1 (00:35:34):
+Ahí. Dígame, Diego. 
+
+Speaker 6 (00:35:35):
+No, no, no sería interpretación válida decir que el pivot, el segundo pivote que ahora estás marcando con el que una isla la estaría reaccionando a la anterior. 
+
+Speaker 1 (00:35:47):
+Sí, pero pero 
+
+Speaker 1 (00:35:50):
+A ver, primero que nada, eh, reacciona la anterior. Pero este aquí no había un anterior todavía a este la misma. Yo tengo que cerci me ahorita que lo veo. Si este fue el punto más alto, porque [00:36:00] si no me parece que incluso no, no, no, no estamos mal. Fíjate que este no es un che. Este está mal. Perdón, perdón, es que este me pareció haberlo visto más alto, pero no, no está más alto. Entonces elimina todo esto porque mira aquí, el precio llegó. De hecho aquí lo podemos ver cuando tú pones el mouse sobre una vela aquí arriba, te va a decir los valores. Entonces vamos a pedir a ver cuál es el jai aquí. El ja, lo tengo en y aquí está en, por lo tanto, el punto más alto [00:36:30] es este. Vale. Entonces realmente aquí nos rompe el che hasta acá abajo. Pero entonces el fin del movimiento no es, este es este de aquí, verdad? Chica chi. 
+
+Speaker 6 (00:36:43):
+Sí, por el más alto. De todas maneras, si hubiese sido un poquito más alto, el otro con con el mechazo que viste ahí de de rechazo y que después sabes que rompe para abajo, no podría interpretarse como una falla también 
+
+Speaker 1 (00:36:57):
+En estere no? O sea, si el este mechazo [00:37:00] así como lo habíamos platicado, hubiera sido más alto. La estructura te hubiera llevado a que check es hasta acá. Y entonces el pivote, a pesar de que pareciera que reaccionó en la zona, sí, iba a reaccionar en la zona. Pero cuando lo bajamos de frain, pero en este mapa, no en este mapa, el el pivote se hubiera creado hasta que hasta que cumple las condiciones. Vale, aquí sí, vas a tener razón, pero vas a ver que es más a una reacción de un fray mayo, eh, anterior que de hecho, ya cuando lo vimos ahorita, bien, bien, bien, bien, sé que rompa acá el check y en este mapa, no lo podría ver [00:37:30] como una reacción del pivote porque este pivote no existía en este mapa cuando si estábamos trabajando en tiempo real, este pivote, tenlo por seguro, lo hubieras tenido en días y hubieras trabajado sin problema alguno cuando llegó el pivote de días. Pero en este frame, lo que nos interesa preparar el mapa para el futuro, osea, apenas estuviéramos trabajando. No pudiste haber trabajado en esto. O sea, si no estaba creado, porque porque es hasta este punto hasta este este de aquí aquí estaba el pivote hasta que rompe esto de aquí donde nosotros podíamos haber dicho que existía este pivote [00:38:00] porque la estructura no la había validado, chica chi, 
+
+Speaker 1 (00:38:06):
+O sea, pero pero, o sea, vamos a dejar bien, claro esto. O sea, no puedes haber trabajado en esta reacción en este frame, o sea en este en este frame semanal, no pudiese haber trabajado en esta reacción porque en este frame no tenías las condiciones para decir que aquí había un pivote porque a pesar de que llegó esta zona, había respetado perfectamente el check es más según netamente la estructura que más adelante vamos a ver los los indicadores. Pero si no hubieras [00:38:30] visto indicadores, sino netamente la estructura, el hecho de que el precio no hubiera logrado romper la caja y después hubiera subido, incluso pudo haber sido MXN $1 para suponer que el precio iba a continuar en la dirección original del movimiento en este frame y yo bajaba de frente. O sea que, por ejemplo, yo me fuera por acá ahí, si miren, es más, no hay duda alguna. 
+
+Speaker 1 (00:38:51):
+Vamos a checar desde aquí cuando yo bajo a días estaba aquí, díganme si aquí tenías pivote o no. O sea aquí, sino [00:39:00] no hay como que mucha falla va, el precio sube baja, sube, baja, sube, baja, va subiendo, subiendo, subiendo, sube, sub b, sub sube. De hecho, el precio está que, qué crees que tampoco en días lo hubieras trabajado? O sea en etapa uno, porque la estructura no se rompe sino hasta que aquí está el pivote. De hecho, este mismo pivote de días no hizo nada. O sea que más viene esto, se hubiera trabajado en impresión en un fre menor cuatro horas. 
+
+Speaker 1 (00:39:30):
+[00:39:30] O sea que para ese memento, esto lo hubieras tenido aquí. Sí, mira, la estructura te llevaba a sube baja pa, pa, pa, pa. De hecho, este primero sube y luego lo rompe. Aquí estaba tu che y aquí rompe pa, pa, pa. Okey. Entonces esto te hubiera llevado a un pivote aquí y de hecho a un pivote acá, okey, y a otros más. De hecho, ya tenido un mapa mucho más completo por hubieras trabajado por aquí, hubieras trabajado por acá sin problema [00:40:00] alguno. Y eventualmente cuando el precio llegara, la zona aquí hubiera reaccionado perfectamente para el pivote de cuatro horas. Mmm. Me escuchan bien o está trabajando? Sí, 
+
+Speaker 6 (00:40:13):
+No te escucho, eh? El vídeo se trata un poquito ahora, pero escucharte te escuchamos bien por por lo menos yo, 
+
+Speaker 1 (00:40:21):
+Qué? Caray. Bueno, entonces manera está grabando para que lo veamos en en super nice todo esto. A lo mejor es por toda la información que estoy abriendo. No sé, pero, o sea, sí, sí. Lo que espero es que se entienda bien [00:40:30] de que, o sea, no, no te preocupes de cómo se ven los mapas porque de hecho, en algún memento conforme tú tenías tu mapa, él te iba a dar las horas. Sí, que las indicaciones para que lo opera es justo en el frame ideal bapa sea entonces hablando de este frame no tenías tú todavía ninguna estructura que te llevara a operar esta esta línea enre menores. Sí, ahí. Sí. Ya vimos que cuatro horas hubiera llegado por acá. Memento de entrar corto sin problema alguno. Si. Vale, acá es otro cantar. Aún así no [00:41:00] se preocupen porque esto hasta ahorita que estamos platicando es etapa uno. 
+
+Speaker 1 (00:41:03):
+Y acuerdo, platicamos de tapa dos, vamos a ver que tenemos montón más de estructuras que nos van a permitir establecer zonas de trabajo si se acuerda no. Bueno, los que tap dos. Entonces acá no tenemos nada. Entonces, simplemente aquí está mi che, voy a quitarme tantito de la repetición para que vemos todo el mapa como estaba. Entonces, aquí es donde rompe el check. Por lo tanto, si aquí rompe el check, ya quedamos que este es mi punto de origen. Entonces, más bien, aquí es donde yo había localizado mal hace rato aquí porque no estaba aquí. El mapa [00:41:30] era aquí. Sin embargo, qué bueno que pasó para que les enseñara que pasaba cuando se atraviesa el precio. Así, el precio era indicado que teníamos que atrasarlo sin importaros que se cruzaba. Tú tenías que haberlo trazado así como lo habíamos puesto, recuerdan? O sea, punto más alto, y hasta acá sin importarte las que se hubieran cruzado aquí el caso. 
+
+Speaker 1 (00:41:48):
+Pues más bien te lleva a que se cruza aquí. Vale, aquí está tu línea. Ahora seguimos bajando. Esto es un che. Esta no es una línea, eh? Esto es nada más. Era un cheque. Entonces rompe el che hasta acá. De hecho, aquí el precio, [00:42:00] una vez que tú haces tu tu, tu chequeo, de dónde termin el impulso? Porque a ver, terminó el che rompiendo por acá hasta acá es donde te interesa. Entonces tú tienes que ir al origen. Pero fíjense, este es el tip que yo les decía cuando tú ya vas a ver un movimiento en contra tu tienes que hacerlo desde el origen, pero brint luego luego romp donde rompe la caja sa. Vamos a dibujar la caja para que se entienda la última caja. Iba de acá hasta acá. Estamos de acuerdo ahí. Sí o no? 
+
+Speaker 7 (00:42:30):
+[00:42:30] Sí, sí. 
+
+Speaker 1 (00:42:32):
+Entonces, si está la caja ahí, tratemos de hacer el movimiento de caber. Yo sé que este es el punto de origen. Entonces ahora sí que dónde estaba el mínimo? Hubiera quedado por acá máximo y acá, o sea solamente por ubicar el último che, o sea que el último che hubiera quedado por ahí. Okey? Porque porque tengo mucho movimiento sin una estructura en contra, vale? Porque si yo me voy en contra, voy a querer dibujar más pivotes acá que también. Fíjate. No estaría incorrecto. Se los voy a enseñar. [00:43:00] Vamos a poner que yo no hubiera tomado la caja. Vale, por eso les digo que siempre y cuando cumpla las reglas a raja, tabla de una u otra manera te va ajustar bien el mapa. Eso es lo cool. Eso es lo cool. Entonces, otra vez, olvidemos que platicamos de la caja aquí terminó mi impulso. Y por qué digo que terminó porque rompe el check y hasta este punto, ya sé que cumplió las condiciones de las cajas. Entonces quedamos que para ver ahora dónde estaba mi último che que tendría que hacer yo, pues justamente irme al punto de origen, no [00:43:30] punto de origen. Entonces, cuál es el movimiento del precio a partir de ahí? Ah, pues vamos a ver que el precio pa, pa, pa, pa baja esto alcanza retroceder. Si. Entonces vamos por acá baja pam baja, pam, retrocede. Esto quedó ligeramente más abajo. Vamos a ver cómo dice el precio low 100 low. 
+
+Speaker 1 (00:43:57):
+Y aquí, cuál es punto novea? [00:44:00] El punto más bajo fue este, esto es ruido. Entonces más bien es vino y rompió en contra. Si yo lo veo desde aquí, papá, papá, yo podría agarrar y decir precio, empieza por acá. Tengo estructura e inclusive podría atrasar pivotes desde aquí también. Solamente que lo ideal sería mejor trabajar estos en días. Pero fíjense que voy a ignorar todo, sino simplemente Dick me dijo sabes que, ya que yo tengo un pivote porque aquí rompe [00:44:30] el che aquí está roto, miren, romp el che. Y tengo una estructura. Yo tengo que irme al punto más. Ahora sí, de origen, porque aquí termina el impulso. Si estamos de acuerdo ahí, no, disculpen que me regrese tanto esto, pero esta parte es para que lo tengan bien claro. Sabes que a partir de aquí, voy a hacer mi ejercicio para mí, la manera rápida de brincando todo esto es directamente irme a la caja osea, simplemente sabes que la caja aquí terminó. 
+
+Speaker 1 (00:44:52):
+Y entonces yo desde aquí, veo a ver si aquí rompió la caja. Tengo donde está mi último che. Pues el último checo va estar en la parte de atrás de la caja. Tan tal que rompe la caja, [00:45:00] no, la roto aquí la rompió. Entonces, a partir de aquí, yo buscaría otro pivot. Eso a mi me simplifica el tiempo. Pero eso digamos que ya con práctica, pero vamos a hacerlo completo sin brincamos nada sin atajos. Entonces, a ver, big me dijo y vamos a trazar incluso esas líneas. Si no salen. Vick me dijo que en cuanto rompa el check y tengo una estructura de impulso, yo puedo trazar el final del pivote. Entonces yo tengo una estructura de impulso. Pues claramente sí, no. Entonces, dónde empieza el pivote aquí, aquí, aquí, aquí empieza mi pivote. Vale, aquí. Entonces, como empieza exactamente ahí, [00:45:30] yo voy a empezar a hacer mi estructura de impulsos aquí. 
+
+Speaker 1 (00:45:32):
+Quedamos que este es el mínimo, no, ese es el mínimo. De hecho, todo eso es una falla papa donde está mi che aquí arriba, rompe el check. Si. Pero fíjate aquí, yo tengo una estructura ose. Vamos a ver otra vez rápidamente el precio. Porque creo que si les hablo así, los puedo perder. No? Entonces mejor vamos a ver precio, pam, que ya con práctica, espero que lo vean también, así como yo. Ah, de que uno llena más el precio precio. Este incluso el check no quedó más abajo porque este no lo alcanzó romper aquí queda el che. Entonces [00:46:00] el precio eventualmente rompe y como rompe yo tengo que hacer otra vez la guía a ver aquí empieza mi precio. Entonces aquí sube, prea, sube pan, prea, sube, prea, pa. Y fíjense lo que va a pasar acá. Sea todo, lo voy a atrasar hasta acá. Vale, todos los movimientos. Estos son todos los movimientos que tengo en ese impulso. Vale. Una vez que yo termino de trazar todo esto, yo puedo trazar todos los pivotes que se me den con base en ese frame, [00:46:30] si no las cajas y que creen va a ser lo mismo. Van a ver que me acaba dando más menos las mismas zonas. Entonces aquí si aquí acaba el pivote, aquí acaba el impulso. Usted están de acuerdo que aquí yo pongo un pivote. 
+
+Speaker 2 (00:46:43):
+Mmm. Pues sí, 
+
+Speaker 1 (00:46:46):
+Por qué? Porque 
+
+Speaker 2 (00:46:48):
+Mm-hmm 
+
+Speaker 1 (00:46:49):
+Hasta acá. O sea, por qué lo voy a poner? Fíjense cómo, o sea, porque aquí está mi che. Entonces todo este ruido queda dentro del check. O sea que esto, no, esto no me genera el impulso porque no me ha roto [00:47:00] el check. Entonces el check para que se entienda de usted, esta última caja está aquí. Hay no otra, la caja. Fíjense las mismas reglas, lo que hemos platicado ahorita. No vamos a poner nada nuevo. Las mismas reglas. Aquí está la caja aquí. Vena. Vale, entonces vale, esto retrocede y parece que más es una estructura de impulso. Pero digamos, me importa 
+
+Speaker 2 (00:47:25):
+Si no, no, porque 
+
+Speaker 1 (00:47:27):
+La está dentro de la otra caja mayor [00:47:30] efectivamente. Entonces, nada de que ver otra vez, pa, papa esta, si quedamos en que esta quedó en y esta fue más baja, incluso el low, o sea que este está dentro de la caja, voy a quitar eso tantito para que no nos haga ruido dentro de la ca. Sea que no rompe la si hubiera sido ligeramente menor aquí hubiera quedado mi che, pero como es menor, sigue siendo ruido. Entonces, hasta qué punto me importa [00:48:00] hasta donde rompe aca atrás? No. Ahora sí, ya que rompe atrás, yo voy a ir al que sería el punto más bajo de mi impulso anterior. Cuál es el impulso más alto, eh? Vas bajo este de aquí? No, chico. Sí, 
+
+Speaker 2 (00:48:14):
+Sí. 
+
+Speaker 1 (00:48:16):
+Y a partir de ahí, podría trazar todo otra vez, todo mima, pa, aquí está mi punto más bajo. Voy quitar. Bueno, el ya hacemos que aquí surge pa, pa, pa. Y entonces fíjete sube, baja, sube. Esto llega hasta acá, pero justamente se queda en la zona de la caja. [00:48:30] Entonces esto me basta para que aquí atrase un aquí tras un pivote. 
+
+Speaker 2 (00:48:36):
+No, 
+
+Speaker 1 (00:48:37):
+No, porque se quede exactamente en la zona de la caja anterior. Ahora yo estoy hablando, esta de que sube, baja y sube. Viene retest, sea más bien la caja. Pa, pa, pa, pa, pa. Eso más bien, aquí está mi che, verdad? Del anterior? O sea de todo este movimiento, porque es como si ahora este precio nuevo, pues vamos a poner otra línea. Esta es posi, sube baja, sube. Ese es el máximo [00:49:00] por romper. Ese es el máximo donde lo rompe el punto más alejado. Vuelve a hacer este y queda así. Estamos acuerdo. 
+
+Speaker 1 (00:49:08):
+Entonces el check vuelve a quedar así. Esta es una situación en la que, como vente, pone aplicar toda las reglas a rajatabla. Afortunadamente, esto no es muy común. O sea que no se me espanten, pero aún así vean que cuando se pone complejo, basta con que tú vayas a las reglas. A ver, big me dijo que cuando esto me voy al origen y hago todo mi ejercicio de nuevo, vale, [00:49:30] lo peor que puede pasar cuando hagan esto así, si son muy estrictos, es que tal vez terminan poniendo líneas de friends menores. Por lo tanto, de repente vas a tener, vas acabar siendo más cuidadoso. O sea, porque acabas teniendo líneas que, por ejemplo, se podrían trabajar mejor en días. Pero al melas en semanas, vas a tener que esperar el gatillo a que se de semana o en día en lugar de bajar a cuatro horas, por lo cual no es malo, incluso acaba siendo sin querer más conservador. 
+
+Speaker 1 (00:49:53):
+O sea que está bien siempre y cuando aplique las reglas a raja tabla, vale. Porque a fin de cuentas, es la estructura la que te manda. [00:50:00] Vale, entonces listo, ya quedo por acá, pa, pa, pa, listo aquí. Ya sé que se rompe el check eventualmente. Y como se rompe el check, yo vuelvo a hacer el ejercicio. Sea aquí, se rompe el check. Quiere decir que este se fue el final de un impulso. Vale, aquí está mi check. Sé que lo va a romper. Y como ya tengo mi mapa del precio trazado mis movimientos, sé que cumple las condiciones desde este punto para una estructura del precio. Así que haciéndolo. Así que pasa con este punto, lo validamos o no? 
+
+Speaker 2 (00:50:29):
+Sí, porque ya [00:50:30] sería otro pivote. 
+
+Speaker 1 (00:50:32):
+Exacto. Ahora sí, lo ponemos acá, lo validamos. Pero te claro esto, lo estamos haciendo así para prepararnos a trabajar en el mapa. Pero en tiempo real, tú no hubieras trabajado esta línea en este frame. Lo hubieras acabado trabajando en un frente de cuatro horas. O sea esto, digamos que después ya se refleja el cambio y ya queda sentado para ese mapa. O sea, pero eso de que se refleja apenas no quiere decir que no haya estado trabajando desde antes. Va que va. Lo que más bien quiere decir es que para este punto, esta línea que [00:51:00] a lo mejor antes podías trabajar en cuatro horas y en una hora desde que el precio ahora rompe el check y me genera este impulso. Ahora pasa a hacer mucho más importante por lo que ahora te está diciendo que en el futuro, cuando el precio vuelve a reaccionar acá, tendrías que prestar la atención. Pero en semanas y días, porque acaba de subir de jerarquía, se entiende esto? 
+
+Speaker 2 (00:51:25):
+Sí. Como que conforme avanza, van, lo va validando, no? O sea, como 
+
+Speaker 1 (00:51:30):
+[00:51:30] Las líneas, sí, porque hay muchas líneas que no importan. O sea que no importan en friends mayores. Y de hecho la gran mayoría no alcanzan a escalar, pero justo algunas de ellas que acaban siendo el extremo de friends mayores, tú no lo sabes todavía porque apenas está desarrollando el precio. Entonces, conforme se está desarrollando primero, son pivotes en friends, por ejemplo, de una hora, pero luego las estructuras se siguen validando, suben de frame y a lo mejor en un primer momento, si era de una hora y el precio, en lugar de validar la estructura, hubiera regresado y te hubiera dado entrada en una hora o en 15 minutos hubiera estado [00:52:00] bien. Pero conforme la estructura se va reflejando más allá, más importante que la de una hora, vaca va escalando el escalafón de le importa. Ahora sí, de los frames. Y por ejemplo, para este punto era de cuatro horas, por lo que si aquí rebotaba y el precio volvía a subir y yo podía, estarle trabajando en cuatro y una hora sin mayor complicación. 
+
+Speaker 1 (00:52:17):
+Pero desde que el precio ahora valida una posición, una estructura más compleja, o sea más importante, ya es importante detectarla como tal. Y entonces ya no la voy a estar operado en 15 minutos y en una hora que de hacerlo en [00:52:30] estas zonas migrando unas revolcadas bien sabrosas en las últimas semanas, okey, por qué? Porque desde que ya me valida como una estructura más importante, ahora mi filtro sube en lugar de trabajar ahora en 15 minutos como el menor frente que podía. Arlo no es cierto, aquí estaba en cuatro horas, no como una hora, sería el menor friend donde lo podía trabajar ahora, el menor donde lo podía trabajar, cuál sería 
+
+Speaker 2 (00:52:54):
+Desde días 
+
+Speaker 1 (00:52:57):
+De días efectivamente? Porque ahora, como ya subió [00:53:00] una jerarquía de semanas, lo ideal es que yo trabaje esta línea en días y en cuatro horas, lo que va a evitar que yo traté más en que yo entre en tantas que son falsas. Porque porque lo que va a pasar, no sé si lo ha notado, es que el precio cuando llega a una zona muy importante, cha ya, o sea, digamos una zona, empieza a tener ruido, osea, no tiene, a veces tenemos algo que se le conoce como un final climático. O sea que el precio justamente llega a una parte de la zona y que hermoso, no ojalá todos fueran finales climáticos. Así que usted de aquí no, como [00:53:30] está de acá, ose que llega y toca la sonita y rebota. Hermoso, no qué mágico. Pero casi no pasa así, sobre todo en zonas donde se van a peleas, o sea, donde se va a dar intento de cambio de tuta, o sea, es una resistencia, pero la gente lo intenta superar. 
+
+Speaker 1 (00:53:45):
+La ruptura rara vez es limpia. O sea que digas, hay que hermoso la paso como si nada, sino que casi siempre se da un conflicto, un reo justamente de las zonas. Y entonces, si tú no tienes este filtro de las zonas, tu estás entrando en un montón que te dan en la torre, la estadística, [00:54:00] no, porque dices oye, a quién? 15 minutos ya atravesó la línea? Oye, pero no continua, sino que se regresó y la volvió, volvió a atravesar y continuo. Afortunadamente tenemos un primer regla que dice que tanta strikes la elimin no, pero mientras tanto, pudiste haber evitado falsas entradas incluso con esos strikes. Si hubieras dicho, oye, pero es que esta zona pertenece semanas o seaa para que entiendan el por qué perjudica esto así chequen, les voy a enseñar esto. Bien, bien curioso para esto, vamos a baja subir un frente de meses. Vale. Y tenemos esta línea de tendencia. Yo en [00:54:30] estos frames como lo menos platicado era de que más o menos la zona de influencia es así. Vale? O sea, este es más o menos la zona de influencia. Estamos de acuerdo? No? Okey, este lo voy a poner que se diga en todos los trenes. Vale, ahora cense está chiquita y no hay mayor complicación para esto. Lo voy a hacer un poquito más para atrás. Cense aquí. Vale. Pero qué pasa cuando bajo de fra cheque lo que pasa con la zona? Esa no es, eh, no se espante. 
+
+Speaker 1 (00:55:00):
+[00:55:00] Ahora, cómo se ve la zona? 
+
+Speaker 2 (00:55:03):
+Sí, sabe más grande. Entonces, 
+
+Speaker 1 (00:55:06):
+Qué pasa cuando bajo a días y lo ajusto para ver el mapa como tendría que verlo en esa zona? 
+
+Speaker 2 (00:55:12):
+Sí, no. Y es enorme. 
+
+Speaker 1 (00:55:14):
+Y entonces, si yo estoy, digo así, sin prestarle atención a esa zona tan importante. Ah, y hasta me estoy muy atrás, es más, esperen, me tantito. Porque si no vamos a estar tardando para el ejemplo, voy a darle tantito en reproducción [00:55:30] a esta zona. Esta última zona es cuando yo bajo cuatro horas, pues la zona ya es algo inmenso, no? Y para memento bajo 
+
+Speaker 2 (00:55:45):
+De movimientos, 
+
+Speaker 1 (00:55:47):
+Exactamente. Entonces entiende por qué tenemos este filtro de las zonas. O sea, porque si no pensamos de que no pasa nada, pero no, no, no. Lo que pasa es que está chiquito, la zona de influencia en meses es pequeña, pero esta zona va ampliándose [00:56:00] conforme estamos en otro lado. Si tú tratas de trabajar justamente en la zona pensando que eso representa toda, ahora sí que el promedio de toda la zona. Pues realmente estás trabajando en una línea fantasma. Sí, que sí, porque es toda una zona de influencia. No solamente es la línea que oye esta línea de antes si la rompen 15 minutos a o a, ya estamos. Y no es así. Vale, pues por eso es importante lo del filtro de de los de de este show. Entonces, bueno, ya regresando a esto, pa, pa, el precio [00:56:30] viene para acá. Entonces ya se que rompe che, valida, pa, pa, pa, que está el último che otra vez sube. Sé que va validar. Por lo tanto, aquí yo tengo otro pivote. 
+
+Speaker 1 (00:56:42):
+Este pivote no tiene que estar validado. Y lo voy a unir junto con el anterior, sea yo, voy a agarrar el último mínimo y el último mínimo pégate ahí. Vale, esta caja sólo era para el ejemplo [00:57:00] y como yo les decía iba a acabar haciendo lo mismo porque chequee si acaso sonamos la validación de este porque yo les había dicho que si yo borraba la o sea mi caja para acá cuando empezara era de esto. Entonces yo sé que pa, pa, pa, y aquí estaba el último mínimo y yo sé que iba a romper la caja. Entonces, dónde si yo me había tomado la, como les dije, la el atajo de vello directamente de la caja, dónde hubieran puesto usted pivote? Pues ahí mismo, ahí mismo. Sí, claro va que va. Pero prefiero que lo hagan de la manera que lo acabamos de hacer, porque prefiero que no tengan [00:57:30] estas dudas. 
+
+Speaker 1 (00:57:30):
+No, sino te sabes que trabajando aquí va terminando mis estructuras aquí está válido para cuando volvió a trabajar esto aquí. Tú tenías una zona bien clara de trabajo. O sea, no había nada que dudar pa, papá. Entonces aquí no había que unir ya máximo con máximo porque ya estabas unido. Pues nada más ahorita. Debería que detectar. Este es el último pivote. Sube, bajas, sube. Aquí está mi che. A ver, pa, pa, pa rompe el che. Aquí está. Aquí hay un pivote. Vale, por lo que inclusive yo podría agarrar esta línea y ajustarlo [00:58:00] a que pega este tercero porque aquí tendría uno, dos, tres pivotes que ajustan perfecto en la línea. Vuelvo a repetir. Tenemos que saber que esto representa una zona. Pero por qué es importante esto? Porque entonces en el oro puedo ir a trabajar desde esta línea. Vale, mm-hmm. Por qué? Porque es el último pivote válido. 
+
+Speaker 1 (00:58:21):
+Okey. Si yo no hubiera tenido aquí, por ejemplo, a ver, sube, sube, sube aquí. Si subió freno y subió aquí, [00:58:30] rompe el che, sube, baja, sube. Ah, no que creen? Ese no es el último pivote, muchachos. Este no es el último. Se abajo. No hay uno más arriba así porque esto va así, pa, pa, esto sube, sube, sub sub sube, baja, sube, sube, sub, sube, sube, baja, sube. Aquí tengo un che. Entonces el precio viene, viene, viene, viene, rompe, viene pam. Esto lo rompe pam, pam, aquí [00:59:00] tengo un check roto. Entonces aquí yo tengo pam, pam, pa. O sea que tengo un check y sé que aquí vale esto. Entonces yo aquí tengo otro pivote uno, estos dos pivotes al punto está mm-hmm. Más actual y listo. Ya tengo mi mapa terminado en semanas. Vale, sí. Y entonces, a partir de aquí, si yo quisiera hacerlo de días, lo tengo que hacer de este pivote en adelante. 
+
+Speaker 1 (00:59:28):
+Entonces ya solo basta con que [00:59:30] yo baje a días y desde ahí a ver cómo estoy. Cha chang chan sube, baja, sube. Aquí había un cheque roto. Y aquí tengo una estructura, pam, pam, pam. Entonces aquí tengo un pivote. Okey. Ahora recuerdan que el último pivote de semanas es también técnicamente el primer pivote de días. Okey, yo ya tengo acá estoy de días. Entonces otra vez, tengo aquí mi che rompe mi check. Sé que tengo una estructura porque aquí [01:00:00] hace máximo mínimo, máximo, mínimo máximo. Entonces yo aquí tengo otro pivote que este pertenece a días. Este lo voy a unir con el primer pivote técnico de días, por lo que esto queda así días, pero así pivote, máximo, mínimo, máximo, mínimo. Aquí se rompe este pivote. Y ahora tengo baja su no sube porque esto es parte del ruido. Vean esto, estas dos dentro [01:00:30] de esta vela roja. 
+
+Speaker 1 (01:00:31):
+Esto es ruido. Esto no vale por retroceso que esto va bajando hasta acá hasta acá, hasta acá y retrocediendo ahorita. Yo no tengo ya una estructura de pivote oose esto va así pa pam. Pero todavía no tengo nada. Si esto baja por acá, listo aquí, voy a atrasar otro pivote y voy a unir este con este. Y ahí estaría mi mapa. Pero si esto en lugar de bajar, continúa alza, lo único que voy a hacer es que esto hubiera terminado como una, una falla falla. [01:01:00] Y esto lo único que hago es que recorro el che por acá tan tan entonces hasta ahí tengo mi mapa de días. Vale, entonces, cuál es el último pivote ahorita que tenemos en días? Ese de aquí? No, porque este todavía no se valida. Ya tengo una ruptura de che. Si, si. Está la ruptura de che, pero todavía no tengo un impulso válido. 
+
+Speaker 1 (01:01:19):
+Entonces, desde aquí es mi último pivote, por lo que si ahora yo quisiera trabajar en cuatro horas, voy a bajar a cuatro horas. Y desde aquí voy a atrasar mi mapa de precio. Entonces, otra vez, pa, pa, aquí está [01:01:30] el check roto. La diferencia es que en cuatro horas, mira, pam, pam, pam, pam, pam aquí se rompe el cheque. O sea que aquí en cuatro horas. Sí, tengo una línea de tendencia. Okey que esta línea de tendencia, estas como ven, van a ser las primeras, no las uno a las anteriores porque yo no me van a interesar esos pivotes o yo no voy a unir un pivote de días anterior porque para mí, mi primer pivote que existe es como, imagínense que cuando yo bajo de frame y yo me voy el último pivote es como si ustedes abrían el mapa y lo vieran así, [01:02:00] no hay información hacia atrás, vale, es desde aquí lo tu buscan en hora, ok? 
+
+Speaker 1 (01:02:06):
+O sea que nada que aquí nada, nada así está fácil, no? Pues, cuatro horas. Ok, último che, aquí está roto, pam. Pam, pam, se que también va a ser otra hora. Así que una estructura de impulso sea que aquí ahora sí, tengo este primer pivote de cuatro horas y ya tengo un segundo de cuatro horas. Entonces, claro, okey, cuatro horas. [01:02:30] Este es validado otra vez. Sube, baja, rompe, baja, rompe, check roto. Y entonces aquí ya tengo una estructura de impulso también. O sea que aquí tengo otro pivote pivote, no valido. Luego voy a agarrar máximo con máximo. Ahí está mi línea. Y otra vez, dónde está mi último impulso? Pa? Pa, pa, pa aquí bajo y rompió. [01:03:00] Pero eso fue una falla porque no tengo una estructura de impulso. Sé que simplemente recorro mi che, pam, pam baja, sube esto, frenó la caja. O sea, aquí sigue estando mi che. 
+
+Speaker 1 (01:03:13):
+Esto frena la caja. Después vuelve a romper. O sea que aquí está mi che y ahorita yo no tengo nada más que trazar en cuatro horas. Y aquí está potencialmente donde estaría buscando posiciones ahorita. Yo pues aquí no, claro, porque ya tengo una convergencia. Dónde la puedo ir a trabajar ahora cense [01:03:30] cuando yo tengo dos líneas y una vez unos a la siguiente regla, vale, ya quedamos que los strikes y las líneas solo en en el frente donde se trae el mapa, o sea, por ejemplo, oye, es que yo aquí tengo una, dos, tres, cuatro, esto ya se elimina? No, no, no, no, no, no, porque aquí tengo un montón, de vez que la atraviesan cuatro horas, pero en semanas no. Entonces no me importa los strike solo en el frente donde se traza la línea siguiente donde la voy a atrasar en el free actual o en el menor. Entonces, cuando yo tengo una convergencia [01:04:00] de más de una zona, yo tengo que ver dónde la puedo trabajar. Por ejemplo, imaginen que esta fuera una línea una hora, o sea que fuera azul y no de cuatro horas. Entonces, si yo tengo esta línea de acá, o sea, imaginemos que yo bajo a una hora y esta fuera de este color, o sea que está en vez de blanca, la viéramos que es de una hora. Vale, entonces yo tendría que operar en este frame esta zona? 
+
+Speaker 1 (01:04:27):
+No, no, porque a pesar [01:04:30] de que no tenga dme, digame, 
+
+Speaker 8 (01:04:34):
+Perdón, el el tipo TC que está ahí en día, que no lo alcanz ver bien, porque se ve de trabajo a la imagen imagen, pero no estaría bien in validado por tres strikes 
+
+Speaker 1 (01:04:44):
+En dónde 
+
+Speaker 8 (01:04:47):
+El en día? 
+
+Speaker 1 (01:04:50):
+Sí, no, porque eso te tra uno, dos, tres. Correcto. 
+
+Speaker 1 (01:04:55):
+Y esto se elimina. Bueno, pero ahí lo vamos a dejar tantito. [01:05:00] Okey? Nada más. Por eso también. Yo les pido primero ahorita lo voy a eliminar, pero antes de eso, y por eso, mientras se acostumbran, necesito que dejen ese circulo en los pivotes. Vale, por qué? Justo para que no se les vaya a olvidar que si ahorita eliminó la línea. Y entonces, qué pasa? El precio rompe toda esta estructura. Si la rompe por acá, yo tendría que un nuevo pivote, no aquí arriba, pero si no tiene la línea, no quiero que corra el riesgo de que se les olvide que aquí había un pivote. [01:05:30] Sí, se entende esto, verdad? Por eso es ques los pivotes para que hay un circulo solo. Ah, pero hay un circulo. Entonces, si el precio y si es esto, tú sabes que a pesar de que no hay una línea horizontal, tu tendrías que agarrar y pivote pivote, chico chi. Sí, sí, es que fácil. Entonces ahí se encierra. De todas manera, vamos a hacerlo por si acaso mi circulo. 
+
+Speaker 1 (01:05:58):
+Entonces aquí hay un pivote. Vale, [01:06:00] eso es lo que no quiero. Te olvide. Okey. Entonces ahora, si cuatro horas estábamos midiendo hasta acá y antes de eliminarlo porque sí se elimina, pero vamos a poner que eso estuviera aún ahí, aún ahí la línea. Entonces yo tengo dos líneas. Siempre va a llevar la batuta aquella que tenga el fray mayor, okey? O sea que es que aquí tengo una de cuatro horas. Si tú me dijiste que yo puedo trabajar las líneas de cuatro horas en cuatro y una hora. Sí, sí, sí, pero qué crees en la zona? También hay una de [01:06:30] días. Entonces esa lleva la batuta. Entonces, realmente tú debías ocupar tu filtro de que si en días yo puedo opera la en días y en cuatro horas. Por lo tanto, aquí yo puedo empezar a buscar operaciones en este frame mas no en este hecho. 
+
+Speaker 1 (01:06:47):
+Okey, okey, va, sí, se entendió. Bien, ahora siguiente, porque hay una línea acá que yo no veo aquí. No, verdad? Todo estaba bien. Perfecto. Bien, ahora, [01:07:00] como dijo fabricio, muy acert aquí tengo una, dos, tres. Por lo tanto, se elimina esta de eliminarse. Entonces ahora sí, yo, cuántas líneas tengo involucradas en esta zona púo la de cuatro horas? No. Por lo tanto, dónde podría, dónde podría gatilla ahora? Sí, gracias a que se eliminó. Gracias. Se eliminó ahora. Sí. Yo podría bajar a una hora y gatilla en esta zona de cuatro. Pa va. Okey. Entonces ya, por ejemplo, quedamos [01:07:30] en que nosotros íbamos a determinar las operaciones hasta cuatro horas. Fíjense en qué ratito y eso que, o sea con práctica realmente que lo van a hacer muy rápido, osea, más rápido. Y la otra gran ventaja es que los mapas no se tienen que trazar desde cero todos los días. 
+
+Speaker 1 (01:07:43):
+Yo les voy a recomendar desde hoy que ya para práctica, porque nosotros mismos así lo hacemos, que le tengan miedo más bien que le piaban el miedo a eliminar sus mapas. O sea, nosotros lo hacemos cada vez que empieza el mes, agarramos y apretamos este boton y borrar todos los dibujos, okey, [01:08:00] todos porque es una manera de validar nuevamente que tu mapa está bien trazado. Okey. Entonces, si se te fue algo por ahí, cuando lo vuelves a ver, es mejor, okey, entonces no le tengas miedo aquí. Ah, la ventaja es que durante todo ese mes no vas a tener que hacer, sino actualizar cosas que casi siempre son en friends menores. Entonces no te cres todo este trabajo que hicimos, te lo vas aventar una vez al mes por gráfica y ya. Okey. Entonces, fíjate todo lo que hicimos. Y realmente con esto ya estamos dichos [01:08:30] para trabajar hasta en una hora. Prácticamente no. Y espero que, o sea, ya que lo hicimos juntos, díganme, les pareció muy complejo? 
+
+Speaker 2 (01:08:39):
+No, no 
+
+Speaker 1 (01:08:42):
+Es más como, buen 
+
+Speaker 2 (01:08:43):
+Buen ejercicio, estarlo haciendo 
+
+Speaker 1 (01:08:45):
+Eso. Eso. Y es lo que vamos a necesitar a hacer porque van a educar el ojo. O sea, llega el memento en que ya no tienes que hacer tantos trazos, pero también, o sea, no, no quiero que ahorita tengas una memoria plena para esto. Podemos hacer miles de adaptaciones en trading view. Entonces, [01:09:00] en lugar de estar sufriendo en cómo, cómo, cómo era? Así que, dónde están los pivotes y demás mejor? Hagamos las anotaciones ideales y tan no, por cierto, para esto, yo les recomiendo lo siguiente también hagan plantillas para los círculos para que ustedes traen es más, ustedes pueden poner, si no quieren algo en específico de aquí hay una maravilla que vienen hacer los eméticos estas cositas no. Entonces elijan uno a mí me gusta este, por ejemplo, para los pilotes. Entonces cense donde pongan el pivote ahí ellos que hay un pivote. Ahí queda. [01:09:30] Y así exactamente lo mismo que hubieran hecho como si fuera de días. Entonces, qué cres eso es un pivote de qué frame de días no antes de qué color va turquesa? Lo puse azul. No la tiene. Qué maravilla. Turquesa, qué siga continuación? Pues la visibilidad no, en qué frame se tienen que ver en días en todos los frames anteriores? No en días y hacia abajo hacia arriba, no. Y ya que acabo como, de hecho ya lo tenía, ya vieron 
+
+Speaker 1 (01:09:59):
+Así ya listo [01:10:00] de tal manera que tú no te confundas. Pero tú sabes que cuando, por ejemplo, ya v como pte, tú vas a, o sea, tú tendrías que ver tu mapa, algo así. O sea, cuando tú lo tengas terminado, tú tendrías que ver or sí, que tu mapa, tu gráfico, así como que chan cha chan. Este de hecho está el mínimo aquí mínimo te tenía que ver algo. Así que la verdad, a mi modo de ver, no es nada molesto. No es nada estorboso y encima te de una claridad estupenda, [01:10:30] a pesar de que elimines líneas posteriormente para saber dónde están tus pivotes. No? Bueno, estos pivotes, yo los puse aquí de ejemplo, pero no sé si los teníamos que atrasar. No. Chica chi hechos ptes 11 de semana. Claro. Si más bien, en este frame los que tendrías que acabar viendo eran desde donde empezamos que era aquí, no hasta que eso se tenía que ver en tu frente de de de días así. 
+
+Speaker 1 (01:10:53):
+Ya si el precio rompe este che. Ah, pues ya te tocaría además de las líneas. Pues ya te pones tu emético acá, pam, ya [01:11:00] quedaría aquí otro pivote, pero este todavía no existe. Por lo tanto, no lo demostra a okey. Y entonces así tú mira, cuando tú bajas, subes afren ya no te estorban. No tienes nada que te estorgue ahí. Pero cuando bajas deree listo, ya sabes que aquí pivotes de días y pan también aquí, pivotes, o sea que se siguen viendo los de días, te les puede poner aquí más ya en cuatro horas ahí si cambiaría la cosa no, o sea, tú tenías tu pivote de, es más, si le puedes dejar este dibujito acá si quieres, si se pone aquí, tengo uno aquí tengo otro. [01:11:30] Ah, pero espérenme que este anterior, ah, tiene que estar en un frente de cuatro horas, cuatro horas, cuatro horas, cuatro horas, listo. 
+
+Speaker 1 (01:11:42):
+Hasta se ve bonito, no? O sea, la cosa también es tener un mapa limpio, pero no por limpio. Me refiero que no tengas información que necesitamos. Ah, y por eso, qué bueno que llegamos este punto porque por ahí yo les voy a recomendar algo bastante, bastante importante. Y es de que limos la parte, eh, ahora sí que posterior del mapa. [01:12:00] O sea que no tengamos estas líneas, eh, horizontales, o sea, la cuadrícula porque no, luego no nos permite muy bien la escalada del precio y sin querer nos influenciamos a que tenga que ajustar ahí para eso como la limpiamos, vamos a ir a la parte del gráfico de configuración del gráfico. Y aquí donde dice lienzo, donde dice líneas de cuadrícula ahí las quitamos porque aparece de una manera tradicional, así. Así, cuando abren su mapa, aparece esto, vale. Entonces, para que no se influen nada por el estilo, yo [01:12:30] le recomiendo que mejor las quiten porque aquí lo que va a prevalecer a fin de cuántas son las líneas de la estructura del precio. 
+
+Speaker 1 (01:12:36):
+Vale, entonces ya, por ejemplo, si yo quiero operar ahora una hora que tendría que hacer, pues simplemente voy a bajar de frente. Y desde aquí voy a buscar mis pivotes. De hecho, quiere de cuatro horas. No sé por qué no se ve en una hora. Se tendría que ver ahí, no más yo y salgo mal en visibilidad, pero ahí lo ponen bien, entonces aquí atrasaría todo. Y otra vez, chan chan chan, cha cha chan aquí tengo que se rompió un che pa, pa. Entonces, fíjense que el mapa en una hora se [01:13:00] va a ver algo distinto. El ma en una hora, pam. Luego tengo otra línea por acá, pam, pam frena baja. Aquí había un check, rompe el check, pam, pam, pa, pam. Y primero trampa fue, fue una falla esto, pero después rompe el check falla porque no tengo una estructura. El che queda hasta acá arriba otra [01:13:30] vez, baja, sube otra vez. 
+
+Speaker 1 (01:13:35):
+El che pa queda por acá ahorita. No tendría que hacer nada más en una hora. Si ven por qué, como quedó la estructura del precio, lo voy a atrasar rápido para que vean sí, hecho aquí un primer check aquí. Ah, baja, baja, baja, baja, baja, baja, baja, baja, baja, baja, baja, baja, baja, aquí, frenó. Ah, aquí frena hasta acá. Y acá. [01:14:00] Chan chan chan sube. Si soy muy estricto, yo pude haber hecho que aquí hubo un rompimiento. Entonces, en un primer memento siendo estrictos, yo hubiera trazado dos líneas más. Okey que cuáles son? Serían estar aquí y estar acá. Pero después yo me voy a hacer una pregunta esto de acá que ven esos mechazos ya o seaa en el memento tu que hacerlo. Porque como les dije, mientras no tengo información, yo tengo que ser estricto. Entonces, cuando apenas estaba pasando, yo hubiera dicho sí, esto rompió [01:14:30] el che, pero después el precio continúa la baja. Entonces, ya que tienes después para este punto, yo no sabía otra cosa más que rompió el che y tenía una estructura chiquita, pero la tenía de impulso que yo pasaba una línea ahí. Pero después ya con nueva información ose, digamos, ya que por acá, yo, pues me tuve que haber preguntado. Entonces, si yo les hago la misma pregunta, rompió o reaccionó la caja? 
+
+Speaker 2 (01:14:53):
+Sí, ya viéndolo así reaccionó, claro 
+
+Speaker 8 (01:14:54):
+Reacción. 
+
+Speaker 1 (01:14:56):
+Okey, pero se entiende cómo es la diferencia. O sea, antes de que viéramos esto, [01:15:00] se, si yo apenas está viendo para acá, el precio tiene la ruptura del check y por lo tanto, si tengo sube baja, sube, listo impulso. Y yo trazo mi línea tan tan mm-hmm. 
+
+Speaker 1 (01:15:10):
+Okey. Y las demás, todas las que toque no sea, por ejemplo, yo tuve que haber atrasado aquí esta y esta vale, después el precio en vez de continuar. Ay. Y tercer línea inclinada, digo mapa, perdón, este rayo en lugar tenía que hacerlo el mapo y tracé de canal, perdón. Entonces rompe, pero en lugar de continuar, resulta que baja, rompe pa [01:15:30] pa. Entonces, ya cuando tengo más información, el contexto general cambia. Y entonces, oye, creo que esto no un rompimiento no sino quiere un rechazo a la caja. Entonces, como cambia tu contexto, ajustas tu mapa. Entonces, como no rompió, entonces realmente este no fue el final del movimiento. Así que esto se elimina, no había un pivote solo en las condiciones. Elimina el pivote cuando el contexto así te lo indica. Mientras tanto, tienes que ser estricto ya cuando tienes más información que esto, lo vamos a ver al inicio del periodo dos como lo vamos a [01:16:00] ir trabajando. No se preocupen de momentos han estrictos, o sea, en lo que vemos, ese punto no se espante, no sino que estrictos, estrictos, estrictos para que no haya mayor problema. Vale, entonces esto se elimina pa, papa. Listo. Entonces, dónde se dicho último che aquí se rompe el check. Sí, sí, se rompe el che. Pero ahora mi pregunta, tengo una estructura de impulsos en esta ruptura de che? 
+
+Speaker 2 (01:16:25):
+Mmm. No 
+
+Speaker 1 (01:16:28):
+Se va no al 
+
+Speaker 2 (01:16:29):
+Anterior? No, [01:16:30] no lo ha roto 
+
+Speaker 1 (01:16:31):
+Nada. Y eventualmente el precio pa baja hasta acá. Entonces, donde queda, qué hacemos ante esta ocasión? Haya todo esto se limpia y pasa a hacer como si viéramos que el precio hizo esto. Y esto y todo lo del inter no existió. 
+
+Speaker 2 (01:16:45):
+Claro, 
+
+Speaker 8 (01:16:46):
+Es otro ejemplo, como lo que podría pasar con disco, digamos 
+
+Speaker 1 (01:16:50):
+La gráfica es somero de lo que me parece muy, muy probable. Pero qué crees con todo y que es muy probable que pase si en el memento ocquete que tracemos líneas y por lo [01:17:00] tanto pivote, lo voy a hacer. Claro. Vale, sí, porque si se va, o sea, uno tiene que cooperar lo que ve en la gráfica, no lo que quiere ver. Entonces, si atrasar línea tras las líneas y después es que se regresa a anula el pivote y recompones tu mapa, vale de memento. Entonces aquí queda pa. El último che está por acá arriba, después sube otra vez, pam baja aquí. Como que había roto en contra, igual el check. Pero otra vez, tenemos otra falla. Ya vieron porque [01:17:30] aquí el último cheque estaba por acá. Luego aquí se frena la caja y en el inter. Pues todo esto ruido rompe. Aquí está el último che. 
+
+Speaker 1 (01:17:37):
+Pues ahorita que tenemos que hacer aquí nada. Si acaso yo trazaría del primer pivote que tenemos al segundo porque sería mi mis pivotes de una hora. Y esta sería la última línea de acá en otras nada más, nada que se está validada, validada, nada más. Y eso sería ahorita lo mi mapa de trabajo en cuatro horas, por lo que si yo abro operaciones [01:18:00] acá, yo que tengo que hacer primero, si tengo una posición de rebote potencialmente yo sé que va a llegar a la siguiente línea de tendencia de este, vale? Y si rompe la siguiente, hacia dónde creen que llegue? Pues a esta no, chica, sí, 
+
+Speaker 2 (01:18:18):
+Okey, okey, sí, 
+
+Speaker 1 (01:18:21):
+Ya ya ya van viendo que no es tan complicado. Ya simplemente va de cumplir reglas. Lo del contexto va a pasar, se [01:18:30] va a tener que arreglar, pero incluso te les voy a decir algo. Si nunca le acabas de agarrar la onda del contexto, puedes toda tu vida operar súper estricto y lo vas a hacer bien. Lo único que va a pasar es que en zonas que por el contexto, pu saber, eh, digamos que adecuado y por lo tanto, trabajar en menores. Pues vas a acabar trabajar las en friends mayores o en pocas palabras, vas a acabar teniendo una operación más conservadora y por lo tanto, con menos rat. Pero eso es lo peor que va a pasar. Osea nos dice que oye, como, fui muy estricto ahora ya mi mapa está mal. No, no, no, al contrario, podríamos ir que tu mapa se pasa de bien. 
+
+Speaker 1 (01:19:00):
+[01:19:00] Se pasa de bien por zonas, no, pero es lo puede pasar. Y otra cosa maravillosa que, como ven, no son tan frecuentes. O sea, si son frecuentes, pero no es como, oye de tres o movimientos. Dos son fallas. No, no, no es muy común. O sea de 10 movimientos, tal vez uno, o sea una falla tal vez. Entonces no es como que te azotes porque de repente, oye, no te agarro cuando empecemos a platicar el contexto. No la agarro mucho. Y ya por eso no va a estar bien mi papá, no, no, no te preocupes. Vale. Entonces con esto terminamos ahorita la ejecución de multi [01:19:30] frame de etapa uno y dos tard donde etapa uno, este es el final del del primer periodo. Vámonos. Contara y ustedes se van ahorcar solitos. Vamos a hacer lo más fácil. No les parece. O sea, no, no vamos a ponerlo tan rudo. 
+
+Speaker 1 (01:19:43):
+Entonces la tarea va a ser preparar mapas hasta cuatro horas. Vale, no me interesa que sean perfectos, sino es más, si no lo acaban por el tiempo, lo estoy poniendo porque es fin de semana y fin de periodo. Es como la escuela de que ves vacaciones y te dejan más tarea que nunca. [01:20:00] Así no, no, no. Chistes de que, eh, más que lo hagan perfecto. Me interesa que hagan una buena ejecución de la de las reglas. Vale, ahorita este punto, para mí más importante es reglas, reglas, o sea que las reglas se validen si llegan a tener cualquier duda por mínima que sea con respecto a las estructuras, este es el momento en esta ejecución de la tarea que las apunten para que ya pasemos al siguiente periodo y dejemos todo esto. Bien, respuesto bien, bien, respondido bien, respuesto bien, [01:20:30] respondido. 
+
+Speaker 1 (01:20:34):
+Entonces, vamos, ya saben, vamos a ponerlo fácil porque voy a poner que el frente de origen va a ser semanas. O sea que tiene que hacer tres mapas por por frame. Va a ser el de semanas desde el último pivote de semanas, el de días y desde el último pivote de días, el de cuatro horas y ya. Listo. Vale, entonces ustedes dos, lijan dos pares. Va a ser de crypto los que ustedes me digan, pero ustedes solitos, pa, que hay list bit se paso de lanza nada. Cuál es muchachos? [01:21:00] Qué les parece el primero? Bitcoin 
+
+Speaker 2 (01:21:02):
+Va, sí, sí, 
+
+Speaker 1 (01:21:04):
+Borren todo, eh? 
+
+Speaker 2 (01:21:06):
+Cash 
+
+Speaker 1 (01:21:08):
+Bit, bitcoin cash si quieren, o sea, también pueden hacerlo. Mira bitco me gustaría para que sepa dónde estamos hasta el día de hoy. Ahorita que estamos con que los ctfs y yo amanecí diciendo, y ya estamos en old high que decían bueno, este va a ser hasta cuatro horas. O sea que va a hacer, se lo voy a poder decir para que se entienden la semana, [01:21:30] días y cuatro horas. Okey, listo a pero pero, pero pero quedamos que siempre tenemos que poner el Exchange. Okey. El segundo, cuál les gustaría? Bitcoin cash o quieren otro? 
+
+Speaker 2 (01:21:49):
+No? Sí, está bien, practicamos sí, exacto. Vez b, ch, 
+
+Speaker 1 (01:22:00):
+[01:22:00] B, h o sdt. A ver, déjeme a ver si no está muy complicado, por si acaso. 
+
+Speaker 2 (01:22:15):
+Pues, 
+
+Speaker 1 (01:22:15):
+No, la verdad es que no, eh, bitcoin cash y va a ser igual semanas. Mm-hmm, día y cuatro horas. Y con esto voy a terminar la grabación. No se me vayan de un segundito grabación.
+

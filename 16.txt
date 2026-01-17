@@ -1,0 +1,576 @@
+Speaker 1 (00:00:00):
+Pues bien, hoy es la sesión final del segundo periodo, por lo que hoy vamos a poner en conjunto toda la dinámica de lo que tendríamos que hacer para trabajar con etapa uno. Etapa dos, los rats y los gatillos pregunta de pura casualidad. Vieron, bueno, si alguien vio el de bicon nachi así como para que se lo expliqu, de repente estaría bueno como también para integrarlo como un indicador adicional. Pero bueno, ahorita no se preocupen. Entonces, la vez pasada, pues terminamos de ver los patrones de de [00:00:30] entrada, vale, quedamos que son siete. Recuerden que vamos a llamarle que son patrones de zona y patrones por estructura, porque voy a diferenciar esto porque cuando empecemos a ver lo de ondas de Elliot, vamos a ver que las entradas en Elliot, específicamente en Elliot, no van a tener que contar por fuerza con un gatillo si acaso el gatillo de los que acabamos de platicar que se puede ocupar muy bien para Elliot son los pullbacks, ok, porque justamente se establecen zonas y al rompimiento con [00:01:00] pul back se va. 
+
+Speaker 1 (00:01:00):
+Pero sepan que realmente no es necesario porque con elli directamente desde que se anule una estructura o bueno, pues es como cuando ya tenemos aquí lo de la estructura del impulso, se pasa algo muy similar en Elliot en el preciso memento en que ya se cumplen las restricciones para llamarle de tal o cuál manera a una estructura es donde se gatilla. No se tiene que esperar por fuerza a un patrón. Pero bueno, este patrón, los que acabamos de ver la vez pasada son los que vamos a estar trabajando de manera principal o esas son los más importantes con [00:01:30] los que vamos a gatilla el sistema fortis, por lo que recuerdan que tenemos tres requerimientos. Ahora sí que hiper hipper importantes para la operación que son la zona, el rat y el gatillo. Vale, por lo que platicamos la vez pasada que los gatillos solamente vamos a buscarlos. 
+
+Speaker 1 (00:01:48):
+Cuando el precio llega una zona de interés mientras no esté en la zona de interés a nosotros no nos importa. Vale, entonces quiero poner algunos ejemplos para que vean cuál va a ser la dinámica de lo que vamos ahorita. No estamos, la noto de indicadores, [00:02:00] vale, este, sino que vamos a ver netamente esto, o sea, cheque cense. Y quiero ahorita terminar platicando de los canales que, como yo les comenten en alguna ocasión. Si alguien me dijera, oye, solo puedes elegir un patrón y con cual vas a super operar es lo que yo elegiría los canales porque son los que te ayudan a adelantarte al futuro. Ah, es bien chistoso, pero pues bien, entonces, cuál tiene que ser siempre el orden de nuestra operativa? O sea, digamos que es más, vamos a hacerlo juntos. No sea de volad sis más. Vamos a repas a preparar por [00:02:30] completo este un mapa de de bit. 
+
+Speaker 1 (00:02:32):
+No mejor no, no lo quiero eliminar porque quiero platicarles de canales con esto mismo. Pero bueno, cuáles son los pasos? Paso número uno. Siempre, siempre, siempre va a ser primero localizar en qué frente tenemos que empezar a hacer nuestro mapa para eso. Platicamos que imaginen que yo oye, analiza tal y yo abro este de gráfico y veo que está ahora sí que muy cargado. Entonces veo que hay mucha información. Quedamos que era en ir subiendo de frame hasta que la información completa. Ahora sí, de todo lo que tiene gráfico cupiera en [00:03:00] uno o dos pantallas. Vimos que aquí, por ejemplo, bitcoin específicamente en vainas, basta con que lo trabajemos desde semanas. Vale, en caso de que tuviéramos más historia, por ejemplo, cuando analizamos el oro, si se acuerdan de esa, no, esa tiene mucho más historia, por lo que aquí, si yo empez en semanas, no me basta, no o seaa porque es mucho más la información, por lo que lo idea acá sería subirnos a meses esto porque qué es? 
+
+Speaker 1 (00:03:23):
+Pues, porque justamente, si no vemos la estructura completa, eh, recuerden que el mercado es fractal, qué quiere [00:03:30] decir esto? O sea que es como la teoría del caos, no? O sea, no sé si han visto lo de la teoría del cau. Es bien interesante que te dice que realmente el caos es algo, es un orden hermoso porque todo está formado de sí mismo. No sea cuando tú te vas acercando las hojas, es más así, recuerdan este intro de los Simpsons cuando se acercan Homero y se van acercando su cabeza, su cabeza, su cabeza y en la cabeza se empiezan a ver células y luego se empiezan a ver la los, eh, los átomos y los átomos deve el universo y todo eso. Bueno, lo mismo pasa aquí con el mercado. Entonces, es importante saber que cada fase [00:04:00] del mercado, o sea, cada movimiento, cada impulso a su vez va a estar formado por sub impulsos o sub movimientos, o sea por impulsos o movimientos en frente más pequeños, por lo que es importante que detectemos cuáles, digamos que la dinámica osea, la dirección, pues del principal movimiento en el mercado. 
+
+Speaker 1 (00:04:19):
+Y con base en eso, ver cómo influencia todos nuestros trades en alguna que platicamos que la tendencia es tu amiga. Por lo tanto, o sea, una vez que tú tra tu mapa de tapa uno, [00:04:30] quedamos que el primer paso es ver lo de dos pantallas justamente para ver, por ejemplo, si yo empezaste desde semanas a lo mejor bueno, en semanas aquí coincide, no estamos bien, pero de repente tú podrías empezar en otro fra que digas, oye, estoy bajista alcista, pero si no tomas en cuenta cuál es la tendencia principal de tu estructura, podrías de repente dejar de lado información que es vital para tu mapa? No? Por ejemplo, aquí no ha trazado en este. Estoy en de locura este pa pa, pa cuando tú tra. Ahora sí que tu maita completo 
+
+Speaker 1 (00:05:00):
+[00:05:00] En FR mayores, tú sabes cuáles son las zonas más importantes. Lo que vamos a hacer con esto justamente es evitar en momentos del mercado o más bien, no no evitar operar, sino operar en el barco que nos corresponde. Vale, entonces el primer paso va a ser detectar en quére ideal es donde vamos a trazar el mapa, trazar la etapa uno directamente. Lo haríamos siempre por juza desde fray mayor donde tengamos el pantalla osea, donde tengamos [00:05:30] la información completa hasta el frente donde vamos a gatilla, o sea, si o si, si yo he decido gatilla en cinco minutos, tú debías tener tu mapa. Por ejemplo, en el caso del oro en mes de semanas, días cuatro horas, una hora, 15 minutos y cinco minutos justamente para ver cuáles son los espacios potencialmente de movimiento. Quedamos que para nosotros el precio es como un barco. Entonces, siempre que tenemos una ruptura o un rechazo de una zona, el movimiento potencial para nosotros en este frame va a ser hasta el siguiente hasta la siguiente línea de [00:06:00] tendencia, verdad? 
+
+Speaker 1 (00:06:01):
+Entonces, justamente, hay que comprender que hay momentos en donde el mercado se comprime, o sea, se se actua y no debiese super operar tan libremente en cualquier frame. O sea, por ejemplo, si ahorita estamos testeando aquí, de hecho es el ejemplo perfecto. No fíjense que en un frame de meses, estamos en una resistencia de tapa uno. Vale, entonces que quieres ir esto que yo tendría que estar prestando mayor atención a esta estructura de precio, pero para trabajar, papá, [00:06:30] estoy que corregirlo porque va a ser a de esto ABC, acabó siendo así. Vamos a, eh, eh, por lo que desde aquí podría arrancar este ahora. Ok, entonces, bueno, eso ahorita es deli. Entonces, por ejemplo, yo aquí me bajo y veo que tengo la estructura donde coincide con zonas de días y de semanas, por lo que esta fíjense el espacio que tengo aquí está muy comprimido, vale, sea esta, esta no se espanten. 
+
+Speaker 1 (00:06:56):
+O sea, está muy comprimido si yo trabajase en esta zona, porque tengo justamente [00:07:00] la etapa uno de meses y la etapa uno de semanas, por lo que acá este es una operativa que al menos en semanas o días, puede que no me dé la pauta necesaria. Entonces, por les digo esto para que cuando ustedes deciden, gatilla lo hagan cuando tengamos un movimiento potencial con la amplitud necesaria para que digamos que quede sobrado nuestro target osea, por ejemplo, no es lo mismo que yo pere una entrada en esta zona donde está súper comprimido ose, que realmente el radio queda muy, muy, muy, [00:07:30] muy justo a que yo pere, por ejemplo, el rompimiento de esta línea, donde el movimiento potencial es mucho más amplio. Entonces lo ideal es que tú operes en France menores en la medida en la que el precio esté en estas zonas libres. Okey? Porque si tú lo haces en la zona justamente de conflicto, recordemos que estas líneas representan zonas de influencia, por lo que no va no necesariamente, pues va a respetar precisamente donde están las líneas, sino que al contrario, es como si en ese memento la corriente [00:08:00] aumentase, el ruido aumenta y por lo tanto, si tú operas en FR menores ahí es más peligroso a que si lo haces en aguas más tranquilas, si se entiende esto, 
+
+Speaker 2 (00:08:11):
+Sí, sí, sí, 
+
+Speaker 1 (00:08:12):
+Perfect espacio eso, o sea que tengamos el espacio justamente para que digamos que la estela de los barcos mayores no perjudiquen a nuestras operaciones en FR menores. Por eso es que hay momentos en las que realmente te lo tienes que llevar con más calma. Sin embargo, cuando veamos operativa avanzada, vamos a ver cómo romper estas reglas, [00:08:30] no la cual sabes que a mí me importa poco. Yo, a lo mejor no tengo espacio de acá para acá para trabajar en días o en semanas o en cuatro horas, pero si cumplo ciertos requerimientos, podría buscar operativa en 15 minutos en cinco minutos donde claro que tengo un montón de espacio libre, no solo que tenemos que ser más estrictos porque como estamos en zonas de ruido, se tienen que cumplir unas características de agotamiento o de fortaleza muy específicas. Vale, entonces lo que vamos a hacer para estar trabajando bien cool es de que, ya que trazamos etapa uno, [00:09:00] la etapa dos, como lo habíamos platicado netamente, y esencialmente es por contexto, es por los movimientos. 
+
+Speaker 1 (00:09:07):
+Y recuerden que la etapa dos, a diferencia de la uno, es volátil. O sea verdad, no es volátil, sino es temporal. Vale, osea. Por ejemplo, cualquier cualquier patrón artista que tú ubicas realmente va a ser importante en la medida de que este se encuentre en la última parte del precio. Ok, ose, las últimas estructuras, las que van hacia atrás ya no nos importan. Osea, porque nada vez que cumplen los [00:09:30] objetivos, ya basta. Lo que así debo decirles algo cuando tenemos patrones charas, vamos a ver que algunas veces los patrones se forman con líneas de tapa uno, vale, o sea que de, son de friends mucho más importantes, por lo que de hecho estábamos en sin nombre trabajando, ya va. Correcto, por lo que ahora sí que ahí les va. Si yo tengo unas líneas de etapa uno, pero donde tapa dos que no coinciden con líneas de etapa uno, son muy buenas trabajar y demás. 
+
+Speaker 1 (00:09:57):
+Pero si de repente creo que estos mismos patrones [00:10:00] están haciendo su estructura junto con líneas de etapa uno, sepan que es mucho más probable que se imponga la estructura del precio. O sea, a lo que voy si tú tienes una bandera que no tiene nada que ver con líneas de tappa, uno se puede dar y está cool. Pero si vemos que hay una, un canal, una línea de tendencia, o sea, perdón, una, un patrón artista formado por líneas de tappa uno, esos son los que mucho mayor probablemente van a cumplir su objetivo. Eh? El ejemplo más claro para mí ahorita [00:10:30] en este frame es justamente cuando Dios lo de la cuña, no que teníamos una cuña de este estilo. Esta cuña no estaba formada por etapa dos, sino que estaba formada por mi pivotes de mínimos y máximo que se iban formando con la etapa uno, si lo recuerdan que teníamos unión de máximo con máximo mínimo con mínimo. 
+
+Speaker 1 (00:10:48):
+Y entonces, al hacer esto, nos formaba una un patrón artista. Este patrón lleva muchísimo más peso a que si solo lo hubiéramos visto por etapa dos, ok, entonces, qué pasa tú operas la etapa uno tal [00:11:00] cual. Pero pues aquí hay una estructura de etapa dos que te va a dar mucho la pauta hacia donde se debería mover el precio. Entonces comprendamos algo en la jerarquía. La etapa uno va a ser la que va a llevar siempre la batuta, pero la etapa dos es la que te va a decir la salud del movimiento actual o el como, vamos, vale, entonces, de una manera, digamos que inicial como yo quiero que operan, es de que vamos a estar nosotros trabajando de línea de tendencia a línea de tendencia, o sea, por ejemplo, si yo tengo una ruptura por acá, papá, [00:11:30] tú potencialmente tendrías que apuntar hasta el otro lado de la línea, no, sin embargo, conforme ustedes se familiaricen con la etapa dos y la implementen en su sistema, tú puedes decidir cuando es memento. 
+
+Speaker 1 (00:11:42):
+Fíjense porque aquí va la magia de la etapa dos. Tú puedes decir hacia la dinámicas de la etapa dos, si es memento de retirarte antes de la operación o si es memento incluso de fortificar tu posición, o sea hacerla más grande. De hecho, gracias [00:12:00] a la etapa dos, tú puedes controlar tus stop los de una segunda manera hasta el día de hoy, solo habíamos platicado que para hacer un trailing stop, lo tengo que escribir para que se lo aprendan por ahí. Porque si lo quieren ver, que es un trailing stop, un tra stop, ok, creo que este va con doble tra stop. Ok, ese trailing stop quiere decir que es un stop que te va persiguiendo al precio, pero les debo mencionar algo para que sepan que el trailing stop que nosotros vamos a manejar siempre debe ser por estructuras del precio no [00:12:30] automático por valores. 
+
+Speaker 1 (00:12:31):
+Qué quiere decir esto en los bro? Van a ver que hay una función que se llama trailing stop justamente. Y esta lo que tú haces es que tú defines un porcentaje o un cambio de, por ejemplo, de dólares, o sea de de valor económico respecto al precio actual del precio. Osea, perdón, osea, el valor actual del precio y dónde está tu stop? Osea quiere decir que, por ejemplo, tu pones un trailing stop que tenga un 2%. Entonces quiere decir que, por ejemplo, si todo el momento de tu entrada estaba por acá y tenías un [00:13:00] 1% de stop, no se mueve el trailing stop, pero en cuanto suba hacia el dos, digamos que a partir de ahí, cada vez que suba solito el precio, el stop en automático se va a ir recorriendo para que la distancia jamás supere el percent entre el precio actual y donde está puesto plus. 
+
+Speaker 1 (00:13:18):
+El problema de trabajar con una toposa así es que este, pues no toma en cuenta en absoluto las estructuras del precio, por lo que de repente el precio por su volatilidad podría tener algo de retrocesos y te sacaría antes [00:13:30] de tiempo y realmente sin un argumento claro, más de que de repente retrocedió ese no, entonces nosotros solamente vamos, o sea, nunca vamos a manejar trailing stop automáticos que son los que manejan los brocas, sino lo que vamos a hacer es siempre con una base de estructura. Y a partir de ahora, me gustaría que esta estructura ya no solo sería el checkpoint porque hasta ahorita sol hemos platicado del check. Recuerda, no cada vez que hay un nuevo check, yo puedo recorrer el stop de esa posición por debajo del check. Pero a partir de ahora, nos vamos [00:14:00] a poder apoyar de la etapa dos justamente o para fortalecer la posición, como dijimos, o para controlar el stop. 
+
+Speaker 1 (00:14:06):
+Vamos a poner un ejemplo. Entonces tengamos que justamente están estas líneas de tendencia aquí. Bien, bien bonitas, no. Entonces el precio viene y rompe. Entonces, para cuando rompe dónde está mi stop original? Pues en esta zona, okey, por debajo de la línea, vale que es donde coincidiría el check y la línea de tendencia. Y aquí nuestra entrada fue por este estilo, no? Vale. Pero entonces nosotros quedamos que potencialmente el precio podría llegar [00:14:30] hasta la siguiente línea de tendencia, pero podemos ir controlando la posición con la etapa dos, okey, o sea, si no vas a poder estar activo en la posición, la puedes dejar correr y listo hasta que se te gane o que te bote. Vale? Pero si vas a estar de una manera más activa, prestando atención ose por más activa, no quieres decir que vas a estar pegado a la computadora, sino que a lo mejor sabes que abrió una posición en día. 
+
+Speaker 1 (00:14:52):
+Si la voy a controlar en cuatro horas o la abrí en cuatro horas, y la voy a controlar en cuatro horas que quiere decir esto, que tú cada cuatro horas sería buena idea [00:15:00] que le prestase esa atención a como se comporta el gráfico solo para ver si no tienes una estructura nueva que crear o una vez que tienes una estructura, es más fácil porque directamente le pones alarmas. Y mientras no rompa esa estructura a ti no te interesa lo que haga el precio. Entonces vamos a poner un ejemplo y imaginamos que el precio ya va por acá, pero de repente empieza hacer algo así ahí ubican alguno de los patrones que hemos platicado hasta ahorita 
+
+Speaker 1 (00:15:28):
+Canal, un canal ascendente. [00:15:30] Entonces, por etapa uno, mi potencial de movimiento nos va hasta el siguiente helado tan tan pero conforme yo veo la etapa dos, ahora sí que yo la de detecto y empieza ahora sí que voy rápido a mis apuntes en caso de que no me lo sepa toda de memoria. O sea, no está mal que Logan siempre con apunta eso está de lujo. Vale. Y entonces yo digo, a ver esto es un canal ascendente. Esto es un canal de continuación o de reversión, qué versión de reversión? Entonces tengo que ver cuál es el contexto a ver, bueno, en caso de que revierta, cuál es el [00:16:00] objetivo potencial de este canal para esto? Pues yo diría, ah, bueno, pues voy a atrasar justamente vamos, pan. Y lo voy a proyectar. Por ejemplo, si rompiera en ese memento, no? O sea, si rompiera en este memento aquí, sería la ruptura. 
+
+Speaker 1 (00:16:11):
+Por lo tanto, el precio potencialmente podía llegar hasta los 30. Vale? Si a mí no me interesa sacarla en entrar día, o sea, digamos que sabes, esto es una posición que voy a controlar para holding. Ah, bueno, entonces, como mi stop está hasta acá abajo, si el precio solo viene a corregir por acá y a partir de aquí, podría continuar. Pues, para que me salgo, [00:16:30] no, no me interesa, no? O sea, está súper bien protegido. Mi stop, por así decirlo, no? O por ejemplo, si tú vamos a corregirnos, si el precio no está acá, pero tú fuiste haciendo trailing stop por cada vez que tuvieras un check. Dónde está tu check? Bueno, primer check, queda aquí. Siguiente che, queda acá. Siguiente che queda por acá. Vale. Entonces, por ejemplo, tu sabes de que aquí es buena idea que si lo recorras, bueno, todavía no lo ha roto, no sería pur acá que lo saques porque potencialmente o seaa cheques, aquí es donde tienes que empezar a decidir porque a ver si aquí [00:17:00] el canal rompe y cumples objetivo, te va botar. 
+
+Speaker 1 (00:17:04):
+Vale, entonces tú, qué podrías hacer? Oye, si me botas hasta acá y rompe el canal, entonces tú dirías, y para qué pierdo todo lo que hay desde esta parte del canal hasta el objetivo del canal? No o seaa. Para qué pierdo todo esto? Sino que puedo ir asegurando la posición. Entonces es diferente a lo del holding en el holding tiene, es que darle un poquito más de amplitud para que el precio haga sus estructuras. Por eso que se manejan friends mayores en menores. Digamos que no, yo habría una [00:17:30] posición entre día. Y a mí lo que me interesa es asegurar tanta ganancia como pueda, no? O sea, yo sé que potencialmente mi target va a estar acá, pero yo lo que voy a hacer es que yo habría aquí en mi posición y voy a ver hasta dónde llega, okey, yo sea en un trade más avanzado. 
+
+Speaker 1 (00:17:43):
+O sea, en lugar de irme al uno uno al dos a uno, voy a irla persiguiendo hasta que la estructura misma me bote. Entonces, por ejemplo, hasta este punto, por lo que hemos platicado, tu stop los estaría localizado. Pero en el último check, este todavía no ha roto el máximo. Entonces tu stop los quedaría [00:18:00] por debajo del checkpoint. Pero pues si tú ya estás detectando un patrón que estás ascendente, tu podrías desde ahí actualizar todo stop de otra manera. O sea, si llega por acá, pues lo recorres directamente al check, no, pero digamos que va por acá, ya no está logrando romper. Y tu esto va a romper a la baja. Pues entonces se vale justamente que empieces a controlar el stop los con base a tu etapa dos. Vale, entonces, por ejemplo, aquí en stop los donde lo colocarían ustedes, 
+
+Speaker 3 (00:18:30):
+[00:18:30] Mmm en el último check, no para justamente eso, no, no perder todo. 
+
+Speaker 1 (00:18:39):
+Pero ahora vamos a aplicar lo de la etapa dos. Entonces, lo ideal es si yo sé que el canal de la punta hacia arriba, pues desde que rompa el canal, lo más probable es que el precio continúa la baja, no. Entonces, en lugar de dejarlo en el último check, tu podrías hacer dos cosas directamente decir, sabes que si rompe por acá y ya recorres tu stop, listo, [00:19:00] o sea, porque si rompe por acá, lo más probable es que no solamente se frene ahí, sino por la estadística, te dice que lo más probable que vaya a tocar tu check, por lo cual romp perderías algo más de porcentaje, no? Entonces, directamente si rompe, tienes un argumento de entrada en corto, por así decirlo. Entonces, como te están una entrada en corto? Pues tú lo que haces es a lo mejor puedes o no abrir el corto. 
+
+Speaker 1 (00:19:18):
+Pero lo que si es buena idea es que recorras el top plus en donde estaría justamente una entrada en sentido contrario. Y esto es lo que quiero que vean que es otra metodología un poquito más avanzada, pero muy, muy, muy [00:19:30] beneficios cuando le agarren el hilo para abrir o cerrar o posiciones en las cuales, digamos que yo voy a operar en cuatro horas, entonces yo abro en cuatro horas, cada vez que me dé una operación en largo, pero justo cuando me dé una operación en sentido contrario, es donde yo debiese colocar mis stops de tal manera que ahí ya no soy yo el de que ojalá llega hasta acá o hasta allá, sino directamente el precio es el que te va dando la pauta de dónde entrar y en qué dirección, si me explico. 
+
+Speaker 1 (00:19:56):
+Entonces, digamos que si fuera una operación en holding, pues [00:20:00] yo aquí, a lo mejor me convendría darle más espacio a menos que yo quiera agarrar todo y congelar todo lo que pueda. Porque si yo lo quiero congelar todo lo que pueda, pues directamente pongo el stop aquí porque justo el stop es el que me estaría dando pauta para buscar una entrada ahora in corto, no para acumular. Entonces, no solamente cierro mi posición en ganancia, sino que además podría abrir una posición en sentido contrario y con sus propios targets, sus propios stops, etc, etcétera, no osea, como vemos es de que la etapa dos te va a ayudar a ver realmente cómo va la salud y el y [00:20:30] los momentos en los que si tu quisiese controlar absolutamente todos los movimientos, créanme que no es que yogan todos, pero ose a lo que voy es de que podría ser muy, podrías llevar un una estructura muy controlada en el precio. 
+
+Speaker 1 (00:20:43):
+O sea, vamos a entender este ejemplo, vamos a irnos más pa allá. Entonces, por ejemplo, yo ya tengo este canal, vale, estadísticamente como apunta hacia arriba, sé que rompe hacia abajo, por lo que sabes que yo sé que en una etapa es muy probable que llega hasta acá el precio, pero recuerden que el precio no viaja en línea recta, sino que suele hacer ondas, [00:21:00] por lo que esta es la manera en la cual tú tratas de agarrarte casi hasta arriba de cada onda, luego estás bajada, las aprovechas y te puedes incorporar nuevamente, gracias a la etapa dos. Entonces, por ejemplo, si aquí el precio viene y rompe, pues yo estaría congelando. Y por ejemplo, ya congela y el precio empieza a hacer sus estructuras o lo que sea pa, papa. Y entonces, a su vez, ustedes empezarían a detectar otra estructura ahí. Ahora, el sentido contrario, sí, está pendiendo, no poquito más obvia, [00:21:30] no ahí, ya sabes que ya va llegando, ya llego al objetivo, yo ya me tendría que haber salido aquí. 
+
+Speaker 1 (00:21:35):
+Y ahora resulta que para cuando yo veo el precio, se está formando una nueva estructura, no? Y que crees que este es locura, ahora es de continuación. O sea que aquí yo puedo hacer dos cosas primero, si me salí de la posición, pues yo estaría buscando en toda esta zona de acá, idealmente rebotes justo para reincorporarme a la posición o de una manera más conservadora. Pues me espero que tengamos una ruptura del canal y ahí reincorporo mi posición [00:22:00] es más, vamos a hablar como si estuviéramos manejando solo $1,000. No, yo compro $1,000 por acá, pa, pa, pa, pa, pa, para el memento de lo que sea aquí, esto lo vendo y esta misma cantidad la vuelvo a comprar. Pero cuando me dé nuevamente entrada la posición, o sea, esta es una metodología en la cual, por así decirlo, tú trasladas tu posición, vale? O sea, yo compré los 1000 acá, pero yo voy controlando con la etapa dos para que cuando esta etapa dos me de salida en sentido contrario, yo salgo y ponle que yo solo voy a operar a favor de la tendencia. 
+
+Speaker 1 (00:22:30):
+[00:22:30] Entonces salgo y no hago nada, sino que estoy esperando a que nuevamente, la estructura del precio me dé pauta para una nueva entrada, por lo que pa aquí me espero, me espero, me espero. Y para cuando el precio nuevamente me da entrada por acho por Vicon por entrada de ruptura, lo que tú quieras. O sea que tengas bien clara, tu argumento de entrada reincorporas la posición exactamente como la habías voado. Entonces, en muchos casos, acabas retomando la posición, ah, precios mucho mejores, por lo cual aculas pero cuando no, o sea, vamos a poner un ejemplo, es que sabes que Dick, fíjate [00:23:00] que yo vendí acá, pero me tocó recuperar al mismo precio o incluso más caro. No está mal porque lo que tú haces con esto es de que tú estás el mercado, pero siempre osea, deja del lado, de repente lo económico, o sea, lo monetario, me refiero, sino que tienes siempre a tu favor el argumento del porqué estás en el mercado, okey, aquí hay una máxima que les quiero decir que creo que no es repetido lo suficiente por acá y lo tengo que hacer. 
+
+Speaker 1 (00:23:22):
+Y es lo siguiente, cuando tú no tienes claro qué es lo que debes hacer en el mercado, lo que debes hacer es [00:23:30] nada, okey? O sea, si no tienes una entrada clara, si no tienes una estructura que encaje con tu sistema, no tienes que forzar nada, sino simplemente por mucho que te quemen las manos, debes quedarte quieto hasta que se forme una nueva estructura que claramente te dé un argumento de entrada en la medida en la que ustedes sean estrictos con esto que les acabo de mencionar, van a tener una psicología que les va a llevar a ir creciendo la cuenta directamente. Se lo digo porque en verdad créanme que muchas veces es mucho más [00:24:00] difícil no tomar un trade que realmente entrar en una posición, no porque porque sentimos que si no estamos en el mercado, estamos perdiendo dinero, así como que si tuviéramos un contador y sabes, yo sé que si no abro tantas operaciones como pueda al día, estoy perdiendo plata y la cosa no va así, tu debes estar en el mercado solamente cuando los argumentos sean válidos. 
+
+Speaker 1 (00:24:20):
+E idealmente, justo cuando estos argumentos se asemejen a la forma más perfecta, des argumento, o sea, a lo ideal que hemos comentado, no? Entonces llega el memento en el que tienes [00:24:30] que buscar un balance porque también, sí, eres muy, muy, muy estricto. Sí, yo creo que vas a ganar la mayoría de las posiciones y esto es muy bueno. Lo único que podría pasar de que es tan estricto es de que baje mucho el número de tus operaciones, no por lo que realmente si tu objetivo es ahora sí, hay que pensar que es lo que a mí me interesa como rá, ganar la gran mayoría o ganar tanta plata como se pueda, no? Entonces, justamente es lo que vamos a ir estableciendo con el sistema en el que tengamos un balance porque se acudan con, les platicamos acerca de los estilos de trades que existen, [00:25:00] no, que es el fundamental, este el técnico, o sea, cuando nosotros combinábamos todo, teníamos un éxito mucho más alto, pero las operaciones caían a una tercera parte, prácticamente no. 
+
+Speaker 1 (00:25:11):
+Entonces, si nuestro objetivo era sumar dinero y no ganar la gran mayoría, entonces no estábamos haciendo lo ideal, no, sino que tenemos que buscar un balance en el que vale, perdíamos más operaciones. Pero a cambio de eso, terminábamos con más dinero. Entonces eso es lo que vamos a ir trabajando conforme vayamos viendo la estadística en el trading book. Pero bueno, retomemos esto [00:25:30] de la etapa dos. Entonces la primera, como les dije, fue no, yo ahora sí que si tengo los 1000, el equivalente que ahorita ya tuviera en ganancia, lo vendo y lo recomo cuando el precio nuevamente por etapa dos me da una segunda entrada por cuñas, por lo que tú quieras o la segunda, digamos que tú no te saliste de la posición por cualquier razón, sino que tú estás moldeando. Y tú dices, sabes que el potencial de movimiento en friends mayores, vamos a poner un ejemplo. 
+
+Speaker 1 (00:25:52):
+Sabes que yo estoy operado en semanas y yo sé que rompió una zona por acá y en semanas yo viviendo la fuerza y potencialmente tiene todo el camino para [00:26:00] llegar hasta acá, pero no la voy a controlar en semanas, sino que la voy a gestionar en días, por lo que yo en días voy viviendo en las estructuras. Y cada vez que la estructura me marcque una corrección, yo puedo una de dos o congelo o la otra es de que cada vez que, pues, digamos que yo no congelo, sino que el stop se queda directamente por las estructuras de semanas, pero cada vez que en días me hace una nueva estructura de continuación, yo fortalezco mi posición. O sea, digamos que yo compré $1,000 acá y pa, pam, pam y yo dejé el stop los hasta acá. O sea, yo no hice nada, [00:26:30] vale, yo quedé con el stop fijo, pero resulta que en le interes decía pues, no ver una corrección, pero pues puede que no llegue hasta acá, no sino directamente. 
+
+Speaker 1 (00:26:37):
+Me voy a quedar ahí. Pa, pa, pa viene la corrección y resulta que para cuando hace esta ahora sí que el canal tengo un nuevo rompimiento. Entonces, qué puedo hacer? Mira de por sí, yo estaba en ganancia porque mi entrada va por acá. Entonces, para cuando me vuelve a dar nueva entrada, pues puedo entrar con otra cantidad. Oye, sabes que voy a comprar otros $1,000. Ah, pues los voy a comprar aquí solamente que el stop los al menos de esa posición debe [00:27:00] estar justamente con el argumento de su entrada. O sea que el top los quedaría por acá, si es que solo mueves el de uno de una manera más agresiva que es como a nosotros nos gusta operar, pero esto debe ser personal, es de que, por ejemplo, yo compro una posición. Y para cuando tenga una nueva condición de entrada, volvemos a entrar en la posición, o sea, compramos más, pero recorremos el stop, los de todas las posiciones a donde tocaría ese último stop, los de tal manera que a partir de ese memento, cada vez que se gane, gano por más. O sea, [00:27:30] la posición es más grande, o sea que tengo mayor ganancia, pero si pierdo realmente, yo ya aseguré que mi pérdida estuviera muy, muy controlada. O sea, si acaso perdería de la segunda posición, pero de la primera ya va bien gestionada hasta acabamos bien. 
+
+Speaker 3 (00:27:46):
+Sí. O sea eso último que dijiste, pasar el el stop que tenías antes al nuevo. No le estás abriendo el segundo exactamente. 
+
+Speaker 1 (00:27:54):
+O sea, es como cuando platicamos de la estructura, no de que, oye, fíjate que yo aquí tengo una entrada. Y entonces el stop [00:28:00] va acá para cuando tengo una nueva entrada, tengo la nueva entrada, pero el stop de todo lo recorro la nueva, no, claro, esto mismo lo podemos controlar. Pero acá sabes que mi entrada principal fue acá. Y para cuando me volvió a dar entrada, fue por acá. Pero entonces por la estructura ahora el stop tocaré aquí de todas las posiciones, no? 
+
+Speaker 3 (00:28:17):
+Sí, sí, chica 
+
+Speaker 1 (00:28:19):
+Chi. Y esa es una manera la que puedes ir ampliando en la posición. Ahora, esto es una operativa más adelantada. Vamos, o sea, se los quiero ir platicando, pero ahorita vamos a platicar más de la calificación [00:28:30] del trade o seaa nosotros, así como cuando platicamos de lo que se acuerdan que dijimos que hay una barrita para nosotros, no que este es el mínimo válido. Y este es el ideal en los patrones que 
+
+Speaker 3 (00:28:42):
+Sí, 
+
+Speaker 1 (00:28:43):
+Lo mismo vamos a hacer. Pero con nuestros sets, le vamos a llamar set justamente a una estructura con potencial la entrada. O sea, cada vez que ve una entrada válida, le vamos a llamar un set. Y a este set le vamos a poner una condicional. Es como que vamos a armar un paquete. Es más, imagínense [00:29:00] que para estos momentos o seaa a mí me gusta hacerlo así porque es como un juego mental. No ustedes pasan hacer los analistas en el sha tank. Todos han visto ese programa no sha tank. 
+
+Speaker 3 (00:29:10):
+Sí, sí, sí, sí. 
+
+Speaker 1 (00:29:12):
+En que consiste no en el que ellos son pos. Ahora sí que potenciales inversores y llegan personas a decirle, invierten mi proyecto porque vas a ganar plata, no? O sea. Y entonces tal cual ustedes tienen que hacer la misma calificación, no de que haber tu tu set a haber set de canal ascendente que [00:29:30] me estás ofreciendo. No? Ah, bueno, pues yo simplemente te ofrezco un canal ascendente. Ah, bueno, pues las probabilidades está ese memento. Pues como un nada por el puro canal. Yo diría, pues tienes un 60, 40, no? O sea, es una posibilidad mejor que el, pero podría haber condiciones que mejor en esta calificación, no. Oye, fíjate que además del canal ascendente, tengo una divergencia muy marcada en el volumen. Ah, mira, ya es un 65, no 70, no. Y que además tengo divergencia en el RRC. [00:30:00] Ah, bueno, ya es un 75. 
+
+Speaker 1 (00:30:01):
+Uno 80. Vale, oye que además tengo una superestructura de Elliot no ya acabando. Ah, no. Pues eso ya es un 85 90, no? Sí, sí, me voy entendiendo. O sea, explicando perdón en el de que a pesar de que tengamos entradas válidas, nosotros tenemos que forjar con mediante nuestro trading book que vamos a trabajar. Pero sobre todo, ahora sí que empezar a poner atención justamente que hagamos lo mismo que con los patrones. Pero con los sets, sabes que por qué? Cuando veamos el trading book, esas sesión [00:30:30] les va a gustar mucho. Vamos a estar apuntando, qué tipo de etapa es la que estamos operado? Qué patrón artista, en qué dirección? Si estamos trabajando tendencial o contrat tendencial ahorita eso se los voy a explicar cuando estemos en el trade book. Entonces lo mismo, no vamos a determinar, sabes que para que mi operación mínima sea ha validado. 
+
+Speaker 1 (00:30:47):
+O sea, eh, esto es el mínimo aceptado. Tiene que estar en una zona, tiene que contra el rat. Y tiene que haber un patrón, vale? O sea que yo digo que si llega una posición, el rat me da justamente el uno uno, vale, [00:31:00] tengo un patrón de reversión. Pues esto es lo mínimo, no? O sea, si no tengo nada más, más que eso, sabes qué? Estás en una zona de tendencia y olvídate del canal. Estás en una línea de tendencia. Estoy en una línea de tendencia que no me forma ningún patrón. Tengo un patrón de reversión y justamente tengo otra zona y apenas me da el uno uno. Ah, pues esta justamente este set. Si no tengo nada más más que el rechazo en la línea, el patrón y el rat justo este tipo de sed es el que está allá hasta abajo de lo aceptable en nuestra ranga en nuestro rango de lo ideal. 
+
+Speaker 1 (00:31:29):
+No? [00:31:30] Sí que sí. Okey. Y en la medida en la que tengamos condiciones que sumen datos convergentes, quedamos que una convergencia es cuando dos o más fuentes nos dan el mismo resultado o el mismo camino, vale? Es donde vamos a empezar a acercarnos a lo ideal. El ideal ahora sí que va a ser cuando casi casi todo no ose. Tengas todo lo que entra en tu sistema para un ideal, por ejemplo, un ideal con lo que ustedes van a terminar viendo. Vamos a ver que esa [00:32:00] etapa uno etapa dos Elliot, vale. Entonces, por ejemplo, cuál sería el ideal para mí? O sea de una posición ideal. Ah, bueno, digamos que igual estoy llegando al precio, pero justamente estoy llegando una zona de resistencia de etapa uno y de etapa dos, no? Si que si estas son buenísimas cuando coinciden, de hecho, aunque no estuviera en el ideal, o sea, se estaría aumentando bastante. 
+
+Speaker 1 (00:32:21):
+Entonces, sabes que estoy llegando a la parte superior de un canal ascendente. Y además, esta zona está llegando justo también a una línea de resistencia [00:32:30] de tapa uno. Vale, además de esto, tengo divergencia en el ahora sí que vamos a ir poniendo el eje no de cómo va a quedar esto para esto. Vamos aburrar algunas líneas para que vayan viendo más o menos que es lo que uno va pensando, no así como que a ver, vamos ir poniendo calificaciones. Entonces, fíjate que el precio directamente or sí, que llega una zona de resistencia. Ah, bueno, tiene radio? Sí, tiene este patrón. Sí. Ah, bueno, está aquí en lo mínimo. Oye, pero además [00:33:00] está en una línea de resistencia de tapa dos. Ah, bueno, entonces esto le está aumentando más. Además, tengo una divergencia en el volumen. Oye, mucho mejor. Además, tengo divergencia r. Oye, mucho mejor. 
+
+Speaker 1 (00:33:11):
+Oye, además, cuando veamos elli, tengo, fíjate que una estructura final, etcétera, etcétera, etcétera. Hasta el final. Oye, pues todavía mejor no. Y encima acaba de hacer un rompimiento por estructura de Elliot. O sea, ya casi casi es, aquí está esta posición o esta es brutal, no de o sea, lo que tenemos que empezar a cocinar [00:33:30] son sets que a pesar de que no se ganen todos tú, cuando vuelvas a ver, o sea, imagínate que tú tienes un set así tan bueno y se pierde. Vale, tú debes tener tal confianza en que el set era bueno, que aunque se acabe de perder se inmediatamente en otra moneda o en otro frame se volvieses a dar exactamente la misma estructura. Tú puedas operarlo sin dudar en absoluto. Porque sabes que es un buen set porque fíjense, nosotros, como hemos platicado, vamos a dejar de ver el rendimiento [00:34:00] en que tenemos que ganar o perder una operación. 
+
+Speaker 1 (00:34:02):
+O sea, eso es muy absoluto, no de que o es buen trade, es mal trade. No, no es cierto. O sea, se gana, se pierde, no funciona así porque sabemos que es estadística. Entonces quedamos que nosotros vamos a medir el rendimiento por bloques de 10 operaciones, no por lo que nosotros, lo que tenemos que hacer es operar aquellos que más estadística ganadora nos den para que nos deje de impactar cuando perdamos, porque sepamos que cuando es una perdedora, sea el caso raro, vale. Y por eso es que de a poco [00:34:30] tenemos que acostumbrarnos a no tomar cualquier trade solamente porque sea válido, sino que vamos a ver dónde está mejor nuestra estadística para que tengamos, digamos que una buena frecuencia de entradas, pero que estás suban tanto en la gráfica de lo ideal como sea posible, chica. Sí, 
+
+Speaker 3 (00:34:47):
+Sí, sí. Tener más argumentos para poder hacer algo 
+
+Speaker 1 (00:34:52):
+Exactamente. Entonces lo acabas de decir, entre más argumentos yo tenga para abrir una operación que sean convergentes es [00:35:00] conforme más confiable va a ser una entrada. O sea, porque no es lo mismo. Entrar a una posición que diga es que tengo un rechazo acá acá. Pero qué crees que, por ejemplo, en la etapa dos, no vamos a poner un eje aquí? No, osea, sabes que tengo línea de tendencia, pero resulta que el precio tengo una estructura por acá, no? Y el precio está llegando. Hay una línea de tendencia y el precio va por acá por alguna razón, pa, pa. Y llego por acá hoy es que tengo una patrón, tengo un patrón de reversión [00:35:30] y tengo una línea que es una convergencia de zona de resistencia entre etapa dos y etapa uno, no, vale, está padre. O sea, ahí sí, tienes una resistencia. Y ambas coinciden, por lo cual es una buena resistencia. Pero qué pasa aquí que no suma la posición que tienen que ver con este canal, 
+
+Speaker 4 (00:35:52):
+Proyecciones 
+
+Speaker 1 (00:35:53):
+O poner más más obvio a para que se vea qué tiene canal? 
+
+Speaker 4 (00:36:00):
+[00:36:00] Proyectar la proyectarla al sitio. 
+
+Speaker 1 (00:36:03):
+Ay, no te escuché. Perdón. 
+
+Speaker 4 (00:36:06):
+Es un canal lección innovación. 
+
+Speaker 1 (00:36:08):
+Exacto. La dirección del canal no es un canal descendente, por lo que estadísticamente rompe a alza, no a la baja, por lo que esto sería un contra. O sea, en lugar de sumar a mi sed, esto restaría mi sed. Sabes que, oye, fíjate que estoy llegando y tengo justamente una zona de resistencia. Entonces, otra vez, tenemos como que es válido, digamos que más el patrón de reversión vale, es válido. [00:36:30] Entonces tengo rat pu, y si tengo rat, entonces esta operación está aquí, no? Y ahora vamos a lo mismo. No? Oye, esto suma osea, por ejemplo, tengo divergencia pongámosle que en este caso no tengo divergencia ni en el volumen ni en el r. Y no tengo un conteo de Elliot completo, por ejemplo, no. Entonces esto no suma y tenga un canal que realmente en su resultado apunta en contra de la posición de mi que soy por abrir. No? Entonces, qué pasaría esto? Su ma marido restaría 
+
+Speaker 4 (00:36:59):
+Su resta. [00:37:00] No 
+
+Speaker 1 (00:37:01):
+Restaría no por lo que vale, es una zona interesante, pero si no tengo nada más, absolutamente nada más más que es una resistencia. Y además, es una resistencia cuyo patrón me dice que lo más probable es que rompa la baja en lugar de zumbar en la escala resta en la escala, por lo que a pesar de que sea válido, tu dirías, oye, si apenas tenía el mínimo y encima esto resta es una posición que no debo tomar. Okey? Porque a pesar de que sea válida, la estadística no me favorece muchísimo. O sea, [00:37:30] a partir de ahí tienes un 50, 50 menos que el canal tiene más probabilidad. Digamos que un canal tiene un percent de romper al alza, no. Entonces realmente es más probable que el precio continúe por lo que se agarra. Sería como que un descanso para lo que potencialmente sería después la continuación del precio. 
+
+Speaker 1 (00:37:44):
+O sea que estarías superando contra tendencial en un memento en el que si no tienes nada más, no se justifica un descanso. Sin embargo, esta entrada sí podría ser válida, pero deberías tener otros argumentos. Por ejemplo aquí tu argumento de entrada es de que estás llegando la zona de resistencia y [00:38:00] ya y tu más, tienes un argumento en contra que es más fuerte porque estadísticamente te dice que va a romper al alza ahora que imaginemos que en lugar de tener nada más este ahora sí que el precio llegando ahí digo, bueno, llego y esto resta porque el canal apunta en sentido contrario. Ah, pero qué crees? Estoy llegando con divergencia en contra tanto en volumen como rce. Ah, bueno, ya me lo puso aquí, no otra vez. O sea, ya ya volvió a ser válida en lo mínimo. Pero además, fíjate que tengo subestructuras de agotamiento y a lo mejor yo, cuando bajo de frame, veo que además me está haciendo una cuña aquí. [00:38:30] No, chica chi. 
+
+Speaker 1 (00:38:33):
+Ah, bueno. Entonces eso ya me empieza a sumar más. Vale, no. Y que tengo aparte de un sub conteo de ondas con pauta final, no? Ah, pues entonces ya ya, osea, si llega el punto en el que tenga el requerimiento para tu estadística para que sea válido, hay momentos en los que sí, vas a poder operar, aunque sea contrat tendencial, si le llama contrat tendencial porque aquí te dice que si el precio, por ejemplo viene y está corregían, la tendencia te dice que lo más probable es que continúe. Perdón, [00:39:00] la estadística vale, entonces tú estaría superando en contra de la estadística, pero con suficientes argumentos para pensar si, sí. Sí. La estadística dice que va a continuar. Sin embargo, aquí es necesario si o si un respiro. Y entonces tú puedes cobrar esa posición la liquids estando al tanto de que vas contra tendencial. Por lo tanto, cuando vas contra tendencial, tus rats van a ser menores, okey? 
+
+Speaker 1 (00:39:21):
+Por qué? Porque digamos que es como tú vas con la corriente, no? Y es como un río y la corriente tiene una presión en una dirección. Entonces tú se vale que operes contrat [00:39:30] tendencial. Dicho, sepan que a mí me encanta operar contra tendencial. Se me dan muy bien esas entradas. Vale, este el problema que tienes cuando entras contra tendencial es que los rats van a ser menores, aunque son más rápidos. Eso sí suele ser más más rápidos. Las correcciones, pero son menores porque digamos que la presión, a pesar de que temporalmente baja, sigue existiendo una presión alcista. Si me explicó, en cambio, cuando tú operas tendencial, es como que, vale, tú esperas un agotamiento ose ya cuando vayas en contra [00:40:00] y cuando esperes, los rats suelen ser mayores porque justamente la fuerza de la corriente avienta tu operación a que sea más redituable. Osea. En pocas palabras, yo puedo operar todo esto y sea muy válido y me dé por así que la ganancia, pero eventualmente un rat que me den una entrada contra tendencial va a solider ser más corto que un rateo que me dé si yo, pero mejor a favor de la tendencia. 
+
+Speaker 1 (00:40:22):
+Sí que sí. 
+
+Speaker 5 (00:40:24):
+Sí, sí. 
+
+Speaker 1 (00:40:25):
+Y cuál es mejor ambos? Justamente lo que quiero que empecemos a mi con el back [00:40:30] testing. Vale, entonces, qué es lo que vamos a trabajar? O sea lo que les digo es convergencia, esta va a ser la palabra que en verdad quiero que se vuelva de sus mejores amigas. O sea, así como la divergencia, o sea, cuando dos fuentes de información o más te dicen datos contradictorios. Eso no es bueno. Osea, la divergencia te dice que algo no va bien. La convergencia es la que va afianzar tus argumentos de entrada justamente para que lo haga sin temor alguno, porque así si se pierde o no, ya no va de ti. Porque a partir de de este memento, [00:41:00] lo que nosotros necesitamos es dedicamos a buscar buenos sets, no a ganar la posición. Eso no sabemos. O sea, nadie puede controlar eso. Una vez que abre la posición, el mercado se lo que se le pegue, la gana. 
+
+Speaker 1 (00:41:11):
+Pero estadísticamente, si tú te aferras a tratar de conseguir siempre el mejor ser, la estadística te va a favorecer. Y entonces vas a que no solamente vas a ganar más posiciones de las que pierdas, sino que además, conforme potenciamos los argumentos, los ratios van ir mejorando. Osea, que llega el momento en el que hablamos justamente de lo que puede ser [00:41:30] rentable, no? Si yo tuviera puras posiciones cuyo rat siempre me da el 10 a uno, basta con que yo gane una de 10 para ser rentable, no? O sea una por 10. Pues tengo el 10 percent menos nueve perdidas son una así cabo con el 100 arriba. No es lo ideal, no porque con un solo blo que que ya no te vaya bien. Pues pierdes todo, no? O sea, es un ejemplo a lo que voy. O sea, siempre que nosotros fortalezcamos el rat, nos da mucho chance, ve lo como fichas. 
+
+Speaker 1 (00:41:56):
+De hecho, sepan que bre y yo, en [00:42:00] lugar de fijarnos en cuanto tenemos de de la cuenta o cuánto vamos a arriesgar nosotros o medimos todo como en rats, o sea, recuerden que el rat que tú puedes perder es el uno, no? O sea, es tu medida de riesgo, vale? Pero a partir de ahí cadas que tú ganas más de un rat. Es como si ganaras fichas. Si yo solo gano un rat oa uno a uno, pues gano la ficha en lugar de perderla, no? Pero si gano cinco, me estoy ganando uno, un juego y medio más que puedo abrir, okey, si gano tres, pues estoy ganando tres fichas para tres nuevos trades. Entonces, de [00:42:30] repente deja de importarte cuando pierdes uno, porque bueno, pierdo uno, pero se recuperan lo demás. O sea, en un siguiente buen trade, no solamente recupero lo perdido, sino voy para más. 
+
+Speaker 1 (00:42:39):
+Y también yo les voy a platicar, bueno, les voy a pedir algo que empecemos también nosotros a, no sé cómo decirlo sin que suene a a superación personal, pero es que tenemos que dejar de enfocarnos en las ganancias y las pérdidas, y no tenemos que enfocarnos nada más en hacer las cosas. Bien, por qué? Porque dentro de la parte psicológica del trading, [00:43:00] hay grandes enemigos. Uno de ellos se los he comentado muy constantemente y se los vue a comentar porque es importante que es el fomo y el fo no? O sea, el fear of missing out, o sea, el miedo de quedarse afuera, que es el fomo, es malísimo que es, por ejemplo, ahorita bitcoin va subiendo y todo el mundo quiere abrir largos en el peor memento para abrir largos. No, yo no lo haría. El foto es lo contrario, no? Cuando tú tienes algo que va cayendo, va cayendo, va cayendo. 
+
+Speaker 1 (00:43:23):
+Y son los que hacen las ventas en el punto donde es el peor momento para realizar ventas porque es más bien momento de comprar. [00:43:30] Ok, entonces, cómo se evita el fomo y el fo teniendo una estrategia clara de acción, o sea, cuando tú estableces tus tus tus escenarios y a menos que se cumpla uno u otro, tú te obligues a no hacer nada menos que existe un argumento en tu sistema que te diga que lo hagas. Una vez que tu te blinds contra cualquier opinión que no sea la de tu sistema, las cosas empiezan a fluir muy bien. Vale? Pero hay otro enemigo que yo le llamo el trading de venganza. [00:44:00] Ese trading de venganza se da con la mentalidad de recuperar lo que se haya perdido hasta el memento o justamente de pensar que el mercado la trae contra ti y querer desquitarte a como puedas. 
+
+Speaker 1 (00:44:11):
+Eso es el peor enemigo del trading para mí, porque te hace romper reglas que en otros momentos no lo harías. Por eso yo les pido que a pesar de todo lo que hayan perdido, invertido, gastado hasta este memento en crypto, dense la oportunidad de empezar de nuevo. Vale de empezar de nuevo. Pero con una base matemática, [00:44:30] o sea, tú vas ir, si te ajustando los números, te van a decir si funciona o no algo, pero deja que justamente sale estadística la que te lo diga, no solo una corazonada o no solo un coraje, vale. Entonces, a partir de ahora, cada vez que hay una operación perdida, dejen de verlo. Como que llevo perd tanto capital no venlo más como una inversión porque es como, te decía como el de ventas, no? O sea, un vendedor va y toca 10 puertas y a lo mejor en siete ocho le dicen que no, pero el va con la mentalidad de que en dos le van a decir que sí. 
+
+Speaker 1 (00:44:59):
+Entonces deja de [00:45:00] importarle no porque con esas dos se paga todo el esfuerzo de las demás. Aquí salgo distinto porque el vendedor no gasta nada más que su esfuerzo, no aquí si estamos gastando capital. Por lo tanto, que hacer una gestión estricta sobre ese uso para que no nos quedara con fichas para trabajar, vale, pero pero, pero pero tenemos que ver también como inversión, porque cuando tenemos una buena gestión, un buen sistema, sabemos que aunque se pierdan las que se pierdan cuando estás hacen bien las cosas, no solamente se nivela y se recupera las feridas, sino que se gana más hecho. [00:45:30] Bah. Entonces empecemos a platicar y a pensar, primero que nada, en estadística, la estadística es tu mejor amigo y las convergencias, o sea, entre más fuentes de información corroboren una entrada, eso es buena. Ahora no quiero que con eso tampoco caigan en la obsesión de que se tiene que cumplir. 
+
+Speaker 1 (00:45:49):
+Por ejemplo, yo tengo 10 puntos de referencia. No es más, voy a ponerlos así. Se tiene que cumplir la zona. Si tiene que cumplir la divergencia en volumen, se tiene cumplir la divergencia en r. Y si tiene que cumplir la estructura en Elliot y se tiene que cumplir este tapa [00:46:00] dos, qué creen? O sea, si tú haces eso, si voy a tener muchas entradas y la gran mayoría se va a ganar, de hecho, les acabo de decir una manera en la que yo operaría si quiere ser muy estricto y quieres casi casi garantizar que la cuenta suma es justamente estos puntos que les acabo de decir, quieres que se lo repita? Dale, dale va zona, okey. Luego divergencia en volumen, divergencia rci etapa dos y Elliot. 
+
+Speaker 1 (00:46:30):
+[00:46:30] Ahora esto son cinco que a mí me gusta ver que son como para entradas ideales a las que les entramos durísimo. Sin embargo, sepan que entre más estricto eres con tus argumentos, menos veces se cumplen estas condiciones. Okey? O sea, estas son muy probable que las ganas todas, pero a lo mejor, en vez de tener 20, 30 operaciones al mes, tiene cinco, tienes cuatro, sí, me explico. O sea, porque sí se dan. Y cuando se dan, son mucho más [00:47:00] probable que se ganen. Pero también sabe que no siempre el mercado se alinea para que las tengas todo el tiempo. Entonces, lo que vamos ir midiendo justamente es el que, bueno, estos son los cinco ganadores, no los que yo necesito, pero por mi estadística con que se cumplan tres de esas cinco, ya estamos del otro lado. Sí, me explico, sí, o sea, a lo mejor no tengo divergencia del volumen, pero sí tengo la del rci. 
+
+Speaker 1 (00:47:21):
+Tengo la estructura de etapa dos y tengo la resistencia de etapa uno. Vámonos. Bien, no, oye, no tengo le Rese, no tengo el volumen. Oye, pero tengo la estructura de DEA uno de [00:47:30] etapa dos y Elliot no agotada. Es muy poco común que no haya un agotamiento ahí. Pero a lo que voy si no tienes el agotamiento, pero tienes la estructura y te da la entrada, pues se me hace una entrada bastante buena, a pesar de que no cumpla con las cinco de cinco, chico chi. Sí. Ah, va bien, dudas acerca que un poquito de la convergencia lo vamos a hacer con prácticas y sets cuando empiecen con la tarea. Pero ahora quiero platicarles un poquito más de la etapa dos y de este patrón hermoso que les dije al inicio, que son los canales. Vale, [00:48:00] esto vamos a hacer repaso a las que yo lo conocen y por qué me gusta tanto hablar de los canales porque los canales te ayudan a ver el futuro. Vale, entonces recuerden que el precio a nosotros vamos a buscar la etapa dos justamente con los movimientos. Vale? O sea, donde se den los movimientos, nosotros vamos a buscar al final de cada movimiento. Va a ser un punto de interés para que yo busque ahí mis líneas de dos. Sí que sí. Ahora, cuántos puntos [00:48:30] necesitamos para formar un canal? 
+
+Speaker 1 (00:48:35):
+Tres, tres, tres. Entonces es la gran maravilla del canal que desde que nosotros tenemos tres puntos de final de movimiento, podríamos trazar un canal, pero cheques de cual ser el requerimiento, o sea, es como, digamos que el precio viene caminando. Y esto es un movimiento hasta que no acabe este movimiento hasta que obviamente yo tengo un movimiento en contra. Yo no puedo decir que este es el final del movimiento. O sea que no bate con que frenes baje tantito y diga ah, ya este [00:49:00] es un punto de interés, no, verdad? Eso no se vale. Tiene que haber un movimiento claro, ya que veo que ya se generó un movimiento en contra. Listo. Yo ya sé que el final fue aquí. Y esto es un punto de interés. Vale, pan lo mismo, ya que rebota tantito, ya que es el segundo punto de interés. No tiene que haber un movimiento en contra para que digas que este ya terminó. Y sí me explico, esto fue lo que platicamos cuando vimos de los rangos va que va, 
+
+Speaker 3 (00:49:22):
+Sí, como cuando marcábamos los los pivotes. No 
+
+Speaker 1 (00:49:26):
+Es some mero solo que acá es con los movimientos. Y quedamos que hasta que digamos que la caja [00:49:30] revierte, o sea, hasta que tienes un movimiento claro, tú no dices ah, bueno, ya rebotó tantito. Listo. Y es un punto de interés, no? Porque qué tal si sigue? Sigue siendo esto? No, realmente no terminó el movimiento nada más. Tuvo un pequeño respiro que es lo normal que hace el mercado es hasta el final hasta que ya tengo un movimiento que mira, digas lo que digas esto y es un movimiento brother, no. Entonces ahora sí, una vez que ya tienes el movimiento, o sea, tú ya no sabes hasta dónde va frenar, apenas estás desarrollando camino, pero tú ya tienes un mínimo nuevo, por lo que desde que ya tienes dos mínimos y un máximo o dos máximos y [00:50:00] un mínimo, ya puedes trazar un canal. Y esto basta con que lo hagas canal 0.1 en el primer mínimo 0.2 en el segundo mínimo, y trasladamos al punto intermedio. 
+
+Speaker 1 (00:50:14):
+Okey, ya a partir de ahí, nosotros podemos tener ya zonas de alta probabilidad de reacción a pesar de que no tengamos un cuarto punto. Esa es la magia de los canales. Va que va para que yo sé que para cuando el precio precio llegue a esta zona, muy probablemente tengo una reacción, [00:50:30] ya sea de ruptura, o sea de rechazo. Si que si dicho tengo una zona porque tengo ambos lados del canal y tengo la zona intermedia solamente que para la zona intermedia, vamos a tener una restricción. Quién recuerda de los que ya saben, de canales cuál la restricción para operar o no la zona intermedia 
+
+Speaker 6 (00:50:50):
+Que tenga toques, o sea que se vean varios toques ahí claros. 
+
+Speaker 1 (00:50:55):
+Exactamente. Vamos a mencionar que al menos tengamos tres toques en la zona, o sea, tres reacciones. [00:51:00] Vamos a platicar estos sea tres cambios de dirección. Mire, lo voy a dibujar esto acá de ladito para que quede bien. Claro esto, miren, aquí está mi canal. Vale, entonces, si el precio viene por acá, uno, dos, tres, hasta ahí cus veces ha reaccionado a la media ninguna, ninguna, ninguna, por lo que si el precio viene por acá y me da un patrón de reversión o de continuación, lo debo ignorar porque demento no ha demostrado el precio respeto alguno por [00:51:30] esta zona. Vale, lo vamos a empezar a hacer caso en la medida en la que veamos que el precio hace, por ejemplo, ahí tengo una no pa, dos tres desde los tres. Ahora sí, para el siguiente, cuando ya tengo una, dos, tres reacciones que claramente han generado un movimiento en contra, no necesariamente que llega hasta el otro lado, pero sí que hayan generado un movimiento, sea que hayan generado un movimiento ahora. 
+
+Speaker 1 (00:51:52):
+Así que tengo una, dos, tres, a partir de ahí. Sí, le voy a hacer caso a la media de ot para abrir posiciones de otra manera, no? O sea, si tengo [00:52:00] tres reacciones a partir de ahí, la media se me activa como una zona para abrir posiciones vse que si a partir de ahí tengo una, un rechazo, vale? O una ruptura con pul si se vale que habrá posiciones, si es que tengo una, dos, tres, si no tengo tres reacciones previas para esta zona, solamente voy a ocupar la media del canal como un objetivo va que va, 
+
+Speaker 7 (00:52:25):
+Okey, 
+
+Speaker 1 (00:52:27):
+Vale. Ahora truco adicional [00:52:30] avanzado del canal extensiones del mismo. Fíjate que de repente por uno, lo que ahorita está haciendo bitcoin rompió en sentido contrario. Entonces este canal ya me sirve o no. Primero que nada, no me ayuda a trazar objetivo porque aquí no se vale que yo agarre y que diga oye, que fíjate que el canal me hace esto para acá. Y luego por aquí, rompió esto. Sí, no se vale, lee en el canal, okey, sino que podría llegar. Pero teníamos que haber otro tipo de proyecciones porque el canal así no lo cumple casi. Vale, [00:53:00] entonces, qué pasa? Fíjense lo que podemos hacer una de dos o buscas un canal más grande o cheque. Esto me funciona bastante. Y esto es algo hermoso. Esto es oro para mí. Espero que ustedes también le sacan el provecho. Sabes que ya rompió. Y entonces, a pesar de que deja este canal como referencia, de hecho puedes dibujar otro sobre este mismo o este mismo lo agarras ya. Ahora voy a ver la extensión de tal manera que agarró el canal y voy a moverlo de tal manera que la media del canal quede entre el mayor punto de zonas de reacción que tenga el precio. [00:53:30] Y entonces, a pesar de que no tenga línea alguna que me diga que aquí se va a generar, van a ver que si ustedes hacen esto muchas veces casi todas va a reaccionar a la parte contraria de ese canal. Pum, ocas, 
+
+Speaker 3 (00:53:48):
+Okey, 
+
+Speaker 1 (00:53:50):
+Okey. Bien. Ahora como esa etapa dos, pasa algo cada vez que yo tenga un nuevo movimiento, yo puedo buscar un nuevo canal. Y esto lo voy a hacer [00:54:00] a menos que sea obvio que el precio está trabajando en un canal, bien, o sea, a qué me refiero con esto? A ver, vamos a ver precio baja pa, pam. Y desde que hace esto, yo ya tengo un canal, no? O sea, por qué? Porque tengo mínimo mínimo y máximo. Vale? Pero resulta que el precio, o sea, desde aquí, yo estoy aquí trabajando con esta zona, pero resulta que el precio a partido ahí baja si sabe, bueno, o sea como que me sirvió, no porque hizo puo no, pero como que ya no está respetando este canal. No, pero qué pasa? Se van recorriendo [00:54:30] los puntos de interés, por lo que aquí yo estaba de mínimo mínimo máximo. Ahora me puedo ir al contrario, máximo, máximo mínimo. Vale, por lo que puedo ahora hacer máximo, máximo, mínimo. Vale, oye, que el precio otra vez se mueve pa otra vez, desde que tengo un movimiento nuevo, puedo hacer lo mismo. Mínimo mínimo máximo. Okey, eso y eso lo podemos ir haciendo hasta que vemos que el precio ya respeta con [00:55:00] que es muy, muy común que que sería que le está respetando. No? Pero, o sea, esto te ayuda a ver justamente. Dígame, dime. Ajá, 
+
+Speaker 3 (00:55:08):
+No, no, sí, que eso iba a preguntar, eh, qué tanto se podía ir ajustando conforme se va dando el precio? 
+
+Speaker 1 (00:55:15):
+Lo puedes ajustar muchísimo. O sea, pero el precio mismo te va a hablar. Te va a hablar. O sea, vamos a poner un ejemplo acá. No? O sea, fíjense primero que nada, movimientos les parece, o sea, cuáles son los movimientos, movimientos, o sea, en este frame movimientos [00:55:30] van así, así, así, así vale, son movimientos. Recuerdo en finales de caja, papá, pa, incluso aquí, no es valido para mí. Yo lo hubiera dejado así, pero en días podías haber dejado aquí pam, pam y otro no. Pero para mí, esto basta hasta acá abajo. Sí, otra vez, movimiento, movimiento, movimiento, movimiento. Okey, estos son los movimientos que yo estoy viendo en este fra hecho. Entonces, fíjense, hablando de canales, qué tantos canales pudimos haber encontrado lense [00:56:00] primero tenía uno, dos, tres. Entonces máximo, no agarré la del canal máximo, máximo y mínimo desde que tengo esto, pa, el precio baja. Si. Aquí me de entradas, sobre todo en frais menores con pullback. Los puedo aprovecharle bien, vale, vámonos desde que tengo uno, dos, tres, a su vez, fíjense, yo pude haber agarrado otro de mínimo mínimo y máximo. Y mira qué pasa, [00:56:30] ch equense este canal. Desde qué memento existía? Ok, 
+
+Speaker 3 (00:56:32):
+Están 
+
+Speaker 1 (00:56:34):
+Pam, ya vieron exactitud brutal. Entonces tu puedes hirviendo. Cómo va tu tu interacción con el precio? Sabes qué? Vamos. Bien, vamos. Camino, por ejemplo, aquí va a tener un retroceso, pero veo que el retroceso está haciendo esto que es lo más posible que pasa continuación. Pues que continu la caída, no. 
+
+Speaker 3 (00:56:49):
+De continuación. Mm-hmm. 
+
+Speaker 1 (00:56:50):
+Vámonos. Y otra vez, baja pa, pa, pa para este memento, este canal ya no te servía. Y una vez que rompe este canal, ya no te sirve. O sea que para qué te [00:57:00] sirve para atrasar los objetivos no objetivo uno era el amplitud del canal pampa objetivo dos, el mástil. El más. Si, vamos a ponerlo de acá para acá con listo, 75 de ocho, miren aquí si cumplió hasta el uno. Sí, pero bueno, y una vez que rompe, ya no nos sirve más este canal, por lo que muerto ya no ítalo ítalo otra vez. Ya se va. Y tengo una, dos, tres. Y aquí tengo dos maneras desde que tengo el rechazo. Fíjense, pude haberlo hecho de dos maneras [00:57:30] dónde está mínimo aquí? En este caso era mínimo y máximo. Vale, fíjense cómo lo trazo mínimo mínimo y e incluso puede ignorar estos. A veces. Lo que me importa son las reacciones. Y fíjese aquí vos un tip. Sabes cómo me gusta a mí confirmar que un canal está bien por las reacciones a la media del canal? Ta, vean aquí qué pasa yo mínimo con mínimo y no me fijen en las medias, no, pero ya, una vez que está formado, miren qué pasa, 
+
+Speaker 3 (00:58:00):
+[00:58:00] Cuatro casi cinco 
+
+Speaker 1 (00:58:03):
+Chan cha chan? No. Sin embargo, algo que es muy buena idea es que trates siempre de encontrar el canal más grande. O sea que encerraría todo el movimiento. O sea que voy con esto. Bueno, aquí tuve una estructura y luego tuve otra estructura. Pero miren esta misma estructura me permite ahora hacer esto. Miren, máximo, máximo y mínimo. O sea, desde que este esto, miren uno dos y bajaba aquí, rompió en contra, pero mira, pam y se reingresa al canal. [00:58:30] Y qué pasa curiosamente? O sea, este canal lo puede haber tenido desde eh, abril del y para cuando llegó acá en noviembre del mira brujería, no? 
+
+Speaker 3 (00:58:43):
+Sí. Y las reacciones al medio. 
+
+Speaker 1 (00:58:47):
+Y ahora miran pam pool, vámonos aquí. De hecho nos dio a lo mejor un primer stop porque lo hizo más por primero. Lo había hecho perfecto. Luego fue largo, pero ahora sí que pam me bota. Van no. Y falla pam, [00:59:00] nuevo pool, entrada stop blos y vámonos hacia arriba. Vale. Y a su vez esta misma te va dando la salud del movimiento otra vez. Miren, mínimo mínimo máximo. Va rompiendo el sentido contrario. Pero eventualmente reingresa esto cuando tú bajas de frame, nos vamos a bajar para que vean que chulada. Osea, cuando tú le encuentras, ah, caray. Es que este fue mi error porque alguien lo está atrasando en el fin que no tiene que hacerlo semanas, [00:59:30] semanas listo. Ahora sí. Cuando tú bajas de frame las mismas líneas de etapa dos también yo las pongo punteadas, eh? O sea, estas cuando es de etapa dos, las pongo así para que yo sepa que corresponden a otra etapa hecho. O sea, para que no, no, no, no las revuelvan. Bien, miren lo que pasa cuando tenemos este tipo de rupturas. 
+
+Speaker 1 (00:59:53):
+Pam, pam, pam, vale, aquí te dio pool. Pero eventualmente, qué pasa? Te da las mismas entradas con pool. [01:00:00] Esos son los pools de reingreso que les decía hablando de esto, a ver quién, quién recuerda de más, cómo se llama estos muchachos de los que ya lo saben? Falla, falla, eh? Se me hace que pintó más como falla, no, porque aquí primero hizo el rompimiento y luego reingresó vale, esto es la próxima. Les explico a los demás qué es o de una vez? Yo creo que no está difícil, verdad? No, no, ahí va. Miren cense tenemos tres finales posibles [01:00:30] ante una línea de tendencia. Okey? O sea, pueden pasar dos cosas o la rompe o rechazado. Quedamos hasta ahorita. No, pero cense que además, tenemos ciertas pautas que nos van ayudar a desquitarnos del mercado, pero no a vengarnos. O sea nuestra de venganza, sino es una estructura que podemos aprovechar. 
+
+Speaker 1 (01:00:47):
+Vale. El primer fin, que es el que ahorita hemos visto hasta ahorita, fácil, fácil, fácil, es que el precio va llegando y tiene algo que se le conoce como final climático. O sea, llega en la zona y tienes tu rechazo y cambia de tendencia que fácil de trabajar, no. O sea, este, no [01:01:00] hay mayor conflicto. Vale? Pero tenemos otras dos que son muy comunes que de hecho estoy casi seguro que esta semanita vamos a acabar viendo uno, y es el siguiente, al primero le vamos a llamar. Cómo falla? Qué es esto? El precio viene y rompe directamente. O sea, no hacen ni pool ni nada. Osea, no hace perdón, no hace un reo nada, sino directamente. Rompe. Pues muchos piensan que es una ruptura, ya entran en largo y que hace el precio. A continuación reingresa y pool de reingreso a esta estructura, la vamos a [01:01:30] conocer como falla y la podemos aprovechar bastante bien, sobre todo cuando los rompimientos se dan en presencia de grandes signos de agotamiento. 
+
+Speaker 1 (01:01:37):
+Cuáles son los signos de agotamiento? Rci magdi o volumen divergente? Vale, ya cuando vemos Elliot ya hace aparte con un final de onda, una ruptura muy, o sea, así casi casi cantada te hace las las fallas, se le llama falla porque en teoría, es un intento de ruptura que no logra consolidar. Y eventualmente viene una corrección. Esta corrección casi siempre es más. Yo creo que el o [01:02:00] percent de las veces lo hace con un pool de reingreso. Por eso le decía que el pool no necesariamente lo vamos a trabajar a favor del impulso, sino muchas veces va a ser en contra aquí. Todavía no tendrá un impulso yo confirmado. Sin embargo, por la estructura de falla, yo lo considero por eso otro tipo de gatillo. Vale, porque cuando tengo una, una línea no me dio la entrada, pero eventualmente me hace la ruptura. Re estoy desde aquí. Yo estoy esperando ya mi entrada en corto, porque para mí es una estructura que te da muy buena estadística. Vale, entonces, como [01:02:30] quien dice este gatillo, qué tipo de gatillo sería hablando más de esta estructura? Tiene que ver mucho con lo de Elliot. 
+
+Speaker 1 (01:02:40):
+Este es un gatillo por estructura, no por zona. Sí, me explico. O sea, por qué? Porque sí, o sea, sí, tienes una zona, o sea, si es un gatillo que te da el pullback, pero realmente fue una estructura que es invalida. O sea, esta estructura justamente de la falla es la que te está dando el gatillo de entrada, por lo cual si el [01:03:00] pulga, que es parte del gatillo, pero no es nada más. Ahora sí que por sí mismo, sino es la estructura de falla la que te dice que esto es de alta probabilidad. Por eso es que yo considero esto mismo como un gatillo adicional, no? Y el segundo que a mí me gusta incluso más porque te avisa, o sea, te da primero coraje, pero luego te avisa, o sea, si está padre, porque este no te bota el stop, okey? O sea, porque nunca entraste. 
+
+Speaker 1 (01:03:20):
+Si no tuviste un patrón de reversión, nunca entraste. Vale. Entonces, desde que ves la falsa ruptura y el ingreso fácil, la segunda te da de repente más coraje, pero solo irse con más fuerza que [01:03:30] a esta se le conoce como trampa. La trampa es con el precio, viene, tiene un patrón de reversión o un rechazo, pues y baja. Y después de esto rompe, okey, por qué es esto? Pues justamente los institucionales decían que es buen memento de entrar. Saben que es una buena zona para abrir cortos. Entonces, cuando va bajando el precio, ellos compran fuerte para votar stops. Vale, entonces, qué es lo que pasa? Por eso es tan importante, nosotros operemos los rompimientos con pullback, porque el pullback fue el filtro que encontramos que mejor [01:04:00] nos funciona para evitar caer en tantas trampas. Es imposible que tu sepas cuándo van a hacer una trampa. No se puede saber. Hay zonas donde son ideales para hacerlo. Por eso te cuidas, pero no sabes si le van a ejecutar o no. Y la única manera de protegerte es o no operas esta zona que sería perder un montón de operaciones o simplemente tener un filtro para nosotros. Nos funcionó el pullback porque si no funcionas como pullback, imaginemos entrada en corto aquí. No es stop, se pierde entrar en largo acá, no sis en pullback. [01:04:30] Sí. Y luego que pasa, 
+
+Speaker 3 (01:04:32):
+Se regresas stop, 
+
+Speaker 1 (01:04:33):
+Seguro a perder. Y entonces la estructura completa después te hace un pool de reingreso. O sea, el precio hace pa pam pam, por lo que si tú operas directamente con puls, si te comes un stop, pero no más, okey, o sea que entras stop, eh, aquí no hay entrada porque no hay un pool, verdad? Y aunque lo hubiera después va pam, pam, pam, esta es tu entrada en corto. O sea aquí, cómo es la entrada tanto [01:05:00] en la falla como en la trampa en cuanto se supera el pullback? Vale, 
+
+Speaker 3 (01:05:07):
+Sí, sí, sí, 
+
+Speaker 1 (01:05:08):
+Apuntaba porque eso también viendo 
+
+Speaker 3 (01:05:09):
+Así se veía el cabeza, hombre, no 
+
+Speaker 1 (01:05:12):
+Muchas veces es así como acaba muchas, muchas, muchas veces. Vale. O pues, sobre todo si tienes un hombro cabeza a hombro en una línea de tendencia, casi casi cantado, es una trampa. 
+
+Speaker 3 (01:05:23):
+Claro. 
+
+Speaker 1 (01:05:24):
+Y si esto ahora sí que hablamos de condicionales? No, esto por sí mismo ya es bueno. Pero si encima lo haces [01:05:30] con la estructura que dijimos de hombro cabeza a hombro, es mejor, no? 
+
+Speaker 3 (01:05:33):
+Sí, porque puedes 
+
+Speaker 1 (01:05:34):
+Entrar incluso desde el rompimiento del cuello. Pero si además tenías más volumen en el izquierdo, menos en la cabeza y menos en el derecho cantado, no listo la estructura para que vámonos. Entonces, como ser divertido, porque ya no solo es detectar sino nada más a ver qué tan buena entrada es. Y solo cuando tú la consideras buena, le das cuando no. Ahora sí que que sabes que apliquemos la sha tank está padrísimo tu sed se ve que tienes muchas ganas. Yo [01:06:00] te deseo todo el éxito, pero yo paso, 
+
+Speaker 3 (01:06:01):
+Estoy fuera, 
+
+Speaker 1 (01:06:05):
+No voy contigo, amiguito. Entonces eso es la maravilla de aprender las estructuras, no? Y que sepan que el mercado muy seguido te va a estar dando estas operaciones y regresamos un poquito ahora así al trazado. Entonces, fíjense entrada, entrada. Y ahora hablando de eso, que estructura no tan acá. Y qué tal conal hubiera sido operarla? Primero que nada, este canal es ascendente, no estadísticamente hacia donde esperaríamos que rompiera 
+
+Speaker 3 (01:06:30):
+[01:06:30] Hacia abajo, 
+
+Speaker 1 (01:06:32):
+Hacia abajo y rompe hasta arriba, por lo que fíjese aquí. Sí, me dio una entrada. Rompe retest, ahí continúa. Pero ahora vamos a analizar cómo estaba el volumen en esta zona. 
+
+Speaker 3 (01:06:43):
+Sí, muy alto. Sí, 
+
+Speaker 1 (01:06:45):
+Para acá. 
+
+Speaker 3 (01:06:46):
+Ajá. Ya bajo mucho. 
+
+Speaker 1 (01:06:50):
+Y si yo le agregase todavía no hemos platicado de divergencias esto no se preocupen, lo vamos a hacer. Cómo estaba el [01:07:00] RRC para el movimiento de ser para el memento de ese rompimiento? 
+
+Speaker 3 (01:07:04):
+No con divergencia también. 
+
+Speaker 1 (01:07:07):
+Entonces tenía divergencia tanto en el volumen en el rci y una estructura, por lo cual desde aquí ya digo, mira, hombro izquierdo, cabeza reingresa, hombro derecho con nada de volumen, ruptura del cuello, entrada en corto target potencial hasta dónde 
+
+Speaker 3 (01:07:27):
+Hasta día 
+
+Speaker 1 (01:07:29):
+Target. Tú nos quieres [01:07:30] tomar este. Y caso que está el rat o dos y brujería, no? 
+
+Speaker 3 (01:07:35):
+Sí, 
+
+Speaker 1 (01:07:38):
+Can cancha va que va y podemos seguir encerrando los canales. Oye que este se salió y yo necesito controlar mejor porque me da ansiedad. Se vale que operes todos los canales. Entonces sería máximo que no se tengo donde yo quería máximo, máximo y mínimo. Y [01:08:00] qué paso de nuevo ahí? 
+
+Speaker 1 (01:08:03):
+Fíjese desde qué memento trazamos este canal. Ahí está nuestro máximo. En cuanto tengo un movimiento en contra, ya tengo el segundo punto, pero me falta el tercero, no en cuanto empieza de hacer movimiento en contra hacia abajo. Yo ya tengo esto es un movimiento. O sea, desde que rompe la casa, ya tengo un movimiento. Entonces, para este punto, yo ya tenía este canal y entonces vale, rompió el anterior, pero yo voy a decir, fíjense, es otra que funciona mucho cuando tú tienes un canal tan claro también te ayuda a ver a corregir [01:08:30] tus targets. Porque, por ejemplo, si yo hubiera ignorado este segundo canal, fíjense lo que hubiera pasado. Ah, y rompe por ahí. Entonces, cuál es mi objetivo? 75? No? Vale, pero con el segundo canal, qué pasa? Qué tengo aquí? Frena. Se frena. Y justamente qué tengo en esta zona que coincide? Un gati lleva ahí una oli. 
+
+Speaker 1 (01:08:52):
+Es un gatillo, pero además es una zona del del canal. Sí. Entonces parece brujería, pero fíjense pa, pa, pa, porque tengo una convergencia [01:09:00] y ahora analicemos no aquí volumen. No me dice mucho. O sea que aquí no, no te ayuda. Pero cómo venmos el recibí c. Emergencia, vean, noten, primer toque, va. Segundo toque, primer toque. Segundo toque, cantad encima la divergencia. No, este que en este set, oye, es que estoy en un canal, apunta ligeramente hacia arriba, o sea por lo que yo esperaría que rompiera a la baja. Pero resulta que tengo [01:09:30] zona, tengo agotamiento y tengo patrón de reversión. Entonces la entrada sería, al cerrar el patrón top los por debajo, take profit uno a la media del canal take profit dos para mira, ideal cobrarlo antes, porque aquí lo rompió. Qué padre? Pero primero tenía una zona de resistencia que convergía entre el mínimo del canal y el máximo del canal. 
+
+Speaker 1 (01:09:49):
+Vale, sí, se pudo. Exacto. Se pudo haber regresado. Y aquí es donde tenemos la segunda entrada. Qué es con la que yo les digo, por ejemplo, solamente tengo una entrada en [01:10:00] largo. Sí, qué tendría que hacer para que yo entras en largo justamente que rompa ambas zonas y me hago un pullback, pero arriba de ambas zonas, chang chan, fíjense aquí, abres aquí, cobras una parte aquí liquidas no tomas esta ganancia porque no estás en el mercado, pero te vuelves a incorporar en cuanto hace un pullback por arriba de esta zona y controlas con el nuevo canal sancha. Esa es una entrada súper fácil de controlar. Súper responsable. Y entonces solo estás en el mercado cuando tienes argumentos claros. Fácil, [01:10:30] chica. Sí, sí, sí. Es que de repente, hasta parece que que es, no sé brujería. En verdad no. Pero vean, vean, es bonito. Bueno, ya se cumplieron estos. Entonces, ahorita, por ejemplo, qué otro canal podríamos actualizar? Este ya no nos sirve. Este ya no nos sirve. Este tampoco nos sirve. Ya pasó. Ya cumplí el objetivo. Entonces, cuáles son los últimos ahorita máximo que tenemos ahorita? Yo podría trazar otro canal. Pero digamos que antes de este movimiento, [01:11:00] yo podría haber trazado este todavía máximo máximo en la parte más alta, pégate y mínimo. Okey, ahí va uno, sí. Vale, a su vez podría actualizar el otro en el que sería como ya freno el otro ahora sería al revés. Sería mínimo 
+
+Speaker 3 (01:11:21):
+Mínimo mínimo o se movió? 
+
+Speaker 1 (01:11:23):
+Se movió. Exacto, mínimo mínimo máximo, no. O sea, sería mínimo, mínimo [01:11:30] máximo. Oye, vic, a cuál le hago caso? No tienes que hacerle caso a ninguno de los dos, sino más en donde ambos coincidan. Es donde tú debes entrar. Entonces, qué pasa que una vez que yo tengo doble canal, entonces yo tengo zonas de conflicto y en marcadas, no? Pues aquí no voy a operar esto para mí. Tengo una barrera. Vale, 
+
+Speaker 3 (01:11:52):
+Sí, sí. 
+
+Speaker 1 (01:11:53):
+Y a su vez aquí tengo otra barrera. [01:12:00] Entonces, qué voy a hacer? Voy a esperarme a que llegue alguna de estos dos lados y ya sea que rebote o la rompa tan, tan so si el precio llega a esta zona y me hace un rebote exactamente en la parte inferior, se vale que entra. Pero el tolo es donde debe ir pasando la zona, 
+
+Speaker 3 (01:12:19):
+Eh? Para, 
+
+Speaker 1 (01:12:21):
+Para mí, da lo mismo que rebote aquí en medio o hasta arriba, o incluso que hago una trampa, o sea lo que quede más lejos, la estructura del precio o la zona [01:12:30] siempre protegiendo el tradeo. Vale. Y hasta donde debo cobrar, oye, es que este el canal más grande, el canal puede llegar hasta abajo. No brother, apunta aquí un trade. Vale. Si después de esto tienes otra ruptura con pul, puedes incorporar un nuevo trade y ahí se apunta hacia abajo. O sea, como ven, realmente no es de ser tan hechicero, sino de establecer super claras las zonas. Ves donde coincidan y donde tienes el espacio libre es donde te puedes mover sin problema, brother y donde veas que tienen conflicto, no abras más. Bien, hay sierras que [01:13:00] dígame, 
+
+Speaker 3 (01:13:01):
+Eh? Y si coges en el otro punto, o sea, cogiste el segundo canal en el punto de de más abajo y en el que sigue donde pasó más abajo, más abajo? No, no más abajo. Ese es el punto más arribita ajá. En el en el que sigue en el en el otro mínimo. No, no, no ver o ahorita co. El último canal [01:13:30] lo cogiste en en el en el punto wica ub ahí el último canal. Listo. Ahora sí al al o. Ah, no, no, no, en el anterior, en el inicio. No en ese en el que sigue en el no, no, no, ahí sube un poquitico no más un poquitico no, no, no más arriba 
+
+Speaker 1 (01:13:49):
+De ahí donde 
+
+Speaker 3 (01:13:51):
+Inicio del canal más o menos el inicio a la derecha, 
+
+Speaker 1 (01:13:59):
+La derecha 
+
+Speaker 3 (01:13:59):
+En el dos [01:14:00] y medio por ahí, por 
+
+Speaker 1 (01:14:02):
+Acá. 
+
+Speaker 3 (01:14:03):
+No, no más. 
+
+Speaker 1 (01:14:06):
+Acá eso. 
+
+Speaker 1 (01:14:11):
+Por qué no se podría iniciar ahí un canal en esta estructura? No, por qué esto no es el final de tu movimiento en semana? Tú seguramente podrías tener un final de movimiento en estructuras menores. Pero fíjate, aquí está el máximo del movimiento. Aquí está el mínimo del movimiento. Te voy a hacer una pregunta. Por qué? Si yo digo, si lo tomo aquí, entonces es por qué no lo tomo aquí? O por qué [01:14:30] no lo tomo aquí? O por qué no lo tomo aquí o por no lo tomo aquí o por no lo tomo aquí o por no lo tomo aquí. O sea, estos puntos en que exacto, o sea, estos picos en este tren no se diferencian en nada. Todos son movimientos de ruido dentro de la estructura. Porque lo que yo estoy tomando, como ven, son los máximos o los mínimos del movimiento, 
+
+Speaker 1 (01:14:54):
+Ya que es el movimiento, movimiento, movimiento a lo más obvio del movimiento a donde termina [01:15:00] para mí, digamos que la caja como va pues o o más bien en el movimiento, más obvio es donde son los máximos y los mínimos. Porque si te empiezas a tomar el ruido, seguramente si sea un o sea, yo te lo digo, por ejemplo, acá no aquí, seguramente aquí teníamos un canal, todo eso, solo que este canal no te debías importar en este frente, te debía importar en uno menor. O sea, en cada frente que tú ubicas las figuras tienen que ser las más obvias para este frame. Okey, porque por ejemplo, miren ahorita tenemos este canal acá, no que había sido de mínimo mínimo acá [01:15:30] tú no te preocupes de lo que pase en lo contrario, porque cuando tú bajas de frame, vas a notar además subestructuras ahí dentro ocas, o sea, por ejemplo, o sea, no sé, vamos a empezar desde aquí de que va mínimo ni mínimo mínimo, máximo mínimo desde aquí, tú podías haber encontrar otros canales, eh, máximo, 
+
+Speaker 1 (01:15:55):
+Máximo. Hubiera todo por ahí. Tienes que encerrar todo y mínimo [01:16:00] vale, aquí ni ni siquiera tocó. Pero mira, pa pool y vámonos. Este ya rompió. Y ahora envías a encerrar los siguientes canales. O sea, a su vez estos puntitos que tú ves como por debajo en otros friends y te sirven. Okey. Entonces acá para que se entienda, tú tomas los máximos, los extra es como los pivotes, vale? O sea, tú no pones un pivote en un checkpoint o en un máximo por superar, lo pones donde termina el impulso. Y esto lo haces justamente para detectar la estructura válida en este [01:16:30] frame en este frame. Porque si tú piensas a tomar puntos interiores sin querer lo que vas a estar haciendo es encontrar et tapados, pero unre menor y te lo voy a decir de una vez, te recomiendo mucho mejor que directamente bajas de frame porque lo vas a ver más claro. O sea, por ejemplo, este canal aquí en semanas que de hecho no sé por qué le estamos poniendo en línea de semana. Si era de días el dte, o sea secate en día, era super fácil de atrasar. No miren pan, ahí está fácil, no? Sí, [01:17:00] aquí es obvio que va así pues 
+
+Speaker 1 (01:17:05):
+Acú ajust, ahí está. Es obvio que va así en un frente de días, pero cuando elloso un frente de semanas, checa ese movimiento. O sea, este de aquí, chiquito dice, para qué tienes un canal ahí carnal? No lo voy a subir tantito de frame. O sea, voy a ponerlo temporal como si fuera de semanas, pero no es de semanas, eh, que te pinte semanas. No está pintando. Por qué? Ahí está [01:17:30] solito. Lo hizo que raro. Ya viste aquí. Es como que, o sea, sí, hay un canal, pero yo creo que el canal más importante en semanas es más bien este no 
+
+Speaker 6 (01:17:45):
+Tienes al algo por decir del ángulo del canal cuando es muy parado. Algo, 
+
+Speaker 1 (01:17:52):
+Esto pasa como con las cuñas, entre más inclinados es un canal, los rompimientos suele ser más profundos, tal cual, ah, así, entre menos [01:18:00] inclinado, este menos, eh, digamos que de 45 grados a más inclinación suele cumplir los objetivos, casi siempre cuando es menos inclinado de los 45, entre menos débil entre perdón, entre más débil sea la inclinación de cualquier figura, es posible que el target se quede corto. O sea, porque casi no hay intención. O sea, por eso es que no sé si han escuchado que de repente digo, es que tenemos un canal tan ligeramente inclinado que ni siquiera lo voy a tomar como un canal ascendente. O sea, no sé si lo han escuchado. [01:18:30] Sí, a veces lateral, exacto, que está aquí. Y cuando digo, mira, sabes que está así el canal y la verdad está inclinado, pero es tan ligero que lo voy a trabajar como si fuera lateral o sea neutro, ni siquiera decir oye, es que esto es muy bajista porque así como está este canal, si lo puede romper en sentido contrario, vale muy, muy diferente cuando no, si está el canal. Y entre más inclinado este utta esto son maravillosos cuando tú encuentras un canal así, inclinado casa, lo casa, lo casa, lo porque te va a dar una entrada. Bien, SAA 
+
+Speaker 3 (01:18:58):
+Es como lo que nos decías de la de [01:19:00] la línea de tendencia, no que entre más se va siendo elevada. Pues es, es probable que ya corría 
+
+Speaker 1 (01:19:07):
+Exactamente. Sí, porque directamente es como, está muy acelerado el precio. Entonces, cuando te acelera y además tienes el precio dentro de una estructura de etapa dos, uff ahí donde las cosas pasan hermosas, no? Entonces, por eso ahora sí que para macizar todo esto, siempre tenemos que trazar todo nuestro mapa hasta el objetivo de tappa uno. Y fíjate que la etapa dos inclusive no es necesario que lo ubique en todos los frames, sino directamente, [01:19:30] tú puedas trazar la etapa uno hasta el fren donde vas a gatilla. Y solamente en el fren donde vas a gatilla, buscas la etapa dos. Sin embargo, a mí me gusta hacer todo. Por ejemplo, voy a ga en 15 minutos, no? Entonces yo hago toda mi etapa uno hasta 15 minutos, pero la etapa dos la busco desde un frame mayor y en uno menor va que va. Ahora no es mala idea que los detecten también en todos. 
+
+Speaker 1 (01:19:53):
+O sea, porque hay veces en las que no tienes una figura que, por ejemplo, esta no, esta es una línea de etapa dos, okey? Es [01:20:00] más donde donde lo teníamos hecho está, vamos al de locura. Porque de hecho que actualizar ahorita cheque pa, pa, pa, pa, ahí está. Okey, teníamos esta figura. Fíjense esta grande de aquí. Esta que tengo acá. La he dejado ahí porque está respetando. Pero esto es de etapa dos, okey? Y yo la tengo ahí porque como está respetando, ahí está la zona de pelea. Sé que esta es una zona de influencia en la que puede dar falsas entradas. Ahora cha chan cha, este es mi último canal que estoy trazando. También es de etapa dos. Si yo no lo tratase [01:20:30] en etapa dos y yo bajo de freema una hora y demás, no tendría nada que ver en esta zona. Okey? Entonces, si yo la ignoro de repente, yo podría decir, ah, oye, pues rompo pam, pam, y potencialmente yo podría llegar hasta acá arriba. No, pero la realidad no es así. La realidad es que lo más probable es que se frenan esta línea de etapa dos en semanas. Chica chi, 
+
+Speaker 3 (01:20:53):
+Okey, incluso se podría frenar antes, no por las líneas que tienes ahí 
+
+Speaker 1 (01:20:58):
+Esta. Sí. Aunque ahí una [01:21:00] otra, cuando tú tienes muy cerca una línea de un frente mayor, estas líneas es como una corriente. Y cuando tú estás cerca de una corriente, o sea, no solo te revuelca, sino que te jala. Entonces, cuando tú estás tan cerca de una zona, esta funciona como un imán, por lo que entre más cerca estés, más atraída es, o sea que si tú tienes esta zona tan cerca, lo más probable es que eventualmente no solo la rompa, sino que la toque, okey, o sea, por ejemplo, imaginemos que esto va a bajar, no? O sea, el precio va bajando por alguna razón. Yo tengo aquí mi mi zona [01:21:30] de etapa de de FR en cuatro, no? O sea de cuatro horas, pero está tan cerca la de días que lo más probable es que la de días jaale al precio y no solamente frene aquí, sino que llega hasta abajo. 
+
+Speaker 3 (01:21:44):
+Okey, okey, 
+
+Speaker 1 (01:21:45):
+Por eso es que ahí sí, manejarlo como filtro, porque no es lo mismo operar. Por ejemplo, aquí yo tengo la de 10 no, y el precio puedo a frenar, pero como es la de semanas, se aumenta mucho la volatilidad. Entonces la zona de influencia aumenta mucho. Entonces, cuando tú tienes una zona muy cercana [01:22:00] en un fre mayor, lo más trop es que le vaya a jaar. Vale. Y hablando de trampas y fallas, a ver, muchachos, qué tanto le ven ustedes acá a este unito aquí? Por ejemplo, yo voy atendré una condición de entrada en corto muy buena. O sea, fíjese para mi entrar de largo, cuál podría ser? Porque si es válida, precio ya rompió precio, retest teaa precio sube de que subir. Cuál sería mi filtro para mí que no haya divergencia y que el volumen vaya aumentando? 
+
+Speaker 3 (01:22:26):
+Claro. 
+
+Speaker 1 (01:22:26):
+Porque si el volumen se queda súper corto, qué es lo más probable que [01:22:30] pasa aquí de lo que acabamos de platicar? Ven algo aquí que sea climático, trampa o falla? 
+
+Speaker 3 (01:22:36):
+Y yo lo estoy, vino como falla 
+
+Speaker 1 (01:22:39):
+Trampa. 
+
+Speaker 3 (01:22:40):
+Ah, bueno, sí, sí, trampa, trampa. Hay un pull 
+
+Speaker 1 (01:22:43):
+Primero viene el rechazo rompe. Pero ahora, desde aquí vamos viendo cómo se comportan los volúmenes aquí. No está tan mal el volumen, pero ya se quedó corto. Ya vieron. 
+
+Speaker 3 (01:22:53):
+Ya está. Sí, sí, sí. 
+
+Speaker 1 (01:22:55):
+Vam pam, por lo que si en la siguiente, ya sea que lo haga por arriba por debajo, [01:23:00] el volumen es menor. Este es una estructura justamente de hombro. Cabeza a hombro, no? 
+
+Speaker 3 (01:23:04):
+Sí, sí. 
+
+Speaker 1 (01:23:06):
+Entonces 
+
+Speaker 3 (01:23:07):
+La divergencia también. 
+
+Speaker 1 (01:23:09):
+Eso sea si. Cuando bajamos ya te hace una divergencia más marcada, ahí está cantito ya nada más. Yo me esperaría el pullback de reingreso y uno ya vámonos en corto target uno target todo. Claro. 
+
+Speaker 1 (01:23:20):
+Va pa. Y esta, pues fue la que vimos. Ay en la comunidad. La vimos aquí parejitos aquí. No sabíamos por dónde iba a romper, pero era neutro. Vale, entonces [01:23:30] canal etapa dos y rompe reesto continúa target potencial aquí. Y hay liquidas vale, pero también te puedes ir adelantando, chequen y cheques. Ahí les va otro truco ahí les va. O sea, justamente el que dijimos de la extensión del canal, vale, ya rompió por arriba. Pero vamos a ver cuáles son los movimientos que voy a tomar acá. Voy a tomar el de mínimo mínimo y máximo. Vale, [01:24:00] precio ya freno por ahí. Qué pasa si lo extiendo medias de canal? Miren esta media y vean esto. Me da una zona de convergencia, okey. Aquí no alcanzó a bajar, pero es curioso ver cómo siempre el precio suele irse a a frenar en estas zonas. No, chica. Sí, mm-hmm. Sí, es más. Y este lo rompe hacia arriba este mismo. Lo podemos hacer. Fíjense este mismo. Si lo se sigue yendo. [01:24:30] Lo que voy a hacer es extenderlo, o sea, esto mismo medias del canal donde tenga más reacciones aquí. Podría tener una así es que rompe aún más arriba, pero de memento. Yo lo pondría aquí porque miren aquí, aquí, aquí, aquí, porque al hacerlo así, uy. De hecho que curioso. Ah, bueno, ahí está. Miren, media, media, media 
+
+Speaker 3 (01:24:51):
+Media. Ya está. Mm-hmm. 
+
+Speaker 1 (01:24:55):
+Curioso, curioso, verdad? Sí. Pero también [01:25:00] es, por ejemplo, sí, dígame digame. 
+
+Speaker 3 (01:25:03):
+Sí. Si re ajustas, por ejemplo, así el canal de todas maneras. Y puedes seguir trabajando como ese hombro cabeza a hombro, no? 
+
+Speaker 1 (01:25:11):
+Sí, claro. Queda 
+
+Speaker 3 (01:25:12):
+Ahí visible y ya 
+
+Speaker 1 (01:25:13):
+Podrías abrir corto desde aquí. Ya sería válido. 
+
+Speaker 3 (01:25:16):
+Ah, okey, okey, nada 
+
+Speaker 1 (01:25:18):
+Ya te dio un qué? 
+
+Speaker 3 (01:25:20):
+Patones ya son más argumentos, tío. Pinzas, 
+
+Speaker 1 (01:25:24):
+Pizzas. Muy bien, son pizzas porque para envolvente tiene que cerrar por debajo del rango. Entonces son pinzas tolos [01:25:30] por arriba. Ya desde ahí estuve entrada válida. Vamos a jugar a la convergencia. Vamos a ver 15 minutos. Qué tenemos acá? Pa? Pa, pa, papá aquí. De hecho, hasta veo uno así día aquí todavía hay poco movimiento, pero podríamos adelantarnos y a que rompa este canal en cuanto rompo este canal. Pa pa, pa corto. 
+
+Speaker 3 (01:25:54):
+Ah, 
+
+Speaker 1 (01:25:55):
+Qué te sería en 15? [01:26:00] Okey, digamos, viendo qué más más tenemos ahí? Tenemos divergencias. Posiblemente esto ya quedamos como sería la entrada entrada para mí ideal. O sea, ahí ya estaría uno. Pero digamos que no lo modifique por cualquier razón, aún así te podrías esperar al pullback de reingreso. Vale, pa, pa, okey. Y también si sigue subiendo, gracias a los canales, puedes trazar tu zona de objetivo potencial que vamos a hacer. Voy a encerrar esto en un movimiento mayor. Nada que este sería en el de cuatro horas [01:26:30] en cuatro horas, pa, pa, tratas de encerrar el movimiento. O sea, cuando no se aclaro sobre todo en estas porque se acuerdan que los triángulos son cosas de etapa cuatro. O sea, ese está difícil de trabajar de repente ahí cuando veamos etapas ahí. Sí. Ya les dije no que vamos a tener que tener como secciones de dos o tres horas cada vocación. Tres días. Sí, 
+
+Speaker 8 (01:26:48):
+Sí, 
+
+Speaker 1 (01:26:48):
+Bueno, porque empiezan la próxima semana. 
+
+Speaker 8 (01:26:51):
+Ah, 
+
+Speaker 1 (01:26:53):
+Vean aquí. Trato de aplicar el canal a donde tenga los mejores puntos. O sea, esto es válido, pero es más probable que reaccione [01:27:00] aquí. Vale, por los toques, miren, toque, toque. Vale. Pues voy a poner tantito esto en cuatro horas. Si llegastes a subir, este es otro zona objetivo potencial. Y desde aquí estaría buscando cortos, pero en cuatro horas, oye que se empieza a romper por arriba ahí. Entonces ahí si lo extiende todo, a ver pa hasta aquí, vale, de hecho, hasta podrías trazar toda tu zona. Sabes qué? Mira, vamos a hacer algo. [01:27:30] Vamos a agarrar. Este es el máximo al que podría llegar. Vale por ahí. Y ahora agarramos el canal, pero puede llegar por aquí. Entonces este es toda una zona de tal manera que si tienes aquí un rechazo, tú proteges tu stop, pasando esta zona pa, pa, pa, 
+
+Speaker 8 (01:27:52):
+Pa 
+
+Speaker 1 (01:27:54):
+Es como mágico. Los canales no es más cano, canales, canales. Vamos a buscar canales que esos te mandar. Dar una de pautas [01:28:00] de entrada muy buenas muy, muy, muy porque todos lo hacen canales, todo lo hacen canales. Es más, si ustedes solo buscasen canales todo el tiempo, van a ver que le atinan a casi todo. No siempre rompen el mismo sentido. No las hace 10 de 10, pero la gran mayoría cumple acá. Ocas, 
+
+Speaker 8 (01:28:21):
+Pa. Sí, 
+
+Speaker 1 (01:28:24):
+Como mágico. Sí, 
+
+Speaker 8 (01:28:26):
+Sí, sí, es lo 
+
+Speaker 1 (01:28:26):
+Que sale hasta este memento. [01:28:30] Ya hemos visto todos los puntos interesantes para la aplicación de la etapa uno y dos del sistema fortis, que es la base con esto estaríamos terminando el segundo periodo, por lo que la siguiente sesión o el siguiente martes, vamos a ver gestión de riesgo. Okey, va a ser una sesión que no nos vamos a ver gráficas, pero no de este estilo, sino gráficas de Excel. Vale, porque ahora vamos a platicar de dineros. Vale, dineros, cómo vamos a manejar la cuenta? Cómo vamos a generar los colchones? [01:29:00] Cómo lo vamos a trabajar? Vale, eh, u esa misma semana vamos a estar viendo este ahora. Sí, todo lo que va a ser lo del trading book ose martes va a ser de gestión jueves va a ser de cómo vamos a trabajar, dejar del trading book. Y para los que, ya saben, empieza una temporada hermosa porque ahora va a ser un poquito al final. 
+
+Speaker 1 (01:29:19):
+Y cuál es la temporada del tra back testing, muchachos, el jueves va a empezar una testing donde vamos [01:29:30] a aplicar todo lo que hemos aprendido hasta el día de hoy. Vale, a que martes vamos a hacer todo lo de gestión. Lo quise hacer en este orden porque ahora lo que quiero que hagan es de que cuando hagan el trading book, no solamente van a ver las entradas válidas y demás, sino que además quiero que añadan al al lado una columna de gestión de riesgo en el que quiero que vayan anotando como hubiera ido la capital con un. Ahora sí que con una operativa constante, o sea, vamos a poner que te gusta dólares de inicio en la cuenta y vas a operar ya se los explicar el jueves, no, pero vamos a [01:30:00] durante todo un period, vamos a aplicar todo y vamos a ver cómo hubiera quedado la cuenta con la gestión de riesgo. 
+
+Speaker 1 (01:30:05):
+De hecho, o sea ya para que hagan el todo, todo, todo de golpe, o sea, en conjunto. Entonces, martes gestión jueves comenzamos el back testing y el training book. Y a partir de ahí, nos vamos aventar. Ahora sí que la semanita de de Elliot. Vale. Y estas vídeos, me voy a adelantar, voy a, van a quedar, obviamente todos grabados, pero la idea es que no peren todavía en conjunto con todo, [01:30:30] o sea, si no, esos vídeos son las que yo las dejo al final que le llamamos la parte de trade avanzado. Y ese lo que necesito es que primero sean constantes en el sistema fortis que hemos platicado hasta hoy y ya que sean constantes ahí en lo que se van fogueando con Elliot, o sea, ya cuando los números te digan que van ir bien, ya incorporen Elliot junto con foris, porque si lo intentan hacer todo de golpe o sa, qué brutal no, qué brutal. 
+
+Speaker 1 (01:30:56):
+Porque pues son los mejores trades que van a estar tomando, pero [01:31:00] es mucha información. Entonces hay que ir adaptando, o sea, es como si saben qué les vamos a dar las instrucciones de cómo irte con tu coche de fórmula uno, no? O sea, está cool, pero mejor maneja primero por las calles y ya luego le metes turbo, no porque no es odioso. O sea, es mucha info. Pues por eso les p digo que ahorita vamos a aplicar más que etapa uno, etapa dos. Y ya ahora sí que vamos a ver en conjunto las grabaciones del sistema de Elliott ahí quiero que apuntan todas las dudas que haya, [01:31:30] porque las últimas sesiones, les voy a explicar cómo se incorpora lo de Elliot junto con lo de foris. Vale, solo que les vuelvo a repetir a lo mejor para este momento. Es un poquito abrumador, no? Osea, porque si va a ser de que pa y aquí vamos a buscar este esquema y pa papá, que vamos a buscar este esquema. Estos ya son los trades mama tropos que les decimos acá en México. No Bambi aquí. Le voy a poner fin a la grabación. Hay otra vez, nos alargamos un poquito.
+

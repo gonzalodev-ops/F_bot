@@ -1,0 +1,714 @@
+Speaker 1 (00:00:01):
+Y listo. Pues vamos a comenzar con las patatas voladoras, como les dije. Pues bien, hasta este punto, o sea hoy, antes de revisar, de hecho, vamos a empezar. Voy a revisar lo posterior más bien, de hecho ya lo había revisado. Osea, me refiero a que no quiero hacer este el mapa yo de oro, sino que vamos a empezar con el siguiente tema, por lo que antes de continuar, porque vamos a empezar hoy con la etapa dos. Ok, entonces, antes de que cambiemos a este tema, preguntas [00:00:30] de etapa uno que tengan alguien tiene alguna duda así? Puntual sobre alguna regla que hemos platicado? Movimientos, impulsos, tendencias, cajas, fallas, algo, algo contexto, algo que no le sea todavía muy claro, o sea en lo que me comentan, sepan que obviamente, conforme sigamos haciendo los ejercicios, se van ir facilitando estas actividades, pero me refiero más que dudas, así como que a la implementación de alguna regla, [00:01:00] o sea, algún caso específico. No sé si no. Pues vámonos a lo que sigue porque está bueno, no?
+
+Speaker 2 (00:01:05):
+Pues lo que yo tengo, tengo, dale, dale, voy
+
+Speaker 1 (00:01:13):
+Tranquilo.
+
+Speaker 2 (00:01:15):
+Bueno, para justo estaba viendo la última clase recién y viste cuando estabas explicando ponerle la ruptura, eh? O sea, cuando estabas gati, Lando cuando hacía un rebote o la ruptura de un canal ascendente para [00:01:30] un canal descendente y y explicabas de poner el soplos por debajo del canal, no de la línea del canal.
+
+Speaker 1 (00:01:39):
+Okey, okey,
+
+Speaker 2 (00:01:40):
+Okey, perfecto. Entonces, ahora también depende cuando hace el pullback al canal para después seguir con el movimiento, dependiendo de cuánto tiempo lléve ese pullback. El stop los te va a modificar? No porque efectivamente,
+
+Speaker 1 (00:01:57):
+Antes te voy a cortar tanto ahí. Porque es un tema de gatillos. [00:02:00] Estoy, no los hemos platicado. Entonces, no, no te porque cuando cuando hablemos de gatillos, son este condiciones muy en específicas para dónde colocarle soplos y dónde abrí la posición. Entonces nosotros te preocupes, lo vamos a ver todo eso va papá
+
+Speaker 2 (00:02:13):
+Y todo.
+
+Speaker 1 (00:02:14):
+Sí. Porque cuando hablemos de patrones, vamos, espera, lo voy a hacer al revés primero quiero ver la etapa una etapa dos. Y después ya vamos con gatillos para que ya los busquemos en conjunto de todo el mapa. Vale, porque vamos a tener dos tipos de gatillos, los de reversión y los de continuación. Vale. Y ya cuando vemos el [00:02:30] lío, vamos a tener otro tipo de gatillo, cha, cha, cha
+
+Speaker 2 (00:02:34):
+Cholito.
+
+Speaker 1 (00:02:36):
+Y entonces no nos espante. No te espantes, no te espantes. Pues ahí vamos a ver reglas en específico de dónde abre la operación y dónde se coloca los stops. Pues bien, ahora sí, vamos a empezar con los tracass buenos, duros y demás. Por qué? Por favor fabri
+
+Speaker 3 (00:02:52):
+Perdón,
+
+Speaker 3 (00:02:56):
+Eh? Cuando tenemos, por ejemplo, en un free los últimos [00:03:00] dos, los últimos dos pivots no es cierto? Nosotros trabajamos con el último del friend mayor válido, digamos en el menor desde ahí, empezamos a trazar el ma el menor. Qué pasa? Por ejemplo, cuando yo tengo el pivote? Obviamente los dos de de cómo se llama de inferiores en el precio, digamos el del free mayor y el primero del free menor los uno. Qué pasa? Por ejemplo, cuando tengo [00:03:30] una casualidad de que tengo un impulso de un friend menor y el último impulso de y y el anti último impulso del free mayor del lado superior. Eso no los unimos no
+
+Speaker 1 (00:03:43):
+Como, como como, como a ver tú tienes, digamos que en un frame un impulso, no?
+
+Speaker 1 (00:03:48):
+Sí. Y ahí tienes x. Okey, entonces, bien, tú de aquí en adelante, empezarías a atrasar para el siguiente. Entonces, cuando te olvides el siguiente, el último pivote, por ejemplo de semanas, sería [00:04:00] tu primer pivote también de días, por lo que si por empezamos acá, tú tendrías un primer mínimo. O sea que en cuanto se te genere un nuevo máximo, tú no tendrías nada. Pero cuando tengas un nuevo mínimo, sería tu segundo mínimo del mapa, por lo que tendrías mínimo con mínimo. Pero no vayas unir el máximo anterior del pivote del free mayor con el nuevo pivote de máximo de este porque no tiene nada que ver.
+
+Speaker 3 (00:04:20):
+Eso es bien, eso es nada que ver. No es cierto?
+
+Speaker 1 (00:04:23):
+Sí, sí, sí, no, no, no, no lo tienes. Nada que ver porque muy probablemente en ese mismo frame ese mismo pivote. A lo mejor [00:04:30] hay otros en el inter entonces no, no, no, no, no, no, no. O sea, solo por eso les decía que cuando tú empiezas un mapa en el frame menor, tú te vas al último pivote. Y para ti en ese frame es como si no existiera nada más hacia atrás.
+
+Speaker 3 (00:04:42):
+Perfecto.
+
+Speaker 1 (00:04:43):
+Vale. O sea para el trazo del mapa, vale, vale, no, vale,
+
+Speaker 2 (00:04:48):
+Bueno, Gregorio una pregunta ahí,
+
+Speaker 1 (00:04:50):
+Por favor. Eh?
+
+Speaker 2 (00:04:52):
+Entonces, si vos estás en un FR menor, es como que ya no importa ningún pasado de precio. O sea porle que yo digo, van a ver, [00:05:00] eh agarr
+
+Speaker 1 (00:05:01):
+Mapa.
+
+Speaker 2 (00:05:03):
+Sí, sí, para, le digo, bueno, agarro el el el el mapa de bico en días. No, yo le hice en semanal o ahora, luego hago en días y en vez de arrancarlo desde el último pivote y lo quiero arrancar desde el comienzo del precio histórico de bitcoin. O sea, está mal hacer ese trazo
+
+Speaker 1 (00:05:21):
+Si lo haces en un fray menor. Sí. Porque qué va a pasar? Por ejemplo, yo aquí empiezo mi trazo de de semanas y hay zonas más importantes y demás. Y entonces, si yo no tomo [00:05:30] del último pivote para atrás, lo que vas a ver es que en primera imaginamos algo we, voy a exagerar este punto para que entendamos qué lo que podría pasar. Imaginemos que yo lo quisiera hacer en 15 minutos desde el inicio. Te das cuenta el nivel de de verdad? Sí, que las que podríamos tener en todo el mapa,
+
+Speaker 2 (00:05:49):
+O sea, sí, sí, línea por todo lado mirate
+
+Speaker 1 (00:05:51):
+No sería de locos. Pero aparte pasa algo bien chistoso, que es como cuando tú, al tener una estructura válida en unre mayor, es [00:06:00] como que está en automático. Yo, yo lo veo, que es como cuando juegas damas inglesas y ya ves que tú coronas, una de tus fichas al ponerlas hasta el otro lado del del mapa, o sea, sube y aumenta de categoría en automático, no? O sea, la corona, si ya tiene como que superpoderes, es como si fuera la estrellita de Mario bros, pues, o seaa que pasa que tú a lo mejor todavía no tienes una estructura validada. Es más, pues aquí en el ejemplo de bitcoin hasta antes de esta ruptura de este máximo, tu no tenías ninguna línea por acá, por lo cual toda la estructura anterior estaba [00:06:30] de este punto en adelante. Vale, porque era el último pivote y aquí todavía no tenías un pivote válido en semanas.
+
+Speaker 1 (00:06:37):
+Por lo tanto, toda la estructura que venía de esta caída y demás suele tener más peso en el preciso memento en que el precio cambia la estructura y cambia el nombre. Esta nueva estructura es como si su jerarquía aumentara y se impone a lo demás, por lo cual digamos que se empieza a diluir el peso de las zonas anteriores que no sean pivotes de ese frame, por lo que, por ejemplo, si yo tenía montón [00:07:00] de zonas por acá, pa, papá anteriormente, en cuanto se valida la anterior, si las vamos a aprovechar, pero de una manera distinta porque en el mapa empiezan a diluirse. Entonces, a pesar de que tiene micro reacciones, recuerda que el mapa por lo general va a intentar ir de extremo exter del precio, o sea, por ejemplo, acá quedamos que hay dos zonas hasta este momento que estamos platicando, que son las de etapa uno directamente por el pivote y las cajas, por lo que fíjate lo que va a pasar.
+
+Speaker 1 (00:07:26):
+Voy a poner cuáles serían las cajas de mi movimiento anterior. Por ejemplo, [00:07:30] papa, este era la caja, vale, está acá y la zona eran las únicas zonas que teníamos. Entonces, fíjate que a pesar de que tú tengas un montón de líneas en este free mayor, el precio va a intentar ir a buscar estas zonas, ya sea las de las cajas o las de sus líneas de tendencia, por lo que todas las líneas de friends menores sí puede reaccionar, o sea, y si va a reaccionar, pero eventualmente el precio las va a atravesar como si nada, osea, porque digamos que la dinámica de acción del precio en cuando tienes una estructura nueva validada, esa estructura, digamos [00:08:00] que es como que se roba el control del mapa más reciente y empieza sus zonas a tener mucho mayor peso en la reacción del precio. Entonces, qué pasaría que si tú tuvieras líneas desde el inicio, tendrías que irlas diluyendo con el paso del tiempo.
+
+Speaker 1 (00:08:14):
+Y aparte de que te estorbaría porque recuerda que tú, por ejemplo, yo en este momento, yo ya tengo un pivote acá. O sea, porque ya rompió mi check, aunque sea por tantito, yo tengo que ser estricto muy estricto porque es la última parte de mi mapa, por lo cual yo tendría aquí estos pivotes. Entonces, qué pasa que nosotros quedamos que para platicar de los rats, [00:08:30] yo tengo que tomar en cuenta en este memento. O sea, oficialmente hemos platicado que hasta la siguiente línea de tendencia, por lo que si yo tengo aquí un rebote potencialmente hasta donde tendría que ver que podría caer mi precio, pues hasta la siguiente línea, no?
+
+Speaker 1 (00:08:46):
+Entonces esto es en este frame. Entonces en el free menor, seguramente voy a tener varias líneas que voy a poder aprovechar para trabajar con from mecer. Rompa, no reboten, pero vas a ver que la dinero en el mayor va a ser intentar completar este recorrido, por lo que las zonas que estaban antes [00:09:00] de esta parte del mapa, a pesar de que si las toma en cuentas como que si las reacciona, las atraviesa como mantequilla, o sea, acaba el, hay unas en las que si reacciona, pero en la gran mayoría se las lleva, por lo que es mucho más práctico directamente limpiar el mapa una vez que tienes un nuevo un nuevo pivote chiqui chi, o sea, sobre todo para cuestiones del rat, porque si no acabas teniendo deante líneas de más que cuando quieres gatilla en ese índice es que no me da el rat, no? O sea, está muy pegada, la zona chiqui chi,
+
+Speaker 1 (00:09:30):
+[00:09:30] Pero sobre todo, te los digo así, o sea, por qué se tomó este sistema? No se los he platico, tal vez como se formó, pero se formó y no les voy a exagerar con base en miles de operaciones en back y en vivo. Okey. Entonces, lo que vimos en la cuestión de la efectividad es que cuando, porque nosotros antes, sí, teníamos absolutamente toda la porque les voy a platicar rápidamente en los primeros tiempos de la creación del sistema forista nosotros, cuando creábamos un mapa, lo hacíamos [00:10:00] desde el inicio de la última vela disponible, okey, por lo que los mapas iban a cambiar si tenías la versión premium o la versión este gratuita de trade view, qué quiere decir esto? Que, por ejemplo, yo empezaba a trabajar acá y desde semana, yo tenía esto visible. Y por ejemplo, yo en días tenía desde el mero inicio también oose que aquí yo tenía mucho más zonas, okey? Cuando bajaba 15 minutos ahí, si ya no tenía tanta info, por lo que llegue el memento en el que ya a mi mapa no podía darme más este, [00:10:30] por ejemplo, aquí empieza, mira aquí vamos a marcar este es el inicio de mi, déjame marco este de mi frame de 15 minutos. O sea, a partir yo tengo información, okey? Y desde ahí yo trazaba todo el mapa, todo el mapa, hasta todo, todo lo teníamos, okey? O sea, ya cuando lo comparas en semanas o días, pues vas a ver que dónde está? Ah, pero espéreme que no tras esa línea,
+
+Speaker 1 (00:10:56):
+No la pinté. Espere, me deje, tengo que pintarla porque [00:11:00] ah, pues está en cuatro horas espéreme más fácil. Así
+
+Speaker 4 (00:11:08):
+No,
+
+Speaker 1 (00:11:08):
+Pu no la puso. No la puso. Vamos a bajar 15 otra vez a a,
+
+Speaker 4 (00:11:16):
+Vamos
+
+Speaker 1 (00:11:17):
+Para atrás, vamos para atrás. Vamos, vamos para atrás
+
+Speaker 3 (00:11:21):
+Le de la la casita de la de los dibujos. Ya siento no.
+
+Speaker 1 (00:11:26):
+Ah, pues sí, verdad? Ahí lo hubiera puesto a la derecha [00:11:30] mava may. Bueno, aquí vamos a ponerle en semanas. Vale, entonces fíjense cuando yo veo la historia acá desde un frente de semanas, eso es lo que tengo realmente disponible desde 15 minutos.
+
+Speaker 1 (00:11:42):
+Vale? O sea, no son tantas velas como en un fray mayor, aún así, aun así, cuando lo trazabas en el mapa, se dieron cuenta cuántas pantallas le tuve que dar hacia atrás para llegar este punto. Entonces, qué pasaba que, aparte de que era muy pesado terminar el mapa así te dabas cuenta que la gran mayoría de líneas, la gran, [00:12:00] la gran, la gran mayoría se acababan eliminando por las líneas de los strikes, okey, pero o sea, después de estudio, después de mucho, ba, nos dimos cuenta que justamente cuando digamos que la estructura subía de jerarquía, solía prestarle mucho menos atención a las menores. Entonces es como si formaras cuadrantes nuevos nuevos sectores. Entonces, zonas que tienes un nuevo sector es mejor, digamos que tomar la última parte del sector válida y desde ahí, mostrar las mapas de tu frame anterior, porque pasa algo muy curioso que ponele que yo tengo un montón de líneas acá arriba [00:12:30] de 15 minutos.
+
+Speaker 1 (00:12:31):
+Pero en cuanto el frente tiene una línea más importante en semanas, fíjate que toda la información que está del otro lado se diluye. O sea que a pesar de que sí reacciona como que nada más, como que hace rebos y demás, pero como si apenas fuera la primera vez que estuviera pasando, o sea, como si tuviera tuviera un vago, recuerdo. Pero la marca histórica no dejaba tanta tanto comportamiento en el precio. Nos dimos cuenta, de hecho, que ya para que nos valiera la pena el mapa bastaba antes de que les decías el último pivote. Nosotros lo hacíamos [00:13:00] desde el penúltimo pivote. O sea de cuenta que si ahorita estuviéramos así el mapa yo ubicaba el penúltimo pivote. Y desde aquí yo bajaba un frente de días, pero igual por la estadística de comportamiento y demás, nos dimos cuenta que era innecesario. O sea, por eso les decía que si de repente quisieras, quisieras tener un mapo algo más estricto.
+
+Speaker 1 (00:13:17):
+El problema de esto va a ser lo siguiente, miren para que van porque se tuvieron las decisiones cuando tú eres más estricto, cuando tú necesitas más condiciones que se cumplan para un método, pasan dos cosas. Por lo general, aumenta tu efectividad, [00:13:30] o sea de tantas operaciones que tienes al tu tener que esperar más convergencia de información aumenta tu rate de efectividad de percent de operaciones. O sea, a lo que si tienes un y, por ejemplo, cuando no le tan estricto, por así decirlo, tú tienes que te gusta un 60% de efectividad. Y resulta que cuando tú piensas hacer cada vez más estricto, este porcentaje casi siempre sube y sube mucho. O sea, por ejemplo, de dos 60, yo podría tener subir a un 70, uno 80, el problema de esto más bien aquí el la cuestión la [00:14:00] el ahora sí que el meollo del asunto decimos en México es encontrar el balance entre que seas lo suficientemente estricto para que se sigan ganando más de las que pierdas, pero no tanto para que se reduzca tu número de operaciones, porque ese es el otro fenómeno que pasa cuando tú aumentas lo estricto en un sistema que tu número de operaciones cae ca.
+
+Speaker 1 (00:14:20):
+Hay tremendamente okey tanto. Así que es como, no sé si les platica alguna vez el por qué nosotros somos técnicos y no fundamentales rápidamente se los comento porque es importante, fíjense [00:14:30] que nosotros para decidir eso. O sea, llega un memento de que nosotros pensábamos que entre más información, entre más cosas estuviéramos viendo, éramos más efectivos. De hecho, su analógico no es así. Oye, si yo soy más capaz de tener más info de estar más de los fundamentales y aparte de lo técnico y demás, pues yo debería ser capaz de tener mucho mejores strikes. No están de acuerdo o no?
+
+Speaker 5 (00:14:52):
+Sí,
+
+Speaker 1 (00:14:57):
+Híbrido exacto. Se semos sinceros. [00:15:00] Sería contra intuitivo pensar lo contrario, no? O sea como, cómo es que si manejo menos info sería más efectivo, pero que crean si hay más efectividad, pero tiene un costo. Entonces, como hicimos segan de cuenta que durante un periodo de tres años hicimos un vaca, vale, entonces en un period, hicimos a ver durante todo, por ejemplo, de a vamos a ver todo lo que eran las noticias importantes or. Así que lo que hubiéramos fijado nosotros para hacer una entrada, una salida. Y entonces lo dividimos entre tres grupos, no [00:15:30] el que era netamente fundamental, el que era netamente técnico y el que era fundamental más técnico, okey, o sea, pero tiene que ser en el mismo periodo porque se supone que en los mismos tres años que, o sea, cómo comparo algo así en una Logan de otra en tras no, no tiene que ser en el mismo periodo.
+
+Speaker 1 (00:15:50):
+Entonces, en el mismo periodo, íbamos detectando a ver estas entradas eran netamente fundamentales osea por notas de adquisición de de por fusiones nuevo, CEOs [00:16:00] este evenings, etc, etc. Otra era netamente técnica, que es lo que estamos estudiando nosotros. Y la otra era solamente entradas donde coincidían zonas técnicas más datos fundamentales. Por ejemplo, un una buena entrega de ventas, una buena entrega de ganancias en losings que coincidía con una ruptura de zona o que de repente está el precio corrigiendo. Y teníamos un agotamiento muy claro con figuras de reversión y que juntaba justamente [00:16:30] con que el precio venían caída, pero de repente en sus sí, demostraron que las cosas iban mejorando, no? O sea, es un ejemplo. Entonces, qué pasa? La que tuvo mejor efectividad de todas, o sea de, digamos que de de de 100 operaciones se ganasen más, o sea que tu era ma, mejor porcentaje de efectividad total sobre operaciones era esta, okey, esta fue la que más ganó, la que menos tuvo de todas puesta, okey?
+
+Speaker 1 (00:16:56):
+Pero entonces, por qué nosotros decidimos quedarnos con esta por los números? [00:17:00] Porque para que sean cuenta, pasaba lo siguiente, digamos que en esos tres años, por así decirlo, en esta teníamos 100 operaciones de las cuales la efectividad estaba sobre el percent no por así decirlo, en tres años. Mientras que en el mismo periodo en esta nuestra efectividad caía, digamos que quedaba sobre el 80 85 a 80, 75. Pues, pero a cambio, teníamos 300 o más operaciones. Entonces, qué creen? [00:17:30] O sea si a mí lo que me interesa, si yo ganase nada más por número de efectividad que también se puede, o sea, por eso les digo que el sistema que va siendo personal, okey, ahorita se los explico este, pero digamos que yo fuera un tráiler muy activo como lo somos nosotros, no que di estamos trabajando, cuál de las dos creen que me deja más dinero
+
+Speaker 2 (00:17:49):
+Técnico
+
+Speaker 1 (00:17:50):
+Técnico, té completamente técnico? Porque con estas vamos a redondearle que ganara 90. Pues vamos a hablar del 1% en este periodo. Es como que yo tuve 100 operaciones [00:18:00] de las cuales yo gané 90 y perdí 10. O sea que si gano el 1%, fueron más 90 menos 10, 10, okey, entonces se hubiera quedado con un más 80% de mi capital. Si solo hubiese arriesgado el 1%, mientras que con esta, o sea aquí, es un 80 neto porque son 100 operaciones. Vale? Mientras que en esta yo ganaba ahora sí que el perdía 80, perdón, ganaba 80 perdía 20, lo [00:18:30] cual me daba cuánto un 60 percent no. Pero por cada 100, o sea que esto, yo tengo el triple de operaciones. O sea que cuánto acababa en el mismo periodo 180, arriesgando el 1%, lo cual cremente pues se lleva de calle al rendimiento que me daba el ser más efectivo en cuestión global. Me explico, o sea, perdía mucho menos operaciones, pero a cambio tenía mucho, eh? También mucho menos operaciones. Entonces, [00:19:00] al final, pues para nosotros teológico fue, prefiero sacrificar un poco más de stop los a cambio de tener más dinero al final del periodo.
+
+Speaker 2 (00:19:09):
+Sí, también en fundamental y técnico, quizá puede ser un poco más agresivo. O sea, hay subir el tamaño de posición para
+
+Speaker 1 (00:19:16):
+Compensar exactamente si es, esa es otra que podrías ver que efectivamente, cuando tú tienes una efectividad más alta, podrías arriesgar más. Pero la verdad es que, siendo sinceros, los números no eran tan diferentes.
+
+Speaker 2 (00:19:30):
+[00:19:30] Claro, claro. Después depende, depende de cada uno si quiere estar más pegado a la pantalla o no
+
+Speaker 1 (00:19:36):
+Exactamente
+
+Speaker 2 (00:19:37):
+Lo
+
+Speaker 1 (00:19:38):
+No. Y la que acabó haciendo ahora sí que la cita del pastel, por la cual las definimos es que en cuestión de chamba esta me daba entre cuatro o cinco veces más trabajo. Por qué? Porque en lo técnico basta con que yo conozca las reglas, haga mis back y puedo trabajar en tantos pares como yo se como yo pueda. En cambio, si luego fundamental [00:20:00] y técnico, te tienes que volver casi casi experto en cada uno de los activos que trabajas. Estás de acuerdo? No porque tienes que estar al tanto influencias. O sea, si yo, por ejemplo, empiezo a trabajar con que te gusta este con dólar, pero de una manera fundamental. Entonces, qué tengo que ver ahora? Sí, que nóminas no agrícolas, tengo que ver desempleo. Tengo que ver este inflación. Tengo que ver este, eh, ahora sí que pues toda la onda no? Sí, [00:20:30] sí, me explico bonos este recesiones, guerras, o sea, todo, todo se vuelve una variable. Y el problema del fundamental es que hay ciertos datos fundamentales que te es muy difícil ponderar, okey, o sea, porque porque son tan poco comunes que es, por ejemplo, de pandemia, cómo mido el rendimiento? O sea, cuál es la decisión que debo tomar en pandemia?
+
+Speaker 1 (00:20:54):
+Como te das cuenta un paquete especial en el cual tienes que ver? Bueno, ahora tengo que ver investigación de haber ocupación [00:21:00] hospitalaria, producción de de vacunas este, como están los seguros médicos, etcétera. O sea, tienes que meterte más papel. Entonces que pasa que al final del cha de la chamba yo dije oye, me meto mucho más trabajo, pero también me meto mucho menos dinero. Entonces todo salió un como, oye, en esta importa un gorro, todo en verdad te importa un bledo todo lo que pase. Y sabes que es lo curioso que pasó que además de que estábamos mucho más relajados porque no teníamos que estar por eso [00:21:30] es que ustedes, no sé si lo han notado, pero ahora que están todos de que con el heidi con el todo eso, desde que decidimos ser técnicos, no nos no nos pega el fumo ni el fo porque directamente, si lo dice tuyo, no nos importa. O sea, lo tiene que decir la gráfica y parece magia, pero es más, yo les voy a poner el ejemplo. Si hubiera sido por fundamental, ustedes díganme si yo estaría en corto en bitcoin,
+
+Speaker 2 (00:21:51):
+No? Si no, claro,
+
+Speaker 1 (00:21:53):
+Es contra intuitivo por completo, porque todos los fundamentales te decían que iba a explotar el precio. Segundo, claro.
+
+Speaker 6 (00:22:00):
+[00:22:00] Sí,
+
+Speaker 1 (00:22:01):
+Bueno, lo técnico, o sea, en la práctica, nos ha demostrado que es mucho más asertivo que este. O sea, a lo que voy es de que el fundamental por si solo te daba el peor rendimiento de todos. En serio, el peor yo vuelvo a repetir, aquí es donde, digamos, nosotros teníamos como que el técnico. Y aparte tenemos el filtro del fundamental porque además de tener entradas buenas, tenía que coincidir con un dato fundamental para que fuera válido. No sé si me explico acá. O sea, aún así era al revés. No era de que lo fundamental y ya luego trataba de adaptar [00:22:30] lo técnico. Así no funciona porque los mapas no es como que ella salió la noticia y ahorita se acomoda todo el mapa para que la puedes ejecutar como veces, casi siempre al revés. Primero pasa lo técnico y luego pasa algo fundamental que valide lo que tú ya sabías que iba a pasar técnicamente
+
+Speaker 2 (00:22:46):
+Por igual, eh? El fundamental también lo podés aplicar cuando quere joiar, eh, algún tipo de producto? No? Porque si vos utilizas quizá técnico para una shitcoin por decir algo y quizá técnicamente [00:23:00] te está diciendo así, tienes una proyección enorme, pero es una chip con sin fundamental, no vas a hacer holding de eso, no? O sea exactamente más experimental.
+
+Speaker 1 (00:23:10):
+Pero digamos que el fundamental lo anals no para la toma de decisiones, sino para un filtro de saber si esto vale la pena o no o seaa por ejemplo, a nivel fundamental, es como si me dijera sabes que vinieron dos reggaeton y fundaron una empresa de finanzas y tienes que invertir acá.
+
+Speaker 2 (00:23:24):
+Yo tengo brother
+
+Speaker 1 (00:23:25):
+Tu equipo está de asco, no? Y por mucho que técnicamente me diga que es largo, yo sé que no tiene [00:23:30] un buen fundamento para que esto pase mi filtro. Vale, vale, vale, por fundamental que es una shit con exactamente es el fundamental. Dice que es una automático, no? O sea, pero para la toma de decisiones no. Osea, por ejemplo, de que, oye, estoy viendo una empresa de envidia y resulta que es que sí, o sea, sí, los fundamentales mueven el precio, pero ahí te lo voy a decir, es más, no te voy a decir John, esto lo dice John morge en el libro de análisis de los mercados bursátiles financieros. Y te dice que la gran maravilla de lo técnico es que automáticamente [00:24:00] todo lo fundamental queda descontado en la gráfica. O sea todo lo que pase fundamental, aunque tú no te enteres, lo acabas viendo en el comportamiento de la gráfica ejemplo rápido nosotros, cuando fue lo de que empezó la guerra de Ucrania contra Rusia.
+
+Speaker 1 (00:24:15):
+Bueno, Rusia que invadió Ucrania. Bueno, que están peleando los dos porque los dos tienen la culpa. De hecho, fue estados unidos este nosotros nos dimos cuenta en la gráfica, no en las noticias a. Caray. Cómo puede ser eso? Porque que creen tenemos un comportamiento estadístico [00:24:30] que tiene la gráfica. Entonces tú de repente veía ser el dólar y tú veías una gráfica que te demostr. Ahora sí que te decía mira aquí la probabilidad de que esto caiga es super alta, no por así decirlo, tú, el precio, tú, yo ya sé que tenían que caer. Y si sube, no podía subir tanto o en ciertas condiciones, no? O si baja, o sea, el hecho es un comportamiento así. Y de repente, cuando tienes un comportamiento que es por completo, anormal, o sea que sea china, como, es como un aumento de volumen y todo en una zona de agotamiento y de repente está está consolidando [00:25:00] la estructura en una zona donde no tendría que hacerlo en automático. Esto no es broma. De hecho, aquí esta está escuchando, pero estábamos en el gimnasio o sonó la alarma, vimos la gráfica y dijimos algo pasó, pero la gráfica fue la que nos dijo, o sea, no sabíamos qué, donde dice por qué? Porque el dólar se está comportando extraño. Y los índices también, ah, órale, qué hicimos en ese memento? Nada. Terminamos nuestra rutina, pa. Papá, llegamos, nos vayamos. Prendimos la computadora. Oh, muñeca, hay guerra. En serio? Le dieron el [00:25:30] nombre de otana la vela.
+
+Speaker 7 (00:25:32):
+Increíble. Increíble.
+
+Speaker 1 (00:25:35):
+Sí. Entonces por eso fue que, oye, en lugar de ser experto en noticias, mejor me vuelvo experto en el mapa que esto lo pudo repetir claramente y no como ahorita que me da risa, no que es la temporada de Expert en Twitter de que ahorita, por ejemplo, todos somos expertos entf no este la semana pasada, cuál era era en recesión? Era en inflación, no? Y así, entonces quedas, o sea, te das cuenta que es horrible [00:26:00] porque mira el hecho de que tú seas fundamental. Además, te obliga a caer en costos adicionales porque tú no puedes ser un tra adicional sin pagar datos. Así te lo digo, por qué? Porque si tú trabajas con datos libres, vas desfasado, o sea, ya para cuando sale la noticia, ya pasaron las cosas. Entonces aquí es donde tienes que empezar a comprar bueno, a pagar suscripciones a glas noor, o sea, varias cosas más o seaa de noticias que te la dan en anticipado, por ejemplo, aquí tú pagas para tener acceso a la información de, por ejemplo, cómo mueven [00:26:30] los fondos de inversión? Porque esos son las sus fundamentales que te interesa cuando se mueve esos fondos de inversión, tú tienes que andar, analizar. Y qué hizo? Qué movió? Por qué lo intentará? Por qué lo estaría intentando hacer? No?
+
+Speaker 8 (00:26:40):
+Y no es nada barato pagar eso.
+
+Speaker 9 (00:26:44):
+Sí, eso eso iba a decir que eso tiene un costo extra, tener inform privilegiada.
+
+Speaker 1 (00:26:49):
+Exactamente. Pues digo que sí, o si acabas incurriendo en gastos adicionales, vale. Y te voy a decir algo, el hecho de que tú pagas la información no te garantiza que tome una buena decisión porque vuelvo a [00:27:00] repetir esto es una guerra en serio, pero fíjense que es la maravilla y por eso fue que nosotros nos encantó lo técnico porque lo técnico es muy difícil de manipular porque para manipular lo técnico que se necesita, abre quien me dice en lo que piensa
+
+Speaker 9 (00:27:18):
+Que qué te está una guerra? No, no, no, pero eso
+
+Speaker 1 (00:27:25):
+Dinero, dinero encantan. O sea, exacto, si no hay [00:27:30] dinero, no, ahí te va a través de medios. Incluso los presidentes y demás mienten, nos manipulan. Ok, porque justamente de esto va, estamos jugando, todos somos una bola de tribus peleándose por los recursos. Vale, entonces no siempre te están diciendo la verdad. Te están diciendo lo que les conviene por su plan político económico, lo que sea, y no está mal porque así se juega el mundo. No? Pero la cosa es de que es muy difícil estar ahora sí que confiar ciegamente en un en un medio. [00:28:00] Pues okey, porque los medios son muy fáciles de manipular. Muy fácil que yo sea que es más, se lo voy a poner el ejemplo más claro. Y esto acaba de pasar, no se acudan cuando dijeron que habían aprobado los ctfs que según jaquearon este el tweet de la se
+
+Speaker 9 (00:28:15):
+Ah, así de fácil
+
+Speaker 1 (00:28:16):
+Es bro de fácil, o sea, menos de 144 caracteres hicieron que se perdieran chorro de lana, no de los que no eran técnicos. Okey, en cambio, tú para manipular el precio, necesitas [00:28:30] dinero. Entonces, si se puede manipular, pero no te sale tan barato como sacar una falsa noticia, ese twi ahí, cuánto las habrá costado? Alguien? Pues si una lana no, porque eso de que se te perdió la contraseña de gratis no fue, pero no, no se necesita tanto dinero como lo haces para que realmente muevas la gráfica. Sí que sí. Habían pensado en eso tan interesante, verdad?
+
+Speaker 1 (00:28:54):
+Cha cha cha. Pero pues, bueno, vamos al tema ahora. Sí. Entonces, con base [00:29:00] en eso, y de hecho tú lo dijiste también ustedes van a definir qué tipo de trailers quieren ser. Porque miren, yo creo que el tema, vamos a tener que posponerlo el otro porque este es muy amplio. O sea, vamos, vamos a hablar tanto como podamos eso. Pero qué bueno que de una destacamos este tema para que lo sepan. Miren, se acuerdan que platicamos que este sistema tiene que ser a la medida y esto porque es porque justamente cada uno de nosotros tenemos, hablemos de recursos, pero como recursos, me refiero al tiempo, vale? O sea, nuestros recursos son distintos. Por ejemplo, [00:29:30] bren, yo nos dedicamos de lleno a esto, por lo que tengo un recurso que se podría decir que prácticamente ilimitado para estar en la gráfica. Okey? Pero por ejemplo, hay personas aquí, ustedes no me dejaron mentir que están trabajando no y que oye, brother, me tengo que hacer un tiempo para escucharte porque tengo que estar en la oficina o tengo que ver proyectos y demás.
+
+Speaker 1 (00:29:48):
+Entonces no le podemos dedicar al mismo tiempo preción no, claro, claro. Y es más, olvídate de eso. Deja que tengas el tiempo que tengas la paciencia. Porque yo soy un friki que [00:30:00] puede estar horas frente a la computadora. O sea, en serio, puede estar horas y horas y horas y no me aburro, pero hay otras personas que tú las pones más de un rato y dices, ya odio, odio la pantalla, no? Entonces ya por eso este segundo no va a poder ser un buen er, nada que ver más. Bien, vamos a ver la efectividad que tenemos en cada ahora. Sí que estructura, o sea, es lo que vamos a hacer con el back testing y la vamos [00:30:30] a explotar al máximo para que, sin importar ahora sí que tipo de persona le se a cuestión de dedicar al tiempo, tú puedes ser rentable. Te voy a oponer este mismo ejemplo.
+
+Speaker 1 (00:30:40):
+Es más, ya lo dijimos ahorita, no? O sea, tú, yo tengo el de trescientas operaciones con un 80. Vamos a ponerle 300 operaciones con un percent de efectividad. Vale. Y tengo el vato que solo tiene 100 operaciones en el mismo periodo, pero tiene el 90. Qué crees que si yo tengo una buena administración, podrían casi ganar lo mismo. Ah, chis, cómo es esto? Sí, porque es un ejemplo. [00:31:00] O sea, yo, por ejemplo, sé que gano siete de 10. Entonces, para no arriesgarme tanto, yo decido arriesgar nada más el 100 por operación vales un ejemplo, pero resulta que este cuate, pues se gano nueve de días que pasa y yo arriesgo el 10.
+
+Speaker 1 (00:31:16):
+Claro. Pues va a acabar ganando mucho más. Plata, este no, pero qué creen? Como ven, aquí es donde viene un montón de variables porque también dice, pues este también puede arriesgar el 10. Sí, como ves, no, no es como que hay una fórmula fija porque ahí te va. [00:31:30] También hay personas que arriesgando un dólar, se sienten ansiosos. O sea que solo es un dólar y yo no los voy a mentir al inicio cuando estábamos empezando. Pues bren con un dólar se ponía bien intensa. Ok? Y hay personas que pueden poder en juego 1000 o 10,000 y están jugando y tomando el cafecito como si nada no. Y hay brotes las que con un dólar en la posición le está temblando la mano. No, osea, de repente, ya cuando llegas, si ves que tú puedes, está en menos $100, tu dices soy una bestia, [00:32:00] no? Y el otro diciendo si en qué no?
+
+Speaker 1 (00:32:04):
+O sea, métete más. Entonces ahí va o a cada rádar no, por eso les digo que uno no se tiene que adaptar al sistema. Y por eso es que yo estoy en contra de un portafolio de inversión así general, sin explicar este tipo de cosas, por qué? Porque justamente la, digamos que la el aguanta. La frustración de cada persona es distinto. Entonces, mientras yo puedo estar bien tranquilo diciendo oye, voy en menos [00:32:30] $5,000 que lo hemos hecho. De hecho es más, no es mentira, no hemos estado en menos 5,000. Y eso y hemos todo sin fallas, osea y no, y no te preocupas, no, pero hay personas que dicen no, yo voy perdiendo $500. No frn eso es lo de un chorro de y yo obviamente esto se va trabajando y demás, tú ustedes van ir este, digamos que evolucionando esa parte de la de del guante, pero no por eso quiere decir que estén, o sea, si tú te sientes cómodo, solo arr rizando el 1% y no más.
+
+Speaker 1 (00:33:00):
+[00:33:00] Quién tiene el poder de venir a decirte, no lo estás haciendo malo o tienes que arriesgar más, no así no funcione. Porque esto es un trabajo para toda la vida. O sea, si ustedes lo aprendan hacer bien, si ustedes la agarran el gusto, por qué razón lo dejarías de hacer? No. Entonces, en lugar de que sea de que, oye, yo tengo de un sistema esclavizando, yo dio mi trabajo, ahora lo hago en la casa y odio mi trabajo porque tengo que estar esclavizado, pero al menos ya soy mi propio jefe, ya no [00:33:30] más. Pero pues eso no está chido, no, yo digo que lo más cool es de que digas es que esto es como mi mi, como nosotros lo decimos, no es nuestro sudoku, pero que deja dinero. Entonces, si mejor te das cuenta que si tú le dedicas tres horas al día, lo acabas odiando. Pero si le dedicas uno, acabas bien. Pues mejor optimiza tu sistema a que en esa hora seas lo más rentable posible. Chica. Sí, que es lo que vamos a hacer con el bac sí,
+
+Speaker 9 (00:33:54):
+Sí, bye.
+
+Speaker 1 (00:33:56):
+Vale. Entonces, si tal cual, o sea, tiene mucha razón, realmente, cuál [00:34:00] trade es más rentable? Quién suave. Brother directamente el que se meta más dinero? No, pero también no es lo mismo que tú. Midas uner que empieza con dólares. Otro que empieza con no.
+
+Speaker 9 (00:34:11):
+Sí, claro.
+
+Speaker 8 (00:34:13):
+Sí.
+
+Speaker 1 (00:34:13):
+Entonces la cosa es que lo más importante para nosotros, por eso, para este punto va a ser enfocarnos en la efectividad. O sea, primero que nada en que, por ejemplo, de nosotros, vamos a empezar a medir las operaciones. Ya es memento de que lo platiquemos en bloques de 10. O sea, nosotros no vamos a medir la efectividad [00:34:30] de nuestro trading en cada operación. Eso es un error. Eso no se tiene que hacer. Ok? Porque porque justamente tú no sabes lo que va a ser el mercado. Nadie sabe lo que va a ser el mercado de ciencia cierta. Lo que vamos a hacer es trabajar con estadística y justamente con estructuras de precio. Entonces, gracias a esto, lo que vamos a hacer es que la efectividad del porcentaje de efectividad, busquemos que sea siempre mayor. Digamos que te le voy a poner así, tú podrías tener un porcentaje del hice rentable. Cómo se les imagina que podría pasar [00:35:00] esto
+
+Speaker 8 (00:35:03):
+Teniendo más rat?
+
+Speaker 1 (00:35:05):
+Exacto. Si mi ratio me da más de lo que pierdo, o sea, imagínense que yo hago operativas y tengo cinco ganadoras. Cinco perdedoras sea más cinco menos cinco, pero resulta que cuando gano, me voy al dos a uno. Y cuando pierdo, pues solo el uno, no. Entonces que pasa si voy a arriesgar el 1%? Bueno, si pierdo cinco y estoy arr, rizando el, pues perdí el por ci. Vale, no [00:35:30] sé por qué se lo estoy así. Perdón este. Pero si gano dos, cuánto gané
+
+Speaker 10 (00:35:35):
+El 10
+
+Speaker 1 (00:35:36):
+El 10, por lo que el por 100 es un 10 menos el cinco, una así ganando nada más. La mitad de las operaciones. Acabo sumándole un caso más extremo. Yo podría tener, obviamente, no sería algo que yo haría para nada del mundo. Pero qué tal si mi efectividad fuera nada más del okey? Pero constante quiere [00:36:00] decir que de nueve pierdo nueve y gano una y aun así podría ser rentable. Tal vez yo no lo haría. Vuelvo a repetir. Pues, qué pasa que tal si yo voy buscando siempre, siempre, siempre en una operación que me dé 10 a uno 10 a uno 10 a uno y pierdo nueve, pero cuando gano una por, resulta que son 10 menos nueve, pum, aunque sea mísero. Pero acabo ganando una no. O sea, a lo que, bueno, está tan loco porque de repente, qué tal si tú vas buscando la de 20 a uno?
+
+Speaker 1 (00:36:30):
+[00:36:30] O sea, se puede, pero ahora no es lo mismo, es que no son costos como se los digo. O sea, el costo no solo va en la inversión, o sea, a partir de ahora, también me gustaría que ya no vean como operaciones perdedoras, sino simplemente son operaciones negativas. Porque porque tenemos algo que son paradigmas muy negativos con respecto al dinero. Y como venimos sobre todo en Latinoamérica, generalmente ya sabemos de que nos han programado para pensar que el dinero es difícil de obtener [00:37:00] en verdad. Entonces nos han enseñado a que se trabaje duro, no a que se trabaje inteligente. De hecho, ustedes díganme si no es cierto, pero cuando tú quieres algo y es que quiere un un che deportivo, y qué te dicen? Pues dale duro un chle duro trabaja más fuerte, el lugar que te digan ah, pues pié, cómo invertir empale cómo generar más, no, si le les voy a decir esta frase, en verdad que a también cuando la escuché, me quedó bien marcada.
+
+Speaker 1 (00:37:23):
+Y es la siguiente, si trabajar duro fuera el camino de ser exitoso, todos los obreros traerían Mercedes Benz, [00:37:30] okey, y no es así, vale, entonces, así como tienes un costo de inversión, o sea, vamos a ver de que estos son inversiones. Sale una negativas como un vendedor. Pues, o sea, no sé si alguien sabe de ventas, pero un vendedor trabaja con estadísticas osea también. Y qué creas? La estadística de un vendedor es mucho peor que en el trading. Okey, eh? Les voy a platicar casos, no? Por ejemplo, tú en ventas, tú sabes, sabes que yo de cada 10 cu, cuál es que visito dos me compran. Entonces tú cada vez, [00:38:00] o sea, como vendedor, vas y ofreces algo y te dicen que no, un buen vendedor no dice ah, pues ya dijo que no, ya nadie quiere. Nadie va, quiere mi producto, me voy a la casa, sino la dice uno, y va al siguiente, no dos, y va al siguiente tras y cada vez que le dicen que no aumenta la probabilidad de que el siguiente le diga que sí, okey.
+
+Speaker 1 (00:38:18):
+Y ellos así trabajan y viven. Si alguien tiene experiencia con alguien de ventas, díganme si no es cierto. Así no, obviamente hay productos que se de venden mejor que otros, no? Bien, pues las inversiones pasa lo mismo. [00:38:30] Pero la ventaja de acá es que nosotros vamos a trabajar con una estadística mucho más alta en alguna ocasión. Uno, un compañero de ustedes que ya ni sabemos de porque se fue por la vida a ser feliz, se dedicaba originalmente a jugar poca de manera profesional. Okey? Y él estaba fascinado con esto cuando vimos todo esto porque dijo es que, sabes, es como el podcast, pero pero incluso con mejores estadísticas, porque fíjate, yo, cada vez que juego una mano, yo veo la mano y yo sé qué estadística tengo. Y con base en eso, apuesto. [00:39:00] Y sabes cuál es la estadística más alta que yo espero en una mano para apostar fuerte ustedes, qué número creen que me haya dicho de del uno al 100 percent?
+
+Speaker 1 (00:39:13):
+No me dijo 30% volle okey, o sea, cuando no te acuerdas. Sí. Bueno, bueno, ya este, este cuate del percent dijo yo tengo una mano que me daba el percent de ganar ahí donde apostaba fuerte porque es una mano muy [00:39:30] fuerte. Entonces, pues cuando conoce el 30, dice pues esta cosa me da parte, o sea una estadística más alta. Pues está más divertido, no? Vale. Bien, entonces ya ya platicando eso también tenemos un costo adicional que es el costo anímico. Okey, no es lo mismo que tú ganes un poquito menos. O sea, vamos a hablar del costo anémico, no de gasto, no de ganancia económica, pero tú puedes ir, digamos que ganando de a poquitos. Pero imagínate que tú ganas nueve de 10. Cómo te vas a sentir al final de [00:40:00] tu bloque? Te vas a sentir estresado, frustrado, poco realizado. Es poco probable no porque digas ah, pues se me fue una.
+
+Speaker 1 (00:40:07):
+Y ya en cambio, si tú vas con la estrategia de que oye, a lo mejor yo voy buscando rats el 51, no tal vez, pero en lo que tú eres rentable y lo haces varias veces que pa, qué sentiría ustedes? Cómo creen que se va a sentir que pierdes nueve para ganar una? O sea, si tienes una una fortaleza alona si la aguanta. Pero si no te va pegando muy duro, [00:40:30] por lo que mi recomendación al menos al inicio es que se acuerdan que por eso nosotros empezamos cuál es el rate de comienzo para nosotros un año al uno, el uno uno que es el mínimo, okey, para que para que así podemos, digamos que sacrificar un poquito el rate, pero para disparar primero la efectividad, o sea el chiste, el primer paso ya para que operen en real es que primero trabajemos en ahora.
+
+Speaker 1 (00:40:55):
+Sí que en back back back back back y filtrar para que la efectividad por bloque de 10 sea [00:41:00] la mayor posible. Y conforme te acost costumbre, se que hay operaciones perdedoras y que sepas que no pasa nada en verdad no pasa nada allí. El memento en que ella no te importe el resultado de una operación porque sabes que al final del bloque lo es más osea los que han hecho back. Te das cuenta que cuando son bloques muy, muy, muy mal logos, te sueles sacar cinco de cinco, no? Y y rara vez pierdes, o sea, cuando llegas a perder, no es tanto o sea porque se queda como que balanceado, o sea, alguien ha hecho back que acá con los números
+
+Speaker 11 (00:41:30):
+[00:41:30] Y
+
+Speaker 1 (00:41:32):
+Bueno, bueno, la cosa es esa. Y conforme tú llegas a ese primer paso ya después te vas acostumbrando y ahora al revés, tú empiezas a forzar mejor las ganancias del rat a cambio de que a lo mejor sabes que yo llego un memento en que gano el percent no de 10. Pero después, ya gracias a mi baptising me doy cuenta que podría tener trades en el cual a lo mejor fíjense, les voy a poner este brinco del bajo al 60, pero resulta que mi ratio ahora [00:42:00] promedios del tres a uno. Díganme si económicamente esto no sería mucho mejor que con el 80.
+
+Speaker 1 (00:42:08):
+Sí. Pues ahí va. Gano ocho, pierdo dos es un más seis. Y como me siento menos cómodo, digo, digamos que voy, vamos a arredondo a poquito. O sea, si te sientes así cómodo adelante, pero que es del uno al uno, no uno a uno, pero después voy al brinco en el que gano solo seis de 10, pero cada vez que gano son tres a uno. Entonces es qué pasa? Son seis menos cuatro. Cuánto es [00:42:30] cha? A ver si gano seis de 10, quiere decir que gano más seis y pierdo cuatro. O sea que de este menos cuatro si a riesgo el 1%, tengo un menos 4%. Y estas seis las gano, pero ganando el tres a uno. Entonces seis por tres es 18, no 18 menos cuatro. Acabo ganando un 14 porcien ahí. Claro, arriesgando el [00:43:00] uno 100. Entonces fue poco más del doble. Y eso que estoy perdiendo más operaciones ya se dan cuenta.
+
+Speaker 1 (00:43:08):
+Sí, sí. Entonces es lo que vamos a empezar a atacar. Pero bien, esto es para darle la fórmula porque vamos a ahora sí que a darle presión. Vamos a hablar al inicio del tercer periodo de la gestión de riesgo del order book. Y justamente quiero que tengan esto en mente para empezar a fijarse primero van a opera en real, todo es normal al uno uno, pero conforme empiezan a [00:43:30] ver los números, la idea es que se trasladen a este tipo de operaciones, vale, idealmente que se queden cerca del percent, porque eso te permite jugar con el capital de riesgo y con el capital compuesto de una manera hermosa, vale, pero pero, pero pero sepan que no hay una fórmula única, tienen que depender más. O sea, las preguntas que se tendrían que hacer es, bueno, cuánto tiempo le tengo? Le pienso dedicar o sea, y para esto les voy a pedir que hagan un ejercicio en verdad todos háganlo en su tiempo libre y en lugar de ser reactivos con su vida, [00:44:00] sean creativos.
+
+Speaker 1 (00:44:01):
+Qué quiere decir esto? Que en lugar que toman decisiones con base en lo que les está pasando más bien, empiecen a modelar lo que les gustaría que pase como es esto, o sea, en lugar que digas, oye, pues fíjate que a mí yo me estoy dando cuenta de que si le dedico cada vez más tiempo al trading, pues gano más. Pero pues ahora me vuelvo esclavo de ella, no, eso sería reactivo, no de que yo me doy cuenta que estoy más tiempo en la gráfica y gano más. Entonces, la respuesta lógica de ser alguien si fueras alguien reactivo, pues sería, pues, si quiero más dinero, [00:44:30] pues le tengo que dedicar más tiempo. No tan tan en cambio, alguien creativo sería más que es el primer paso que yo haría también ahorita ya cuando perdemos en real es qué tipo de trailer me gustaría hacer? Osea, por ejemplo, cuánto tiempo me gustaría llegar a trabajar a mi?
+
+Speaker 1 (00:44:45):
+Esa sería la primer pregunta, quería no hasta cuánto tiempo le quiero dedicar a la gráfica al día? Le quiero dedicar ocho horas porque a mí me gusta, yo conozco gente que esas siembras no es mentira. O sea que les encanta el traba, uno de ellos, mi suegro, ellos les encanta el trabajo. O sea, y [00:45:00] tienen que sentir que están mucho tiempo trabajando. Si tú les quitas tantito de trabajo, se les nota la incomodidad, okey? Entonces ese tipo de personas estarían felices con que tú pones ocho horas brother yo. Y entonces, qué vamos a hacer que una vez que tú defines que tú quieres hacer esas ocho horas? Ah, bueno, ahora sí, vamos a hacer el back y todo lo necesario para que esas ocho horas te generen tanto como se pueda. Pero póngale que son más, más. Les voy a poner un ejemplo real. Cuánto tiempo creen que le dediquemos bre y yo a las gráficas al día [00:45:30] tomando en cuenta que se lo trataba principal?
+
+Speaker 1 (00:45:35):
+Cuánto? Cuánto dijeron? Yo digo que dos, dos, quién dice vamos a la quila tres. Nada más que menos dos, tres, sólo de análisis de gráfica, sólo de análisis de gráfica, eh? Ah, sólo solo de anal. Tres, tres, tres horas, una hora, se van a [00:46:00] vos una hora. Dijeron por ahí, dale, cuánto tiempo le dedicamos al día de análisis? No de alarmas y de ejecución media hora a lo mucho no minutos, 15 minutos, dependiendo la el número exacto, dependiendo el número gráficas, 15 minutos a 30 minutos, por qué? Porque los mapas ya están. Entonces nosotros, cuando despertamos, sólo actualizamos los mapas que ya tenemos. Y entonces, qué hacemos? Actualizamos mapas porque se nos fijamos a lo último, [00:46:30] en serio, cada vez que vemos nosotros, oye, voy a trabajar con bitcoin, es más así literal. Voy a decir cuál es nuestro nuestro día a día? Cha chacha cambiamos está viendo demográfica todavía, verdad?
+
+Speaker 1 (00:46:42):
+Sí, sí, sí, por qué no cambiaba día. Ahí está. Entonces empieza mi día. Entonces empezamos y a ver qué está haciendo bitco a ver semanas. Ah, mira, papa, rebotó la caja. Tenemos tal tal tal estructura. Podemos hacer esto ahí, tal el volumen o que ya luego tengo que hacer en semanas. Todavía no. Okey, hay listo. Sea días [00:47:00] que hay que hacer en días aquí rompió papá, dónde estaba el objetivo? Ah, no. Pues, fíjate que el objetivo de esta cuña nos lleva pam a esta zona. Esta es misión objetivo. Sea que ve que va a ir por acá. Entonces ahorita tengo algo que hacer en días. No se tengo a lo mejor. Fíjate aquí tengo un pool. Entonces podía hacer pa pa. Entonces, mientras el precio no llega esta zona o no la rompa, yo no tengo nada que hacer. O sea que voy a poner una alarma en este punto y ya alarma en este punto alarma en este punto en días acabé y otra alarma acá para que más adelante.
+
+Speaker 1 (00:47:27):
+No se me olvide, ya caben días en cuatro horas. [00:47:30] Qué tengo que hacer? No? Pues, a ver, tengo la zona pa pa aquí me rompió el check. De hecho aquí yo ya tenía una línea, pero desde días, por lo tanto, en otra, la de cuatro horas, pan, pan, aquí está mi check. Tengo check roto o algo a ver. Aquí va pan. Apenas va a romper el check. Entonces, mientras no rompa acá o no rompa acá a mí no me importa. Ya se dieron cuenta. Y yo empiezo hacer a ti gráfico. O sea, aquí está mi caja. Entonces yo sé que la caja es una resistencia, okey, en este memento y tengo divergencias de continuación. Ah, entonces fíjate aquí tengo [00:48:00] dos escenarios, primer escenario en el primer que vaya acá, vaga la divergencia y tengo un rechazo. Pam, continuación buscaría corto la segunda que haga esto mismo, pero en la caja, de hecho, hasta desde aquí ya tengo mejor mi zona de stop. Ya vieron, no importa dónde rechace, mientras sea, entre este punto y este punto y mi stop, dónde va a quedar pasando la caja? Okey, la siguiente sería que se rompiera la parte de de abajo. No se que rompa por acá. En este caso, yo entraría en corto y con las estrategias de holding se acuerdan? Yo estaría entrando en corto con stops por arriba de esta zona, idealmente por acá, [00:48:30] si se acuerda, no la que vimos de cada vez que haga él
+
+Speaker 8 (00:48:33):
+Sí, va corriendo el che.
+
+Speaker 1 (00:48:36):
+Exacto. Entonces que hago aquí nada más sería alarma, alarma y alarma para eso. Si les digo que yo, si ocupo mucho la de los premios, o sea, lo que más me encanta de los premios es el back testing y que tienes un montón de alarma en sello así tan tan okey. Ya
+
+Speaker 8 (00:48:52):
+Te da
+
+Speaker 1 (00:48:53):
+Exactamente que te da 30,000 barras. Eso sí. Por eso les digo para el bac, creo que
+
+Speaker 8 (00:48:58):
+Doble no.
+
+Speaker 1 (00:49:00):
+[00:49:00] Ay, yo me quedé que eran 30,000. Pero con eso estas que estás mega sobrado, eh?
+
+Speaker 8 (00:49:04):
+Claro. Porque por decir en cinco minutos te puede decir uff.
+
+Speaker 1 (00:49:09):
+Sí, nombre, de hecho. Además, no lo necesitas. Ose también ose para hacer tarea. Está bien, fíjese, ya acabamos en cuatro horas. No, pa, pa. Entonces, listo. Ya tenemos eso en cuatro horas en una hora que hay que hacer
+
+Speaker 1 (00:49:22):
+Y fíe yo hasta donde lo bajo. No, porque hasta en 15, yo ya tengo mis zonas. Entonces yo no hago nada hasta que llegue algunas de esas zonas. Yo ya las delimité ya las marqué [00:49:30] pa. Pa, pan, te vas tranquilo y ya acabe bitcoin. Cuál sigue pam? Y cuánto tiempo me me tardé? Y ahorita luis hice lento porque platicamos, no. Entonces me tardé cinco minutos. Podría analizar 10 pares que así fuera necesario. Y es una hora, no? Y te digo, no te tardas cinco minutos. Pues más que, ah, mira, va a hacer esto o esto va a hacer esto. Esto mete con el peso mexicano. Este el escribe al revés. O sea, es dólar, peso mexicano. Pero entonces, porque les platico esto porque entonces, en vez de que [00:50:00] belleza esto, no, esto, esto estuvo, pero milimétrico chavo.
+
+Speaker 8 (00:50:04):
+Ah, con me volaste la cabeza.
+
+Speaker 1 (00:50:10):
+Magia. Pero esta entrada se dio, y esto es lo que vamos a trabajar en el tercer mes
+
+Speaker 1 (00:50:20):
+Porque fue por todo esto, ya vieron o sea, para o ya le van a agarrar la lógica de acá. Pero miren, todo estaba, pero medid [00:50:30] acá. Bueno, entonces, qué es lo que les digo como reactivo que esto es primero digan, sabes a mí que trailer, me gustaría hacer el que estaba ocho horas porque les vue a repetir que nosotros le dediquemos 30 minutos. No quiere decir que eso sea lo mejor. Sepan que en su inicio, nosotros le dedicábamos muchísimo tiempo. Por eso es que ya no lo hacemos. Pero nos fue muy bien en ese primer tiempo porque estábamos todo el día, pero hacíamos escaping, o sea, qué es eso que estábamos operado entre cinco y un minuto? Okey? O sea, por ejemplo, aquí estuviera abriendo otras operaciones en largo [00:51:00] y luego aquí estuviera buscando cortos y etcétera, o sea, estuvieras pegándole, no? Entonces inclusive yo les digo algo, si a ti te gusta en ocho horas trabajar definitivamente sac sacarías mucho más plata que lo que nosotros sacamos.
+
+Speaker 1 (00:51:13):
+Dábamos dándole 30 minutos, okey? Pero aquí el punto no es de que lo hagas solo por el dinero. Hazlo por un estilo de vida. Entonces, mejor enfoca en qué tipo detenido te gustaría hacer. Osea, cuánto tiempo, sabes? Por ejemplo, dos, tres horas a mi no se me hace mucho, sobre todo si vas comenzando ahorita. Ya se me hace mucho, porque digo [00:51:30] que voy a hacer tres horas no sino esperar. Ok, pero en su momento, ose, tu puedes estar dedicándole todo ese tiempo y alegre y a gusto y que sea super rentable. Pero si eso te hace feliz, ahí es. Pero si tú a la hora estás harto y ahora por compromiso y por reacción, ahora tienes que estar ahí cinco horas pegado. Pues brother eso. No va a estar cool. No, esto va a formar un triángulo simétrico. Por cierto, este bueno, entonces, qué es?
+
+Speaker 1 (00:51:56):
+Qué tipo de tri quiero hacer? Cuánto tiempo lo voy a dedicar? No? Pues fíjate que le quiero dedicar [00:52:00] tres horas al día. Perfecto. A qué hora lo vas a hacer? Okey, de una vez, vamos a platicar un poquito de la elección de los activos. Vale, no, pues, fíjate que yo quiero trabajar, porque si tiene que ver mucho, tu puedes trabajar al hora que quieras. Pero dependiendo al hora que trabajes, son los activos que puedas o no trabajar. Yo te voy a o poner un ejemplo. Sabes que yo quiero trabajar a las 11 de la mañana de 11 a dos. Perfecto. Y qué quieres trabajar, eh? Ya contra dólares. Este australiano [00:52:30] no puedes brother. Ah, caray. Por qué no puedo trabajar? Si que me lo va a prohibir algo. O sea, no es de que te lo prohíban, pero es que la bolsa está cerrada y el volumen si se mueve, pero va a ser muy bajo, entonces no te conviene operar específicamente ese par no?
+
+Speaker 1 (00:52:46):
+Ah, no. Pues entonces, qué? Qué voy a trabajar? Es la ventaja de crypto? No que crypto es 24 siete. Por eso es que nos encantó. Tú te podías levantar a las tres de la mañana. Lo hacíamos conoci. Conocíamos lo del sueño multi fico y operábamos a las dos, tres de la mañana. Por ejemplo, sépalo ustedes que un tiempo que [00:53:00] estábamos con muchas loqueras dormíamos muy poquito y nos despertábamos a las 11 de la noche y nos quedamos operando hasta las cinco. Nos íbamos al gimnasio y demás. Okey. Y entonces operábamos y nos encantaba. Y es un parque exacto. Las libras, las libras son fabulosas en la madrugada. Y es un activo que a mí me encanta. O sea, en serio, parece crypto y le pegas y no manches. O sea, esta cosa te da unas ganancias muy buenas. Pero qué creen? Tiene un es más hasta para ese crypto? Díganme si no
+
+Speaker 1 (00:53:30):
+[00:53:30] Libra contra libra contra dólar. Y se parece mucho también la libra contra el bien. Bueno, la cosa es de que tienes un problema para que tú agarres los mejores movimientos de la libra es a las dos de la mañana de México. Entonces, por ejemplo, hoy a mi me encanta, pero la quiero trabajar ahorita. No vas a poder, mira el lateral. Entonces esa es la otra, cuánto tiempo quiero trabajar? A qué hora quiero trabajar? Y cuál es el nivel [00:54:00] de presión con el que yo me siento cómodo? No hay un nivel de presión ideal. Es el que a y en verdad aquí el punto es que te sientas cómodo. Entonces, si tú te sientes cómodo arriesgando solamente el 1% de la cuenta, cada operación es ahí. No te presiones. No importa que el pitch loco de vicies del cinco al 10, no importa porque el chiste es que sea algo que pueda repetir y repetir.
+
+Speaker 1 (00:54:22):
+Yo te voy a decir algo. La magia da a venir en el capital compuesto cuando tú aprendas a capital, que lo vamos a ver en la parte de gestión cuando tú aprendas por el capital compuesto, [00:54:30] la gestión de riesgo y ahora sí, como optimizar los números con los resultados de tu back testing, ya no te importa realmente cuánto arriesgues. Porque más que nada, estás trazando un mapa hacia el éxito, no, osea, sabes que con estos números a lo mejor meter un poquito más, pero lo voy a disfrutar un montón. Osea, de qué te sirve de que, por ejemplo, diga, sabes que con estos números en tres años, me puedo renunciar de todo. Tengo deudas ya por completo. Saldadas, tengo casa nueva y demás. No se más un proyecto nada loco, no? De qué te sirve decir en [00:55:00] vez de tres años? Me voy a gastar seis meses, pero a los cuatro ya está tronad no, ya lo odias.
+
+Speaker 1 (00:55:07):
+O sea, ya exactamente, o sea burnout por completo. Entonces no, no, en verdad. Yo les digo que cuando incluso hagan los ejercicios y demás en el memento en que te sientas un poquito harto, se párate de la gráfica. Vete a hacer otra cosa porque son de las cosas que te llevan a hacer errores cuando tú no estás disfrutando lo que estás haciendo, empiezas a hacerlo más por fuerza. Y empiezas a dar [00:55:30] pasar por alto cosas que son importantes para una operativa. Vale? También pasa lo contrario si estás harto, pero también si estás muy, muy entusiasmado, o sea que te digas hoy con todo y te sientes así súper acelerado también mis recomendaciones que no peren porque uno entra en estado temerario y acabas abriendo cosas con un riesgo que dices oye, según eso el riesgo me me dice que me tengo que esperar. Dices no, no, yo quiero operar.
+
+Speaker 1 (00:55:55):
+Y esto está lateral, no aquí ya rompió corto y ch y te empieza a botar, no? Entonces [00:56:00] el chiste es empezar a trabajar en una disciplina, vale? Y que lo vean más como algo divertido, algo que se hace paso a paso, pero en lugar de que también solo reaccionan a lo que les di, diga la realidad y acaben haciendo trading como el mercado quiso que ustedes lo hicieran, sea al revés en la que diga, sabes que estos tiempos son los que estoy dispuesto yo a hacerlo para que me sienta a gusto en estos frames. Y también que tomes el de tú conocerte y saber, por ejemplo, a ti te gusta hacer entradas super analizadas o [00:56:30] quieres hacer las super extremas, no? O sea, a lo que voy que también trabajas bajo presión porque no es lo mismo trabajar en un frente de cuatro horas en el cual, por ejemplo, ahorita yo tengo 26 minutos para que cierre la vela. Entonces tengo 26 minutos para analizar el mercado para ver qué pasa a ver qué pasa. Papá. Hay algún fundamental que me interese? Cómo está el volumen? Cómo está el, cómo está en prince menores? Cómo está en mayores? Tienes bastante tiempo? No? En cambio, si tú gatillas en de un minuto, pues tienes un minuto para [00:57:00] andar decidiendo qué va a pasar? No exactamente para estresar
+
+Speaker 9 (00:57:06):
+Más rápido todo.
+
+Speaker 1 (00:57:07):
+Exactamente. Tú podrías verlo solo como holding. Sabes que yo no quiero ser un trade activo de entrar día. Yo quiero hacer puras sesiones de holding listo. Vas a trabajar con velas semanales o diarias? No? Entonces dime si tú trabajas en velas de 15 minutos, cada cuanto tendrías que ver la gráfica
+
+Speaker 9 (00:57:25):
+Cada 15
+
+Speaker 1 (00:57:27):
+Cada 15 minutos sería lo ideal, no, sobre todo cuando [00:57:30] llegues a una, o sea, la respuesta correcta es más bien cuando llegue al punto de de interés, no, porque cuando me llega un punto de interés, no debería viendo la pero ponle que ya llegaste al punto de interés y ya te sonó la alarma. Entonces, a partir de ese me momento, si tú vas a que te en 15 minutos cada 15 minutos, tendrías que estar viendo qué pasó para saber si ya es momento de entrar o no, verdad?
+
+Speaker 9 (00:57:51):
+Claro,
+
+Speaker 1 (00:57:52):
+Claro. Mientras si yo trabajo en velas diarias, pues cuando lo voy a tener que ver, pues una vez al día, entonces yo ya sé que, por ejemplo, [00:58:00] yo pongo mi alarma y a las seis de México que ya está cerrando, ya pongo para ver cómo cerro cómo abrió la siguiente, no ahorita ya es horario del sevillano ya es a la cinco, no. Bueno, entonces tú, ya sea es que horario las cinco, entonces tú no ves gráficas más que a las cinco. Entonces, a las cuatro o 50, tú pones tu alarma y suena, te sientas con tu cafecito y ves la gráfica y tienes todo el tiempo del mundo. Entonces también eso lo tienes que pensar porque ningún trao es mejor que el otro. Yo creo que más en el buen trailer es que ya se conoció a sí mismo. Ya vio cuál es el modo [00:58:30] de trabajar. Tiene una estrategia y a partir de ahí le importa un bledo lo que le diga todo el mundo porque ya solo hace lo que ya sabe que le funcione. Chica chi.
+
+Speaker 9 (00:58:40):
+Sí, sí, sí, sí.
+
+Speaker 1 (00:58:43):
+Ahí viene en la magia. Y también por esto mismo de una vez a otra pregunta que siempre es muy común que nos hagan que es, oye. Y entonces, con cuánto? Cuánto necesito de dinero para vivir de esto? Y aquí la respuesta es bien amplia es, depende. [00:59:00] Porque les voy a poner un ejemplo. Yo nos vamos a responder esta les gusta. Entonces vamos a poner, oye, yo, cuánto necesito para vivir al mes? A ver, pues yo necesito, yo, yo, yo, al menos yo creo que unos dólares no vamos. Va. Entonces, qué capital necesito para vivir? O sea, para que me rinda esto, depende, ahí te va, depende de tu efectividad y tu número de operaciones. Ah, [00:59:30] chis, cómo es esto? Sí, porque ponle, les voy a poder. Un ejemplo que yo tengo una efectividad del percent y tengo 30 operaciones al mes. Es un ejemplo a, por entonces, con eso, si tengo 30 y tengo 30 horas, sí.
+
+Speaker 1 (00:59:42):
+Que 30 operaciones más fácil, ustedes vayan al porcentaje. A ver si son 70 percent de efectividad. Quiere decir que yo voy a estar con un 40 percent de efectividad? No? Entonces, cuánto arr riesgo yo por operación. Vos, les voy a poner un ejemplo que yo gane, que yo arriesga el 10%, que es el modo mercenario, [01:00:00] no? Ah, ok, si yo tengo tres ahora sí. Que 30 operaciones al mes o bueno, lo que sea, olvídense de esto porque importa más la efectividad. Pues yo tengo que hacer que el resultado de esta operativa me de este capital no? O sea, por ejemplo, si yo sé que tengo un 70 percent, cuántos dineros necesitaría para que me genere estos 2000? Ah, pues justamente, digamos que yo tengo todos mis ratios, me dan al uno uno y es el [01:00:30] percent. Entonces está diciendo que son más 70 menos 30. O sea que sea un 40 percent. Entonces aquí es x. Ahora sí que representa a que el percent de x es igual a dólares. No, chica chi.
+
+Speaker 12 (01:00:49):
+Sí. Ajá.
+
+Speaker 1 (01:00:51):
+Entonces, ahí va el numerito. Cómo que qué? El número me da que represente 40 que su 40 100 me represente. [01:01:00] Ah, pues vamos a hacerlo. Regla de tres. Bien fácil. Si es al percent, qué número es al 100? Pues para esto multiplicas y lo divides entre 40. Vamos a hacerlo por entre necesito dólares. Okey, no es [01:01:30] tanto, verdad? Pero esto es una gestión muy, muy agresiva. Ahora te digo, sabes que yo apenas estoy empezando. No te pases, no voy a arriesgar eso carnal. No seas pasado de lanza. No, entonces no, yo voy a arriesgar el percent. Ah, entonces qué? Si yo arr riesgo el 1% por operación igual gano siete de 10. Pues entonces necesito un número. Te vamos a ver si es ah, y cuánto estoy generando aquí? [01:02:00] No, ajá, a siete menos tres son. Entonces, qué número es a 100? Entonces tendríamos que hacer la misma operación por 100. Y luego so dividirlo entre cuatro, necesitaría $50,000 para poder vivir del trading con esas. Esta con esas estadísticas? Sí, sí,
+
+Speaker 13 (01:02:27):
+Sí. Okey.
+
+Speaker 1 (01:02:30):
+[01:02:30] Entonces los números se pueden lograr, pero justamente tienes que pensar en eso. No? Osea, qué cantidad me gustaría a mí tener para vivir? Vale, entonces, qué cantidad tendría que yo estar rodeando y con qué números osea para que también no se hagan castillos en el aire? No de que no yo el primer mes lamín eso no pasa si eso es un trabajo. Y todos los arquitectos no salieron de la carrera y construyeron un puente de inmediato, no ose empiezan trabajos más pequeños en lo que agarran confianza, experiencia y ya le van dando, osea, la ventaja del trading [01:03:00] es que tú eres tu propio contrincante, tu propio jefe, tu propio todo. Entonces aquí la mide la que tú vayas ganando. Expertise, puedes ir agarrando trades cada vez más complejos. Tan tan osea aquí no hay nadie que te diga si te pago, no te pago, tú te pagas o te cobras tu solito. Vale. Pero con estos números, ya puedes empezar a ser más realista de que, bueno, a lo mejor yo ahorita que me siento cómodo. Pues que camino es el que que que pasos tengo que cumplir para que yo pueda vivir netamente de esto, no?
+
+Speaker 1 (01:03:28):
+Y como ven, no está tan [01:03:30] peris. O sea, para que se den una idea en un, pues alguien hecho te testing de cuántos bloques salen más o menos al mes. Pero bueno, yo se los voy a poner más o menos más o menos. Si tú trabajas en una hora, más menos te va tardando uno a dos bloques al mes. Vale, ponle que uno vale, si trabajas en cuatro horas, te va a dar un bloque cada uno o dos meses, o sea, tardas más. [01:04:00] Pero por ejemplo, en 15 minutos sale de uno a dos bloques a la semana. Entonces no es lo mismo. Vamos a poner que fue igual un bloque. Qué quiere decir con esto? Que esta dinámica la puedes replicar? O sea, vamos a ver que en todas, en todas en todas te dirá ahí te va pa que se entienda. Si yo trabajo en cuatro horas, yo sé que un bloque me va a tardar dos meses, vale? Si trabajo en una hora, me va a dar un bloque un mes. Si trabajo en 15 minutos, un bloque me lo va a dar en [01:04:30] una semana. Okey, entonces, qué pasa? Hablemos con este mismo número en el cual yo tengo que en necesitar este capital. Pues resulta que en el mismo período es mucho más tardado, no? O sea, porque si necesito dólares al mes y yo, por ejemplo necesit estaba $50,000 para vivir con esto en cuatro horas, cuánto dinero necesit estaría realmente para trabajar en cuatro horas? Pues $100 no?
+
+Speaker 1 (01:04:52):
+O sea, para qué? Para que, como lo voy a cobrar cada dos meses estadísticamente. Pues yo he visto que cuando me pague, pues me pague una cantidad que me permita vivir esos dos meses. No es un [01:05:00] ejemplo. O sea, no son los números así cerrados. Obviamente, si la hago en una hora, pues necesitaría menos capital, no? Por qué? Porque cada, digamos que en el mismo período, yo tendría el doble de operaciones. O sea que necesito menos dinero porque aquí en un mes cumplo los números que dijimos, este sería el del ejemplo. Pero si luego con este resulta que es la cuarta parte, no? Entonces que pasa 25 serie si trabajo en este con esa efectividad, okey, o sea también, como ven, [01:05:30] yo quisiera, puedes acelerarlo bien, cañón? No, pero eso no necesariamente sea el camino ideal el que yo te recomendaría. O sea porque okey, oye, yo voy con este, pues con este visto menos capital y todo el asunto, pero qué crees? O sea el tiempo, la frustración y todo que necesito para trabajar en un frente de 15 minutos es también cuatro veces mayor que la de una hora. Entonces tú, digamos que lo puedes pagar de dos maneras, no? O lo pagas en estrés y frustración o lo pagas en dinero, no?
+
+Speaker 9 (01:05:59):
+Sí,
+
+Speaker 1 (01:06:00):
+[01:06:00] Ocas y todo esa numeroso. O sea, para. Y entonces el punto aquí, yo les recomendaría, yo sé que a todos nos brillan los ojos, el de que no. Pues yo quiero la que me dé más. Yo quiero hacerlo la de un minuto, porque un minuto me saca un bloque de uno a dos días. Entonces, qué pasa si son dos días? Y vamos a poder que fue a la tercera parte de esto. Pues necesito menos no como dólares, okey? Pero entonces estás hablando que necesitas 15 veces más presión que aquí. Y esas 15 más, estas cuatro ya son 60 veces más [01:06:30] presión que en una hora. No?
+
+Speaker 9 (01:06:32):
+Claro.
+
+Speaker 1 (01:06:36):
+Entonces, por qué? Porque soy lo exact, es como hacer ejercicio. O sea, no es lo mismo que yo venga hoy. Y sabes qué? Necesito hacer 10 repeticiones al día y me meto tanto de proteína, no tan, tan por así. Si así no funciona el ejercicio, por ejemplo, así no funciona. Yo no tengo una proteína, pero como quiero poner mi mama, el primer diago, cuatrocientas [01:07:00] operaciones, no? O sea, cuatrocientas levantamientos y listo al día siguiente. No te levantas.
+
+Speaker 9 (01:07:07):
+Sí, sí.
+
+Speaker 1 (01:07:09):
+Y entonces de que sirvió no así lo generaste un rato. Pero pues a partir de ahí ya te quemaste. Entonces el chiste es encontrar el balance de lo que ustedes quieran, no de lo que el mercado les dé. Entonces, hay que empezar a decidir cuánto tiempo quiero operar, a qué hora quiero operar? Qué tipo de presión me siento cómodo? Porque estas son las respuestas que te van a decir, bueno, cuánto tiempo quieres operar? Te va a decir [01:07:30] más o menos qué tipo de mercado? Porque, por ejemplo, si tú te sientes cómoda operando en friends muy pequeños, puedes a lo mejor darle en crypto o en acciones a la apertura, no forex o este asunto. Oye, pero acciones no es muy bueno en pequeños porque la volatilidad no es muy alta. Entonces, si tú quieras trabajar así muy pequeños acciones, no te va a servir o bien dme,
+
+Speaker 14 (01:07:53):
+Eh? Pero en los bloques solo es operado una un solo activo,
+
+Speaker 1 (01:07:59):
+Eh? [01:08:00] Yo hablo el bloque. Sí, sí, tienes
+
+Speaker 14 (01:08:01):
+Variados activo?
+
+Speaker 1 (01:08:02):
+No, no, no es que ejemplo,
+
+Speaker 14 (01:08:04):
+Si siempres en una hora listo, eh, un bloque te sale un mes, pero es un solo activo, cierto?
+
+Speaker 1 (01:08:11):
+Eh? Es que depende, porque ahí te va cuando hagamos back testing. Pues entonces el backing son un solo activo, o sea, para medir la efectividad, pero ya en la realidad, tú óperas distinto. Nosotros, de hecho, eh, también es otra cosa que tienes que ver que tanta complejidad te sientes como de trabajar ahí. Te voy a poner un ejemplo. Imagina que solamente peras bitcoin [01:08:30] ha, pues lo ideal ahí es que podrías hacerlo lo siguiente o que operes solo en el frente que mayor tiempo te dé. O por ejemplo, sabes que yo tengo un un portafolio híbrido. Qué quiere decir esto que tengo un portafolio que es para holding, pero también tengo un portafolio. Entraría. Okey. Entonces esa es mi primera manera la que lo complico, pero no para mal, sino que pasa que yo, cuando tengo que tomar decisiones de estructuras para holding, lo hago solo en ciertos frames e ignoro los demás.
+
+Speaker 1 (01:08:57):
+Pero mientras no pasen estas cosas, yo estoy trabajando en muy, muy [01:09:00] pequeños en el mismo activo, pero con otro sistema de reglas. Porque porque vamos a descubrir en el back testing que el comportamiento de un mismo activo suele cambiar cuando cambiamos de frame para que se parece mucho. Pero digamos que tienes gatillos que son específicos para ciertos frames, ciertas estructuras funcionan mejor en ciertos frames pa que va. Entonces, qué pasa que esa sería la primera al que me siento cómodo a lo mejor de inicio, digo, no sabes que mejor solo agarro bitco en una hora, porque si lo empiezan a combinar de lo que veo en cuatro y en una hora me hago bolas, [01:09:30] por así decirlo, no, ya después te sientes cómodo que de hecho yo creo que va a ser lo siguiente para ustedes porque ya vieron que no están complicado. Osea, es más que nada seguir las reglas.
+
+Speaker 1 (01:09:39):
+Pues sabes que ya me siento cómodo para llevar un portafolio por un lado, para mis monedas en holding, que ahí lo ideal sería que lo hicieras en una cuenta parte no en una que no sea la misma de de de entraría, okey, pero llega el memento que lo podrías hacer en la misma si tú eres organizado. Por ejemplo, yo en vainas hago lo de todo porque te permite tener operaciones independientes [01:10:00] una de otra, vale, porque hay lo que se llama margen cruzado, margen aislado, etcétera. Pero por ejemplo, si tú solo opera, hace en cuán fury no podrías, porque te voy a poder un ejemplo. Imagina que, por ejemplo, en semanas se te dio una condición de entrada en largo, vale, y tú estás en largo, bien feliz. Pero ya cuando estás en intra día, te da una operación en corto. Yo no puedo dejar una abierta y la otra también, sino que tendría que reducir por fuerza la otra si me explico, o sea, no puedo tener un largo y un corto abierto a la vez.
+
+Speaker 9 (01:10:28):
+Ah, [01:10:30] sí, sí, sí.
+
+Speaker 1 (01:10:31):
+Y en muchos brocas, no se puede de una vez se los digo, no te no se permiten hacer estas órdenes. No se permiten. Pero, pero de hecho ahí en forex, sobre todo, no te lo permiten. Estás super prohibido. Si tú lo haces, te puede cerrar la la cuenta, incluso. Vale. Pero qué puedo hacer? Ah, bueno, pues entonces, en cuán fiero puro puro entrar día, ahí está. Porque ahí puedo abrir para arriba a pa largo. Está fácil. Pero para holding luego en vainas, luego en coin b, luego en beats o etc. [01:11:00] Sí, me explico ya después de eso, digamos, ya me siento cómodo. Entonces, como ves, tu bloque ahí no está combinado, sino por así decir, lo sabes que yo tengo una efectividad de bloque, pero en portafolio de holding y otra, digamos que tengo otro blog que no, que no tiene nada que ver con este, pero que es para entraría.
+
+Speaker 1 (01:11:20):
+Vale. Pero después imagina que ya lo cumplo más. Y sabes que yo ya no solo trabajo bitcoin, sino trabajo bitcoin eter lacoin, lo que sea que me d. Vale, [01:11:30] entonces ponle que eso va a ser mi operativa entraría. Y ahí si va a estar combinado, o sea, yo puedo trabajar, por ejemplo, yo go a ti yo en 15 minutos. Pero si me da entrada, éter, entro en éter. Si me da entrada en bitcoin, entro en bitcoin. Si me da, entra tal cual voy a poder ciertas reglas que les voy a platicar más adelante, no porque se a la exposición global. Pero ahí sí, mi bloque queda combinado. De hecho, cuando yo vi a las 10, pude que tenga dos de bitcoin, una de éter, una de cardano me explico no, lo que no debes hacer es combinar bloques cuando [01:12:00] son, por ejemplo, de mercados distintos.
+
+Speaker 1 (01:12:02):
+O sea, si yo pongo mi bloque de crypto combinado con mi bloque de forex, no me conviene. Por qué? Porque el hecho de trabajar en bloques es para dos cosas. La primera es que tu efectividad estadística sea más alta, vale? O sea que la puedas trabajar mejor. Pero la segunda es que puedas hacer adecuaciones en el sistema. Okey? Porque justamente tú vas aprendiendo cómo se comporta el lo que invito para que sea una idea. Nosotros llevamos un [01:12:30] registro del bloque general. Pero aparte cada una, tenemos una función para que, por ejemplo, yo tengo bitco en card o laico ni demás, pero cada vez quebra una operación, esas mismas operaciones, las pongo a su vez en otro bloque que solo me ayuda a medir la efectividad, o sea, yo, pero mi bloque y tanta no me importa que sea de chile, no lo posible de crypto, pero a su vez, yo voy, por ejemplo, en el primer bloque, tuve tres operaciones de bitcoin, dos de cardano dos de tal no importa.
+
+Speaker 1 (01:12:54):
+Pero aparte esas tres operaciones de bitcoin, yo las pongo en su propio bloque de bitcoin hasta que complete 10 [01:13:00] para que para que yo pueda medir la efectividad de mi operativa justamente en ese activo en ese frame, si me explico para que para que, de ser necesario, yo haga ajustes o adaptaciones en el sistema para aumentar la efectividad, okey, en cambio, si lo tengo todo revuelto, es como que, oye, tengo tres de oro, tres de bitcoin, tres de acciones y una de índices y se pierde el bloque o se gana, no importa, no puedo trabajar muy [01:13:30] bien con esa información, sino lalo. O sea, sino no voy contando 10 de oro 10 de tal aparte porque, o sea, yo hago una implementación en el sistema, pero no puedo hacerlo así porque no sé si eso funciona solamente en el oro en éter y tal si me van siguiendo el hilo ahí.
+
+Speaker 9 (01:13:45):
+Sí, sí, sí, como que va, son marcados diferentes. Pues variamente pero
+
+Speaker 1 (01:13:52):
+Que creen suena más complicado de lo que es porque en la realidad es tan fácil como que así se las voy a poner tú debes tener una hoja de Excel para cada [01:14:00] activo que trabajes tan tan ok. Y ya en la operativa real. Yo, si lo que hago es que yo pongo reglas de bloque operativo, o sea, yo no me gusta andar operado en varios frames a menos que ya ten. Bueno, es que tenemos ya la estrategia. Cuando lo vean, te va a permitir trabajar en cualquiera, no, pero lo que voy es que digamos que tiene que estar, tiene que ser casi del mismo activo ese bloque, o sea, el bloque, por ejemplo, que nosotros trabajamos día a día, yo lo trabajo así, no de que es bitco nos da, no nos da este [01:14:30] éter orale nos da cardano orale nos da lo que tú quieras, no?
+
+Speaker 1 (01:14:34):
+Y por qué? Porque casi todas las operativas en todos esos pares es la misma. Vale? Obviamente cada una de ellas tiene sus propias reglas. Entonces yo, lo que hago es que yo, al final de el día, de manera tradicional, ya cuando termina el bloque, nada más ve la efectividad. Y si hay algo que analizar, lo analizas. Pero además, o sea, eso es el bloque general operativo. Pero como les digo, además yo tengo una propia hoja de Excel en donde llevo el registro de todas las operaciones de solamente bitcoin [01:15:00] de todas las operaciones solamente cardando de todas las operaciones solamente en lacoin, por qué? Porque así me permite tener conjunto de reglas específicas específicamente para cada activo, por lo que eventualmente voy a acabar siendo mucho más efectivo en cada uno de esos pares. Sí que sí.
+
+Speaker 9 (01:15:19):
+Sí, sí, sí. Y
+
+Speaker 1 (01:15:20):
+Les digo, no es lata porque la gran maravilla es que tan fácil como registrar van a ver, o sea, los que ya lo han hecho, es difícil hacer el registrar una operación.
+
+Speaker 15 (01:15:28):
+No, eso
+
+Speaker 1 (01:15:30):
+[01:15:30] Más que nada, es la disciplina de inicio, no en el que no. Pues no está acostumbrado a hacerlo
+
+Speaker 9 (01:15:39):
+Rellenando datos.
+
+Speaker 1 (01:15:40):
+Exactamente. No. Y ya después, gracias a la magia de Excel solito te ayuda a ver los resultados. Entonces, a lo que voy ya para terminar, disculpe, pero es que esto es importante porque es como me gusta tener tipo de pláticas porque yo siento que te pone los pies en la realidad, no? O sea, no es de que oye en una sola operación, te vas a hacer millonario. No, eso puede pasar. No es imposible, [01:16:00] tampoco es imposible que te gans la lotería, pero yo creo que no sería responsable basar mi mi futuro financiero en que me ganen la lotería. No? Entonces vale, más un trabajo que sea con un plan. Entonces, para esto, las matemáticas te ayudan y van a ver que no son comp ose, cosas complejas, si no bastante comprender de dónde viene a dónde va el dinero. Y también, por ejemplo, estos cálculos qui hicimos no son tan en la realidad porque yo siempre les voy a decir que tenemos que retirar menos de lo que se gane.
+
+Speaker 1 (01:16:29):
+Porque si [01:16:30] no vas a ser esclavo de siempre la misma cuenta, o sea, si yo, por ejemplo, para los dólares que dijimos no, si yo voy a trabajar de cuatro horas y yo en necesito $100, si yo retiro todas mis ganancias toda la vida, voy a ganar lo mismo. Están de acuerdo? O sea, porque los y retiro los dos los que serían no, y lo dividen dos meses y otra vez al siguiente mes. Empiezo otra vez con los 100,000. En cambio, si yo no retiro todo, sino que una parte la voy dejando a que se sume al capital, sea hace algo que se llama capital compuesto. [01:17:00] Porque, por ejemplo, aquí estábamos hablando de es del 80 percent, no? O sea por 60%, perdón a no eran 40, no 40 en el resultado que platicamos, bueno, 40% 30, pero no es lo mismo el 40 100 de 100,000 que el percent de 101 de 102,000 de 103,000. O sea, cada vez ese porcentaje es mayor. Entonces llegue el memento en que cada vez necesito menos dinero para ganar más o más bien cada vez gano más haciendo lo mismo porque mi capital se va sumando, vale, sí, sí. O que inclusive [01:17:30] yo podría decidir trabajar cada vez menos, eh, ahí vale el ejemplo a nosotros de que trabajamos un montón de días ahora, pues estamos dedicándole 30 minutos. Y con eso estamos incómodos.
+
+Speaker 1 (01:17:40):
+Vale, claro. Entonces mi invitación para ustedes en esta sesión es de que no imite a nadie a nadie ni entre ustedes menos a nosotros. O sea, nos pueden hacer preguntas y darse una guía, o sea de algo que que vean que quieran reflejar en su tipo de trabajo. Pero en verdad la chamba es personal, por lo que si tienen que decir cuánto tiempo le quiero [01:18:00] dedicar, sin importar la edad, sin importar nada, yo quiero trabajar una hora al día se puede. Pero para eso tienes que trazar primero un plan. Nada es imposible en verdad. Créanme lo nada es imposible. Es imposible cualquier sueño. Si no le pones un un plan, o sea, si cualquier ahora sí que objetivo que tenga sin un plan, es un sueño guajiro nada más, no. Pero si tú lo pones en verdad, no es imposible. Y pues tienes que empezar a ver qué pasos te llevan a ese tipo de vida. Y en el trading es mucho más fácil porque, oye, yo quiero trabajar una hora al día. Y yo le hizo tanto capital. [01:18:30] Ah, bueno, entonces mi objetivo es llegar el memento en que pueda vivir de esto oose a lo mejor de inicio, dices brother, yo no tengo $50,000 ahorita para darle no, pero puedo empezar con 50. Okey, entonces vas viendo cómo op optimizar para que cada vez te dé un poco más de rendimiento. Y entonces con el capital compuesto, ustedes saben cuál es la máquina, la magia del capital compuesto. Nunca hecho esa cuenta
+
+Speaker 9 (01:18:55):
+Se va a sumando todo.
+
+Speaker 1 (01:18:58):
+Sí, es que ahí te va, vamos a hacerla un p. [01:19:00] El último capital, sí, es que vamos a hacer un ejercicio 10 meses. Digamos que cada mes sacamos el percent les late. Sí. Entonces, si yo tengo 10 percent, pero ese de $1,000, okey, yo tengo $1,000. Y entonces cada mes yo voy a sacar 100. Entonces, si yo retiro esto 100 al final de los 10 meses, cuánto dinero había ganado? Pues 1000 no, [01:19:30] sí, porque son 100 por días, no $1,000. Pero qué pasa si yo, en lugar de retirarlo cada mes y ahorrarle y tenerlo ahí abajo cada vez que ganaba estos 100, se lo sumaba este? Pues vamos a hacer el ejercicio aquí. Tengo la gráfica ver mes uno por o sea que es el percent, ahí está mes por ya son, [01:20:00] ahí está. Al final del 10º, terminaría con dólares. Cuánto fue de más? Pues fueron no, ahí te p tres
+
+Speaker 9 (01:20:22):
+100% más
+
+Speaker 1 (01:20:22):
+Montón más, no haciendo exactamente lo mismo. La diferencia es que en lugar de retirarlo, lo volvía a sumar al capital. [01:20:30] Y entonces, al final, pa, vean todo esto fue extra podcast.
+
+Speaker 9 (01:20:38):
+Sí.
+
+Speaker 1 (01:20:39):
+Entonces por eso les digo que ya cuando veamos en gestión de riesgo, dicho por ahí, ya ya sabe, no, o sea, pero tenemos un sistema justamente que te permite que va retirando, pero va sumando a capital compuesto ya aparte, más cre eran un colchón de protección, pero eso lo vamos a ver después. Vale. Entonces hasta acá ya tuvimos una. No fue la el tema original al día siguiente, disculpe. Pero si iba a entrar de relleno, porque esa [01:21:00] et tapa dos, y tenemos que ver todas las figuras de et tapa dos este. Pero a ver de esto de tipos de gestión de tipo de trade y demás, alguien tiene comentarios, dudas o algo así? Algo que quieran saber ahorita es el mejor memento, no? O sea, porque prefiero que lo sepan desde ahorita y no que lleguen ya. Ahora, si haciendo una mega chamba para hacer rá y que la realidad que esperan no se ajusta en la realidad, no,
+
+Speaker 2 (01:21:23):
+Yo tengo una consulta, eh? Cómo? Cómo mal manejas el tema de la [01:21:30] cómo se dice la selección de activos? O sea, cuál son los activos? Cuál, como decis este es el activo que hay que tra o este es el que me gustaría en base aquí a volumen volatilidad que porque hay una cantidad de productos increíbles en mercado.
+
+Speaker 1 (01:21:45):
+Si tenemos una sesión de eso por completo, pero te los voy a platica. Primero que nada, la primera cosa que yo tomo en cuenta es disponibilidad. O sea, me refiero al tiempo, o sea, por ejemplo, yo quiero, lo voy a trabajar. A qué ahora lo podría trabajar? O sea, es algo que te tienes que preguntar un activo, o sea, por ejemplo, bitcoin [01:22:00] 365 días forex de lunes a viernes, okey, pero abre los domingos, acciones de lunes a viernes, pero depende de cada bolsa, okey? Y el horario es menor, o sea, no es lo mismo la bolsa de valores que que la de forex vale, primera, una vez que ya, digamos que selecciono algo que se ajuste a mi horario y que tenga volumen la hora que yo trabajo, el segundo es justamente esto, la liquidez. Yo solamente opero mercados líquidos. Por [01:22:30] qué? Primero que nada, porque se van a fijar ustedes que un mercado entre más líquido sea menos manipulable es por qué?
+
+Speaker 1 (01:22:38):
+Porque como les dije para tú manipular una gráfica, necesitas dinero, por lo cual si tú te metes a un mercado en donde hay mucho dinero para que lo pudieran manipular, tendré que mover muchísimo más capital, por lo que ya no lo hace cualquiera. Pa, qué va? Esa es la segunda, vale, después de eso, o sea de la liquidez, yo me fijo siempre en la facilidad de operativa [01:23:00] osea, porque, por ejemplo, para acciones, tienes que abrir un broer en cierto lado, poseerlas en a otro lado para crypto es más fácil para forex, osea. Es como que la operativa, pero para mí es mucho más importante el volumen que maneja ese activo, o sea, la capitalización del mercado. Pues okey, porque ahí te va a mayor capitalización del mercado, hay menos manipulación y por lo tanto, van a notar que el trabajo técnico es mucho más preciso. O sea, curiosamente, ustedes vean el oro, pero tú puedes trabajar el oro casi [01:23:30] casi milimétrico. Vale, mientras que mercados menos líquidos como el de acciones, les voy a poner un ejemplo aquí rapidito ya para que no está tan largo. Chequee. Si yo abro el oro, vean cómo se ve cuando bajo de frame. Okey, esto es un minuto en oro. Vale,
+
+Speaker 1 (01:23:53):
+Súper completita la gráfica, si lo notan.
+
+Speaker 9 (01:23:57):
+Sí.
+
+Speaker 1 (01:23:58):
+Ahora vamos a abrir [01:24:00] Walmart. Así se ven un minuto. Okey, esto es inoperable en un minuto. Sí,
+
+Speaker 9 (01:24:11):
+No,
+
+Speaker 1 (01:24:12):
+Vale, no tienes absolutamente liquidez necesaria. O sea, comparación del oro, Walmart no venden nada. Pero obviamente el oro es un mercado infinitamente más líquido. Miren esto es aún ahora aquí. Obviamente este no es el el oficial como tal, pero de hecho está horrible. Espérame esto [01:24:30] tampoco a ver la bolsa de nueva York que era aquí. Bueno, aquí se ven una hora aquí. Se ve en un minuto aquí ya se ve más completo. Pero vean, no sé si alcanzan a ver la gráfica. Osea, estos son aperturas y cierres de mercado. Pero miren, es más incompleta, osea. A pesar de que es más líquida, te das cuenta de que hay menos participación en el mercado en esta gráfica? Sí, sí, sí,
+
+Speaker 9 (01:24:52):
+Sí. Sí.
+
+Speaker 1 (01:24:53):
+Entonces, qué pasa? Son más accidentadas. Y entonces, qué pasa que además, no es lo mismo en el que yo, por ejemplo, [01:25:00] un mercado muy líquido bitcoin, o sea, tú te vas a bitcoin y mira qué pasa. Chequee la barra de precios. Okey, chequee la barra como va. Si yo más cco más. O sea, si lago más grande, fíjense que cambia hasta centavos, no?
+
+Speaker 9 (01:25:19):
+Sí, sí, se divide más.
+
+Speaker 1 (01:25:22):
+Okey, miren, punto 10. Va un centavo de diferencia. Okey, aquí ya brinco. Y qué pasa que entre más líquido este un mercado [01:25:30] tiene menos algo que se le conoce comore el espre es el Lord book. O sea, donde está el Lord book, que son estos acá, digamos que es la última orden disponible. Y la siguiente orden, por qué no está aquí las órdenes?
+
+Speaker 16 (01:25:48):
+Mercado
+
+Speaker 1 (01:25:49):
+Abierto. Ya no lo di aquí. Decía antes el espre. Pero bueno, les la separación, la diferencia de valores entre en el bus en las límites. Tú dejas la última orden que está pendiente para [01:26:00] venta. Y la última orden que está pendiente para compra. Ok, osea, si yo quiero comprar aquí, me aparece el último precio pendiente. Si yo quiero vender, aquí está el último precio. Ahora sí, que tal cual si. Se explica, si me explico, osea aquí yo vendo aquí, yo compro. Entonces es como un libro de orden en el que, oye, si yo me quiero deshacer de algo, yo te lo estoy ofreciendo este valor. Si yo quiero comprar algo, yo estoy ofreciendo tanto por este activo y a la separación entre estos dos se le conoce como spread, como ven, elre en bitcoin va a ser muy chiquito. [01:26:30] O sea, de repente brincó mucho, o sea aumento, pero es, o sea, es poquitito. Miren, o sea, aquí de repente puede un centavo. De repente brincó a como a $4. Ya lo vieron.
+
+Speaker 16 (01:26:42):
+Mm-hmm.
+
+Speaker 1 (01:26:43):
+Es como un espe porcentaje. Entonces pasa algo que entre más líquidos un mercado, hay mucho más compradores y vendedores. El se reduce un montón, por lo que prácticamente si yo compro al mercado aquí, se va a comprar en esta zona o se va a quedar ahí muy pegadito vale. [01:27:00] Y tú, cuando vas a operar en un mercado menos líquido, elre aumenta un montón, por lo que si yo compro acá, podría no ejecutarse aquí, sino ejecutarse por acá o por acá,
+
+Speaker 1 (01:27:13):
+Okey, porque hay menos liquides. Y eso te lleva dos problemas. Imagina que yo abrió una operación muy chocha, pero había poca operación yo mismo puedo desplazar al mercado porque ponle que yo, por ejemplo, cuando yo quiero comprar aquí, si yo quiero ahorita vender 10 bitcoins, seguramente hay quienes me los van a vender. [01:27:30] Vale? Pero imagínate que yo voy un mercado en el de los mustangs, no, yo quiero vender 10 mustangs, pero resulta que en el mercado solo hay ahorita tres. Pues yo los voy a vender 10 y pod se voy a desplazar todo el precio porque no hay la liquidez suficiente para que aguante mis órdenes. Les voy a platicar en alguna ocasión cuando en qué fue en man en los tiempos originales de mana, yo moví el mercado horrible. Y ahí aprendí a la mala porque movió una posición algo fuerte, pero en un mercado que no estaba nada líquido en ese entonces, entonces yo de repente vendí pum y vio el bajón, pero que pasa [01:28:00] que no todo se te venda en la misma orden, sino que has de cuenta que yo quiero vender, por ejemplo, 100 coches. Vale, pero aquí hay dos, aquí hay tres. Aquí hay uno, aquí hay 10. Aquí hay 40. Entonces que pasa si yo pongo venta al mercado de 100? Pues irá, bueno, vendo. Ah, pero aquí solo hay dos. Entonces, bajo de precio aquí me vende tres aquí me vende uno aquí me vende 10, aquí me vende 40. Y así se va hasta que acabe de vender los 10. Pues yo, en lugar de vender en este precio, se acaba bajando, bajando, bajando, bajando. Y entonces tu precio promedio de venta fue [01:28:30] mucho menor. Y me explico
+
+Speaker 2 (01:28:32):
+Pregunta y viga. Sí, sí. Qué es una duda que tengo hace un montón de tiempo, eh? Si bien el precio también se va manejando por el order book, no. Y las eh limites CE o las by también está el precio relacionado, eh, a la capitalización de mercado. Entonces, por ponerle que de repente hacemos desaparecer todas las limit by no. Y la siguiente, la siguiente [01:29:00] venta que vos podrías comprar está el precio muy arriba, como si fuera al doble del precio del que estado, o sea, vos compras y el precio salta el doble, eh? Se supone que para llegar al doble de precio de un activo, debería duplicarse la capitalización de mercado. Pero si el el order book está vacío, o sea como, es, esa relación
+
+Speaker 1 (01:29:20):
+Es que es una dinámica de comportamiento porque ahí te va para que yo pueda comprar algo. Alguien lo tiene que vender. Hablemos de coches. Vale, yo tengo un coche y yo quiero [01:29:30] comprártelo en dólares. No? Vale. Y la capitalización del mercado de ese coche te dice que esto cuesta $1,000? No, pero imagina que, como tú dices, nadie te lo quiere vender. Y hay un cuate que te dice bah, yo te lo vendo, pero yo te lo vendo en 10,000. Oye, pero la capitalización del mercado te dice que cuesta 1000. Sí, pero nadie te lo está vendiendo. Yo te lo vendo en 10,000. [01:30:00] Si me explico, es algo de oferta o demanda. Pues ahora tú pensarás, si es un producto que de repente todo el mundo quiere solita la oferta y la demanda va a ser que la puja, te lleve el precio para allá de una manera orgánica. Pero si eres nada más, tú el que te aferras a comprar ese coche en ese memento, a ti, a ti, a ti te va a costar 10,000,
+
+Speaker 16 (01:30:22):
+Claro,
+
+Speaker 1 (01:30:24):
+Chica chi.
+
+Speaker 1 (01:30:26):
+O sea, a lo que voy, eso es algo muy difícil que pase en el mercado de [01:30:30] una manera orgánica, porque justamente la dinámica de de oferta y demanda te lleva a empujar a que no, no hay espacios tan huecos cuando no hay interés, vale? O sea, si hay interés, se llenan. Porque pues la gente, o sea para que haya esa capitalización, es porque no solamente lo tiene una persona, sino hay un montón. O sea que en lugar de esta, a lo mejor el gap no brinca de 1000. Pero si brinca 1100, no, que el siguiente te dicen no, yo te lo vendo. Y la capitalización del mercado te dice que cuesta esto porque ahorita es el número de personas que tienen, es más, eso justamente pasa en los mercados. Pocos [01:31:00] líquidos se imagina que solo hay 10 coches en el mercado y de esos 10, de repente los 10 de arriba no lo quieren vender. Entonces, de repente parece uno que yo te lo vendo en oye, pero la capitalización del mercado dice que cuesta esto porque hay 10 personas que lo tienen y les costó $100, por así decirlo. No es un coche muy barato de los chinos nuevos. No es un coche radio controa. Ah, bueno, pues está chido. O sea, te cuesta eso porque solo hay 10 de 10, lo tienen. Pero si tú no lo quisieras, pues ese sería el costo [01:31:30] en ese memento, pero como tú me lo quieres comprar a fuerza, yo ahorita te lo oferta. Pero en
+
+Speaker 16 (01:31:35):
+Entonces
+
+Speaker 1 (01:31:36):
+Justamente, o sea
+
+Speaker 16 (01:31:37):
+Que,
+
+Speaker 2 (01:31:39):
+O sea que la capitalización de mercado es el precio que se estipula en ese memento multiplicado por la cantidad de producto que hay dentro de ese mercado
+
+Speaker 1 (01:31:49):
+Exactamente a la, el número es el número de un no, no, no, no a la venta en general, sino que es el número de humes por el costo actual. Okey? O por ejemplo, una capitalización [01:32:00] de mercado. De qué te gusta? Yo voy a vender gorras de $10. Vale. Y yo vendo tres. Entonces, en ese memento, cuál es la capitalización del mercado de cada de las gorras en total del mercado? La capitalización del mercado 30? No, eh,
+
+Speaker 2 (01:32:17):
+No, claro, claro. Pero, pero entonces, o sea, la capitalización de mercado de un producto puede hasta duplicarse sin recibir, sin ingresar ningún tipo de en dinero de ese mercado simplemente porque se se sobre, valoró el producto.
+
+Speaker 1 (01:32:30):
+[01:32:30] Exactamente. Y adivina dónde, medimos eso en el volumen.
+
+Speaker 16 (01:32:37):
+Ah,
+
+Speaker 2 (01:32:37):
+Porque
+
+Speaker 1 (01:32:38):
+Están fijado, es más, yo les voy a poner ya para ahora. Sí, ya hasta el último en el mercado oficial de Forest y de acciones y demás se mueven mucho volumen en el día, pero se han fijado que después durante la noche, el mercado marca muchos gaps mucho movimiento.
+
+Speaker 16 (01:32:53):
+Sí, sí, sí.
+
+Speaker 1 (01:32:54):
+Esto es, sucede porque trabaja en algo que se conoce como OTC o sus [01:33:00] sigas significan out the counter, o sea, fuera del contador. Entonces, haz de cuenta que nosotros estamos trabajando en la bolsa de nueva York. Vale? Y estamos comprando y vendiendo los coches, pero ya cierra el mercado, se ya nos correen. Órale sale de changarro, pero nosotros, en lugar de dejar detrás dear, estamos así. Pero yo quiero seguir comprando y vendiendo. Entonces, oye, brother, yo conozco aquí la vuelta a un bar donde se siguen comprando y vendiendo coches. Ah, pues vamos y tu vas ahí, pero los compradores y vendedores, o sea, en lugar de los 10,000 de la bolsa ahí, 10 batos ahí. Entonces que pasa [01:33:30] que ellos mismos dicen, pues si la capitalización del mercado es esta, pero yo quiero un coche ahorita. Entonces el espre como la Liquid es muy, muy, muy baja, aumenta bastante el precio, se mueve mover bastante, pero fue más que nada porque a esos precios se trazaron, pero no porque la capitalización del mercado sea esa realmente entonces que pasa que justamente cuando habrá el mercado por eso ya ajustes por eso. De hecho, se han preguntado alguna vez porque dicen que los gaps se rellenan.
+
+Speaker 1 (01:33:55):
+Va muy ligado a esto porque has de cuenta que yo tengo que el precio va subiendo. Y al final de mi precio [01:34:00] aquí se registró la la última venta y ya, pero después del contador de los que aquí había 1000 cuates trazando, o sea, así se le llama la a la acción de de tra dear trazar, o sea, tú traza una operación, o sea, intercambia algo. Había 1000, y de repente tú te ibas a salvar que te digo, y solo había 10. Y estos 10 hicieron que el precio subiera un montón.
+
+Speaker 1 (01:34:21):
+Pero qué pasa que cuando el mercado abre esto, está un vacío que no abre. Y cuando realmente tú lo ves, oye, fíjate que de acá acá se movieron 10,000,000 [01:34:30] de dólares mientras acá se movieron $1,000 nada más. Entonces, qué pasa que el precio hace correcciones de rajustes a realmente vale esto o más bien, va a buscar el precio ya que lo va a buscar. Y después de esta zona suelen de ahí ya continuar o rellenarse, porque es como que, digamos, aquí es donde realmente la liquidez revalida que la tenencia si seguía. Por eso es que es tan, tan tan común que cuando hay un cap, se rellena porque fueron ocasiones que el precio se movió cuando realmente no había un volumen que hubiera estado interesado [01:35:00] en ese comportamiento interesante, verdad?
+
+Speaker 16 (01:35:06):
+Se podría decir que eso era como una especie
+
+Speaker 1 (01:35:07):
+De especulación. Exacto, es más tal. Voy a poder así aspirinas brother, las aspirinas te cuestan. Ponle que $2 $3 no, pero ponle que tú de repente, tú y yo vamos en la calle y estás en un lugar donde no hay farmacias. Y además, y yo te digo, yo te vendo estas aspirina en $500, subir apoyo, pero, pero su costo de mercado es de tres, [01:35:30] sí, pero tú lo quieres comprar ahorita. Te podrías esperar a mañana, pero te lo quieres comprar ahorita ahorita, ahorita te cuesta 500. Y eso no es que interfiera la capitalización del mercado porque realmente es como que, ah, bueno, yo vendí una unidad a 500 porque si la quisiste, entonces entró en el mercado, pero de repente brincó la gráfica de cinco a 500. Qué pone que costará $5? No de cinco a 500. Pero cuando abre el mercado al día siguiente de la aspirina, dice biche loco. Dice que cosa 500, [01:36:00] pero sumo 500 de y ponle que hubiera 10,000,000 de unidades en el mercado. Estos 500 se diluyen realmente entre los otros. Dice no, realmente no cuestan 500, no, sino que, o lo mejor, la capitalización del mercado de aspirinas de 10,000,000. Y este vato solo hizo que su más hace $500
+
+Speaker 1 (01:36:20):
+No? O sea, solo llega hasta acá, esos 500 entre todos los 10,000,000. Por lo tanto, hay una busca de precio tan locos. Eso está ahí, per caro, pa, vuelve corregir toda la gráfica. [01:36:30] O sea, porque aquí una venta de un bato loco, pero realmente el precio valía mucho menos. Y sacaba justando realmente esto, la liquidez total. Sí, no más o menos.
+
+Speaker 16 (01:36:41):
+Sí, sí, sí.
+
+Speaker 1 (01:36:43):
+Esto ya son clases de economía. No tiene nada que ver con esto. Pero pues estoy interesante. Saberla
+
+Speaker 16 (01:36:50):
+Uno que uno vende y uno que compra
+
+Speaker 1 (01:36:54):
+Exacto, sea, hubo porque nadie más lo estaba vendiendo. Entonces puso su precio, el otro estuvo dispuesto a pagarlo o se equivocó y le puso a comprar [01:37:00] al mercado y no se fijó que no había nadie en venta y se compró, pero de ahí fuera a que esta capitalización acabe afectando hacia el mercado. No, porque si no abren ni dicen nachis el peso dio de cinco, pero la capitalización se lo subió $500. No estás loco. Y pa también a corregir,
+
+Speaker 2 (01:37:19):
+Eh? La pregunta está bien, eh, eh, cómo es que influye el OTC en el mercado real? Porque al final, o sea, puede ser excelente estrategia de
+
+Speaker 1 (01:37:28):
+Manipulación, realmente [01:37:30] nada. O sea, es muy poco, es más que nada como para que veas el sentimiento y manipulación. Yo se los explico con bitcoin. Vale, has escuchado acerca de los gaps de bitcoin que se tienen que llenar?
+
+Speaker 2 (01:37:42):
+Y sí, sí, sí,
+
+Speaker 1 (01:37:44):
+Sí, sí. Bueno, alguien me dice dónde están esos gaps en esta gráfica,
+
+Speaker 2 (01:37:50):
+Pero no tend que están en lo de la CME.
+
+Speaker 1 (01:37:52):
+Exacto. Están en los de la CME, pero por están ahí, están ahí? No? Porque el precio se haya movido con poco volumen porque el precio [01:38:00] y no cierra o sea, no, no,
+
+Speaker 2 (01:38:02):
+Porque cierra el mercado.
+
+Speaker 1 (01:38:03):
+Exacto. Lo que cerró fue su registro o haz de cuenta que para ellos de repente el viernes llegó por acá y del viernes llegan el domingo o el lunes cabe y está por acá. Se tiene que llenar este gap. Pero cuál? Ga prove una cosa es que tu Exchange no lo haya registrado, pero bitcoin, su principal volumen no está en un Exchange, sino está en todo el mundo. O sea que el volumen principal nunca se detuvo. Tú lo registraste por fuera quien sabe que hiciste adelante, pero por fuera, el volumen se mantuvo y no existe [01:38:30] ningún gap. Entonces, la gente que quiero operar, esos rellenos de gap están bien hueys perdón, están mal, están mal porque es un gapi inexistente ose. Más bien desde que durante un tiempo es como si yo a abriera un broer y dijera ahorita ya voy a cerrar pa y ya se cierra. Y yo ya no registro nada. Pero el precio se siguió moviendo. No precio se mueve, se mueve, se mueve, se mueve ya para cuando yo abro y vuelvo a registrar al precio hasta acá hay un gap. No, no, no, no hay un gap. Tú no lo registraste. Sí que sí.
+
+Speaker 2 (01:39:00):
+[01:39:00] Perfecto. Y por ejemplo, en el mercado este de la m, todas las órdenes o cosas que hayan dentro de ese mercado que también afectan el precio mundial de bit. Algo, eh, no lo estarían como en pausa, como en pa,
+
+Speaker 1 (01:39:17):
+Es que mira ya ya rápido. Ahora sí, ya ya. Ya. Lo último, porque ya me alargué muchísimo más, pero ahí les va. Es que digo, porque si no nos vamos a hablar de muchos temas que de repente pueden confundir, no, ahí les va. Este es que hay que ver realmente [01:39:30] qui quiere, está abriendo. Porque primero que que es lo que estás hospedando los de la m. No afecta el precio de bitcoin. No lo afecto. Lo afecta más como una manipulación de medios. Porque qué es lo que pasa tú cuando abres un derivado? O sea un un derivado, qué es lo que hace la m? Es como si tú y yo, osea, hiciéramos una apuesta y firmamos un contrato de diferencia, pero yo puedo abrir estos contratos sobre cualquier cosa, en verdad sobre cualquiera, porque en la m no poseen bitcoin, que es lo que ahorita si va es diferente con los ctf, [01:40:00] los ctf, si deben estar respaldados.
+
+Speaker 1 (01:40:02):
+Ok, pero los de la m, no, esos futuros son futuros de especulación que para que te des cuenta, yo puedo abrir un futuro sobre lluvia. Vale, entonces tú y yo empezamos a abrir futuros de o sea largos en lluvia. Y resulta que hay un montón de largos en el futuro de lluvia, por lo que si llueve mañana, yo le voy a ganar el dinero. Aquellos que hayan dicho que no iba a llover, okey, así funcion. Claro, claro. Yo te voy a preguntar en la realidad el hecho de [01:40:30] que todos tengamos largos en lluvia va a ser que llueva.
+
+Speaker 2 (01:40:34):
+No, no, no, ese es una especulación sobre un un supuesto futuro.
+
+Speaker 1 (01:40:41):
+Efectivamente pasa exactamente lo mismo acá. Yo digo que bizco hay más subir. Y ellos dicen que va a bajar, que va a bajar, pero ninguno está comprando ni vendiendo bizcos reales. Entonces, por qué tendría que afectar a la capitalización del mercado?
+
+Speaker 16 (01:40:54):
+Claro.
+
+Speaker 1 (01:40:56):
+Ah, verdad?
+
+Speaker 16 (01:40:58):
+Sí,
+
+Speaker 1 (01:40:59):
+Bueno, puede [01:41:00] llegar.
+
+Speaker 2 (01:41:00):
+O sea, puede ser un índice, un indicio de el sentimiento de de los compradores y los vendedores.
+
+Speaker 1 (01:41:06):
+Eso sí, eso sí, pero no necesariamente va a estar ligado a un impacto real en la bolsa.
+
+Speaker 2 (01:41:15):
+Yo no pregunto más.
+
+Speaker 1 (01:41:18):
+Este es loquis esto y justamente fíjate si tuvieras que trabajar con fundamental, tendrías que estar al tanto de todo esto. Por eso es que a mi me da risa porque por ahí hay algunos youtubers que se dicen que son súper fundamentales. [01:41:30] Pero hablan de estos gaps de latm no digo brother, no estás entendiendo tu fundamental. Bueno correct le voy a poner stop a la grabación esta cheque porque también va a estar muy bueno para cuando despiden. Qué es lo que van a hacer en su futuro como trader perme detener. Aquí está. Y le doy en stop a la grabación.
+
